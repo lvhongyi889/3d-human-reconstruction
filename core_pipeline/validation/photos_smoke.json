@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "production_code_hashes_match": true,
+  "status": {
+    "status": "complete",
+    "last_stage": "07_delivery",
+    "source_files_unchanged": true,
+    "GT_mesh_or_alignment_loaded_by_pipeline": false,
+    "camera_source": "estimated_from_input_RGB_by_SfM",
+    "GT_camera_file_used_for_photo_reconstruction": false,
+    "printing_certified": false
+  },
+  "texture": {
+    "vertices": 14955,
+    "triangles": 29858,
+    "strict_depth_faces": 27979,
+    "visibility_only_fallback_faces": 21,
+    "gray_unknown_faces": 1858,
+    "colored_face_fraction": 0.9377721213745059,
+    "appearance_coverage_is_not_geometry_accuracy": true,
+    "color_correction": false,
+    "automatic_hole_depth_filling": false,
+    "source_geometry_changed": false
+  },
+  "geometry": {
+    "boundary_edges": 52,
+    "edges_with_more_than_two_faces": 0,
+    "zero_area_faces": 0,
+    "faces_without_local_point_distance_support": 801,
+    "distance_support_is_not_independent_truth": true,
+    "self_intersection_wall_thickness_and_vertex_manifold_not_checked": true,
+    "print_certified": false
+  },
+  "export_validation": {
+    "passed": true,
+    "vertices": 14955,
+    "triangles": 29858,
+    "sampled_UV_triangles": 160,
+    "UV_max_error": 7.84984907076236e-08,
+    "all_faces_and_winding_preserved": true,
+    "no_GT_alignment": true
+  },
+  "registration": {
+    "input_views": 20,
+    "registered_views": 20,
+    "ratio": 1.0,
+    "components": [
+      {
+        "views": 20,
+        "model": "0"
+      }
+    ],
+    "selected_component": "0"
+  },
+  "fusion": {
+    "raw_points": 10627,
+    "kept_points": 10603,
+    "minimum_different_views": 2,
+    "internal_consistency_only": true,
+    "raw_points_and_rejected_points_preserved": true
+  },
+  "smoke_settings": {
+    "image_size": 384,
+    "MVS_size": 128,
+    "Poisson_depth": 6,
+    "min_depth_support_views": 2,
+    "segmentation": "provided analytic masks",
+    "camera_model": "SIMPLE_RADIAL"
+  }
+}

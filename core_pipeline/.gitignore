@@ -1,0 +1,8 @@
+.venv/
+.core_test/
+__pycache__/
+models/
+test_runs/
+dist/
+*.log
+*.zip

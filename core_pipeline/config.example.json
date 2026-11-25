@@ -1,0 +1,15 @@
+{
+  "input": {"images": "D:/captures/person01/photos", "video": null, "max_images": 180, "max_image_size": 2000, "video_fps": 1.5},
+  "output": "D:/captures/person01/reconstruction_run01",
+  "tools": {"colmap": "C:/Tools/COLMAP/bin/colmap.exe", "poisson": "C:/Tools/PoissonRecon.exe", "blender": "C:/Tools/Blender/blender.exe"},
+  "masks": {"mode": "rembg", "directory": null, "model": "u2net_human_seg", "threshold": 160, "uniform_background": {"enabled": false, "border_pixels": 8, "color_tolerance": 12, "max_border_deviation": 3}},
+  "sfm": {"camera_model": "SIMPLE_RADIAL", "single_camera": true, "gpu": true, "max_features": 8192, "min_registered_views": 12, "min_registered_ratio": 0.7},
+  "mvs": {"backend": "colmap", "max_image_size": 1280, "source_images": 12, "geometric_consistency": true, "gpu_index": "0", "cache_gb": 1, "min_fusion_pixels": 3, "min_mask_depth_views": 3, "mask_interior_pixels": 3, "depth_relative_tolerance": 0.01, "min_points": 1000,
+    "hero": {"python": null, "python_paths": [], "source_archive": null, "checkpoint": null, "hub": null, "ffmpeg": null, "gpu": null, "max_image_size": 768}},
+  "point_colors": {"enabled": true, "min_views": 3, "normal_cos_min": 0.1, "max_MAD": 20, "min_residual": 30},
+  "poisson": {"depth": 10, "max_memory_gb": 2},
+  "texture": {"max_size": 2000, "mask_erosion": 2, "normal_cos_min": 0.1, "depth_relative_tolerance": 0.01, "visibility_fallback": true, "seam_smoothing_rounds": 2},
+  "resources": {"cpu_threads": 2, "max_process_memory_gb": 4, "stage_timeout_seconds": 18000, "poisson_timeout_seconds": 600},
+  "existing": null,
+  "calibrated": null
+}

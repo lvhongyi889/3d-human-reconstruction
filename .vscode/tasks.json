@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "core: doctor",
+      "type": "process",
+      "command": "${workspaceFolder}/core_pipeline/.venv312/Scripts/python.exe",
+      "args": [
+        "${workspaceFolder}/core_pipeline/run.py",
+        "doctor",
+        "--config",
+        "${workspaceFolder}/core_pipeline/config.local.json"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "core: tests",
+      "type": "process",
+      "command": "${workspaceFolder}/core_pipeline/.venv312/Scripts/python.exe",
+      "args": [
+        "${workspaceFolder}/core_pipeline/test_pipeline.py"
+      ],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "input": {
+    "images": null,
+    "video": null
+  },
+  "output": "./runs/0013_cached_fixed_01",
+  "tools": {
+    "colmap": "../tools/colmap/bin/colmap.exe",
+    "poisson": "../tools/PoissonRecon_18_76/PoissonRecon.exe",
+    "blender": "G:/blender/blender.exe"
+  },
+  "masks": {
+    "uniform_background": {
+      "enabled": true,
+      "border_pixels": 8,
+      "color_tolerance": 12,
+      "max_border_deviation": 3
+    }
+  },
+  "existing": {
+    "pointcloud": "G:\\VideoHuman_Local\\experiments\\thuman0013_20261111\\body_reconstruction\\04_dense\\points.ply",
+    "cameras": "G:\\VideoHuman_Local\\experiments\\thuman0013_20261111\\body_reconstruction\\04_dense\\cameras.json",
+    "images": "G:\\VideoHuman_Local\\experiments\\thuman0013_20261111\\body_reconstruction\\04_dense\\workspace\\images",
+    "masks": "G:\\VideoHuman_Local\\experiments\\thuman0013_20261111\\body_reconstruction\\04_dense\\masks",
+    "depth_dir": "G:\\VideoHuman_Local\\experiments\\thuman0013_20261111\\body_reconstruction\\04_dense\\workspace\\stereo\\depth_maps",
+    "same_coordinate_frame": true,
+    "already_undistorted": true
+  }
+}

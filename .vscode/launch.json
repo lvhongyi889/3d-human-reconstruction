@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Core Pipeline: doctor",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/core_pipeline/run.py",
+      "args": [
+        "doctor",
+        "--config",
+        "${workspaceFolder}/core_pipeline/config.local.json"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "python": "${workspaceFolder}/core_pipeline/.venv312/Scripts/python.exe"
+    },
+    {
+      "name": "Core Pipeline: tests",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/core_pipeline/test_pipeline.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "python": "${workspaceFolder}/core_pipeline/.venv312/Scripts/python.exe"
+    }
+  ]
+}

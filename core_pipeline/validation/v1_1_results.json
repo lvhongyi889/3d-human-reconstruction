@@ -1,0 +1,69 @@
+{
+  "version": "1.1.0",
+  "production_code_hashes": {
+    "run.py": "5856271719f4e4f04d660bcb2a4996dcc227c3df9653293392f26116a04c0128",
+    "core.py": "be0a6d62867492b00e817645026e98ea5d0d3aeb6bc5a21deb728458642a0976",
+    "texture.py": "4b8f5efc6efa73e0b0319a8ec53522cb98ed753dbec806ead37b7bec597b7a91",
+    "visibility.py": "2f2902226d7b34263be49ae35720defd170dd3b0f23a30624e5feb833945b615",
+    "preview.py": "fa4a50a12c395c575dc15a5661dc570c48f22df3912238ae9b024996a9d9ef61",
+    "point_colors.py": "ad916fbaaf88fed9eed1def993a09b325905e081bb312b726da1c27a4f3f5633"
+  },
+  "unit_tests_passed": 9,
+  "existing_0013": {
+    "output": "G:\\VideoHuman_Local\\experiments\\thuman0013_source_fix_20261112",
+    "point_report": {
+      "applied": true,
+      "input_points": 282625,
+      "kept_points": 281990,
+      "recolored_points": 14642,
+      "excluded_points": 635,
+      "kept_coordinates_normals_unchanged": true,
+      "no_brightness_based_point_deletion": true,
+      "color_evidence_is_internal_not_independent_accuracy": true
+    },
+    "point_SHA256": "9de161ae4325e4d340e349fe58e8c9287d1cdbb8c9cf4cc8fc7c6f04cd2cacb2",
+    "byte_identical_to_previously_delivered_repair": true,
+    "ZIP_CRC_passed": true
+  },
+  "photos_synthetic": {
+    "output": "G:\\VideoHuman_Local\\reconstruction_pipeline\\test_runs\\photos_v1_1_20261112\\result",
+    "registration": {
+      "input_views": 20,
+      "registered_views": 20,
+      "ratio": 1.0,
+      "components": [
+        {
+          "views": 20,
+          "model": "0"
+        }
+      ],
+      "selected_component": "0"
+    },
+    "point_report": {
+      "applied": true,
+      "input_points": 10572,
+      "kept_points": 10477,
+      "recolored_points": 190,
+      "excluded_points": 95,
+      "kept_coordinates_normals_unchanged": true,
+      "no_brightness_based_point_deletion": true,
+      "color_evidence_is_internal_not_independent_accuracy": true
+    },
+    "texture": {
+      "vertices": 14866,
+      "triangles": 29678,
+      "strict_depth_faces": 28051,
+      "visibility_only_fallback_faces": 30,
+      "gray_unknown_faces": 1597,
+      "colored_face_fraction": 0.9461890963002898,
+      "appearance_coverage_is_not_geometry_accuracy": true,
+      "color_correction": false,
+      "automatic_hole_depth_filling": false,
+      "source_geometry_changed": false
+    },
+    "ZIP_CRC_passed": true
+  },
+  "source_inputs_unchanged": true,
+  "new_real_human_quality_certified": false,
+  "no_new_0013_SfM_MVS_or_rembg_inference": true
+}

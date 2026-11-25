@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "production_code_hashes_match": true,
+  "status": {
+    "status": "complete",
+    "last_stage": "07_delivery",
+    "source_files_unchanged": true,
+    "GT_mesh_or_alignment_loaded_by_pipeline": false,
+    "camera_source": "user_supplied_calibration_provenance_not_audited",
+    "GT_camera_file_used_for_photo_reconstruction": null,
+    "printing_certified": false
+  },
+  "texture": {
+    "vertices": 15522,
+    "triangles": 31040,
+    "strict_depth_faces": 25739,
+    "visibility_only_fallback_faces": 306,
+    "gray_unknown_faces": 4995,
+    "colored_face_fraction": 0.8390786082474226,
+    "appearance_coverage_is_not_geometry_accuracy": true,
+    "color_correction": false,
+    "automatic_hole_depth_filling": false,
+    "source_geometry_changed": false
+  },
+  "geometry": {
+    "boundary_edges": 0,
+    "edges_with_more_than_two_faces": 0,
+    "zero_area_faces": 0,
+    "faces_without_local_point_distance_support": 0,
+    "distance_support_is_not_independent_truth": true,
+    "self_intersection_wall_thickness_and_vertex_manifold_not_checked": true,
+    "print_certified": false
+  },
+  "export_validation": {
+    "passed": true,
+    "vertices": 15522,
+    "triangles": 31040,
+    "sampled_UV_triangles": 64,
+    "UV_max_error": 8.661446462832068e-08,
+    "all_faces_and_winding_preserved": true,
+    "no_GT_alignment": true
+  },
+  "smoke_settings": {
+    "fixture": "4000 analytic sphere points and 8 supplied synthetic calibrations",
+    "segmentation": "provided analytic masks",
+    "Poisson_depth": 6
+  }
+}

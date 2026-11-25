@@ -1,0 +1,9 @@
+{
+  "input": {"images": null, "video": null},
+  "output": "./runs/person01",
+  "tools": {
+    "colmap": "../tools/colmap/bin/colmap.exe",
+    "poisson": "../tools/PoissonRecon_18_76/PoissonRecon.exe",
+    "blender": "G:/blender/blender.exe"
+  }
+}

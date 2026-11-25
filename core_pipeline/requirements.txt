@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+scipy>=1.11,<2
+Pillow>=12.3,<14
+plyfile>=1.0,<2
+psutil>=5.9,<8
+opencv-python-headless>=4.8,<5
+rembg[cpu]>=2.0.60,<3

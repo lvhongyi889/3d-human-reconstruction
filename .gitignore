@@ -1,0 +1,44 @@
+# Local environments and caches
+.venv/
+.venv[0-9]*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.mimosa/
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+/core_pipeline/config.local.json
+/core_pipeline/config.*.local.json
+
+# Local inputs, generated files, and third-party distributions
+/data/
+/outputs/
+/archive/
+/external/
+/tools/
+/core_pipeline/runs/
+/core_pipeline/runtime/*
+!/core_pipeline/runtime/ASSETS.md
+*.ckpt
+*.onnx
+*.pth
+*.safetensors
+*.ply
+*.obj
+*.glb
+*.rar
+*.zip
+*.7z
+*.log
+Thumbs.db
+.DS_Store

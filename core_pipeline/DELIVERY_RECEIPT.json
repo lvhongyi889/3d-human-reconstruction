@@ -1,0 +1,14 @@
+{
+  "version": "1.1.0",
+  "source_folder": "G:\\VideoHuman_Local\\reconstruction_pipeline",
+  "archive": "G:\\VideoHuman_Local\\reconstruction_pipeline\\dist\\reconstruction_pipeline_windows_v1.1.0_20261112.zip",
+  "archive_bytes": 50527,
+  "archive_sha256": "7f01046e975054237df51078e50154c7c7fc4ca33e27941857fbd0c18e794f2e",
+  "source_files": 31,
+  "unit_tests_passed": 9,
+  "archive_CRC_and_manifest_verified": true,
+  "native_0013_cached_existing_passed": true,
+  "native_synthetic_photos_passed": true,
+  "old_source_backup": "G:\\VideoHuman_Local\\reconstruction_pipeline_backups\\v1_before_whitepoint_fix_20261112",
+  "no_new_real_human_quality_certification": true
+}

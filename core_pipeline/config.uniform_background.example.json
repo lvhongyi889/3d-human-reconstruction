@@ -1,0 +1,20 @@
+{
+  "input": {
+    "images": "D:/captures/uniform/photos",
+    "video": null
+  },
+  "output": "./runs/uniform_background01",
+  "tools": {
+    "colmap": "../tools/colmap/bin/colmap.exe",
+    "poisson": "../tools/PoissonRecon_18_76/PoissonRecon.exe",
+    "blender": "G:/blender/blender.exe"
+  },
+  "masks": {
+    "uniform_background": {
+      "enabled": true,
+      "border_pixels": 8,
+      "color_tolerance": 12,
+      "max_border_deviation": 3
+    }
+  }
+}

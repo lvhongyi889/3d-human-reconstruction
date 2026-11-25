@@ -1,0 +1,36 @@
+{
+  "authorization": "用户要求同步修复源码",
+  "backup": "G:\\VideoHuman_Local\\reconstruction_pipeline_backups\\v1_before_whitepoint_fix_20261112",
+  "old_archive_sha256": "4cae3c1f42812b441f15642042658fa555e699a0f80ae4a5b2023cb56b0b7816",
+  "changes": {
+    "VERSION": {
+      "before": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+      "after": "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8"
+    },
+    "run.py": {
+      "before": "28e4cb5571ccfd4f4e5649ab43178208a25ed80d139c639c75e8470210093b52",
+      "after": "5856271719f4e4f04d660bcb2a4996dcc227c3df9653293392f26116a04c0128"
+    },
+    "point_colors.py": {
+      "before": null,
+      "after": "ad916fbaaf88fed9eed1def993a09b325905e081bb312b726da1c27a4f3f5633"
+    },
+    "test_pipeline.py": {
+      "before": "1d05799797fcef77069bcd5de92c08d0e83d1202e316c5a781731a61f921b392",
+      "after": "74b29bf1e2804d0f80b343273dadd956c9046d71fbb53e83b617d6bdefc35859"
+    },
+    "config.example.json": {
+      "before": "0e9a31f8eb1e581c701e5b7fdd310469cee9f2dbf4c66670259841a7c92b20f7",
+      "after": "fa84083fda22c3aa45cb6c57c88a9dfb8c78a9c0f9172d5d4ba1a2d252ee8930"
+    },
+    "README.md": {
+      "before": "9c32869e8412e6c2af38a893990c2fb03ace48eb2e856ce1d42f03384e526ce1",
+      "after": "cfa82f49555185dc101a17bd2f993f05daf855ac52a1938861e7e33d599a6559"
+    },
+    "VALIDATION.md": {
+      "before": "e7af91f0b7689ce5c8bccbd994e33b855a8fad0567f1340f26478f14f892c532",
+      "after": "a38f3cfe322234bf48f7a9719b4d64f8b140220e6fe777d1e1bb94ee37224dc4"
+    }
+  },
+  "historical_experiment_outputs_not_modified": true
+}

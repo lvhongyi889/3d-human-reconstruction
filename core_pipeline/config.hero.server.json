@@ -1,0 +1,22 @@
+{
+  "input": {"images": null, "video": null},
+  "output": "./runs/hero_person01",
+  "tools": {"colmap": null, "poisson": null, "blender": null},
+  "masks": {"mode": "provided"},
+  "sfm": {"gpu": false},
+  "mvs": {
+    "backend": "mvsanywhere_hero",
+    "hero": {
+      "python": "/usr/bin/python3",
+      "python_paths": ["./runtime/deps"],
+      "source_archive": "./runtime/assets/official_source_5bd49bb.zip",
+      "checkpoint": "./runtime/assets/mvsanywhere_hero.ckpt",
+      "hub": "./runtime/hub",
+      "ffmpeg": "./runtime/deps/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v7.0.2",
+      "gpu": "GPU-27119f99-5f98-e29e-c910-cfccc8b727c1",
+      "max_image_size": 768
+    }
+  },
+  "texture": {"visibility_fallback": false},
+  "resources": {"cpu_threads": 2, "max_process_memory_gb": 8}
+}

@@ -1,0 +1,23 @@
+{
+  "numpy": true,
+  "scipy": true,
+  "PIL": true,
+  "plyfile": true,
+  "psutil": true,
+  "cv2": true,
+  "rembg": true,
+  "onnxruntime": true,
+  "colmap": {
+    "path": "G:\\VideoHuman_Local\\tools\\colmap\\bin\\colmap.exe",
+    "exists": true
+  },
+  "poisson": {
+    "path": "G:\\VideoHuman_Local\\tools\\PoissonRecon_18_76\\PoissonRecon.exe",
+    "exists": true
+  },
+  "blender": {
+    "path": "G:\\blender\\blender.exe",
+    "exists": true
+  },
+  "no_models_downloaded_by_doctor": true
+}

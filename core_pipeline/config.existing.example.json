@@ -1,0 +1,13 @@
+{
+  "output": "D:/captures/person01/from_existing",
+  "tools": {"colmap": "C:/Tools/COLMAP/bin/colmap.exe", "poisson": "C:/Tools/PoissonRecon.exe", "blender": "C:/Tools/Blender/blender.exe"},
+  "existing": {
+    "pointcloud": "D:/captures/person01/points_with_normals.ply",
+    "cameras": "D:/captures/person01/cameras.json",
+    "images": "D:/captures/person01/undistorted_images",
+    "masks": "D:/captures/person01/undistorted_masks",
+    "depth_dir": null,
+    "same_coordinate_frame": true,
+    "already_undistorted": true
+  }
+}
