@@ -26,6 +26,8 @@
 
 六个深度后端的点云、网格和贴图实验见 [demo_1 结果](results/demo_1/README.md)。
 
+CasDiffMVS 的 1K 人体微调、441/56/56 数据划分及独立测试结果见 [demo_2_Cas](results/demo_2_Cas/README.md)。
+
 ## 目录索引
 
 | 目录 | 内容 |

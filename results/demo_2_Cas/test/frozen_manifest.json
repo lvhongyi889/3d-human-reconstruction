@@ -1,0 +1,13 @@
+{
+  "fine_tuned_sha256": "b0f25ecfe1334d7876c280af9086ee2b9b08ae739f88e83e7a9e58f0fe2a0c12",
+  "test_split_sha256": "0daee77cd39f52b6db172bd2d0a7b27ad62296d2d824081a1d269f9527fc0b6c",
+  "protocol": "Single fixed inference seed per reference, paired official vs trained checkpoint, all 56 test scans",
+  "width_height": [
+    768,
+    1024
+  ],
+  "views_per_scan": 36,
+  "source_views": 4,
+  "checkpoint_selection": "Frozen before test image upload; no tuning or model selection on test",
+  "frozen_at": "2026-11-28T08:32:28.650004+00:00"
+}

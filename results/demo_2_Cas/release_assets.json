@@ -1,0 +1,15 @@
+{
+  "git_ref": "demo_2_Cas",
+  "assets": {
+    "demo_2_Cas_best.ckpt": {
+      "bytes": 4098859,
+      "sha256": "b0f25ecfe1334d7876c280af9086ee2b9b08ae739f88e83e7a9e58f0fe2a0c12",
+      "url": "https://github.com/lvhongyi889/3d-human-reconstruction/releases/download/demo_2_Cas/demo_2_Cas_best.ckpt"
+    },
+    "demo_2_Cas_results.zip": {
+      "bytes": 1070550,
+      "sha256": "07769361f18fc8600db3b0ff4559f6f70654beaafca1c0dee1a94268e87102bc",
+      "url": "https://github.com/lvhongyi889/3d-human-reconstruction/releases/download/demo_2_Cas/demo_2_Cas_results.zip"
+    }
+  }
+}

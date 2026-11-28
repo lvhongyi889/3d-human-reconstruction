@@ -1,0 +1,33 @@
+/root/miniconda3/lib/python3.12/site-packages/torch/functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4322.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+official_test evaluation 144/2016
+official_test evaluation 288/2016
+official_test evaluation 432/2016
+official_test evaluation 576/2016
+official_test evaluation 720/2016
+official_test evaluation 864/2016
+official_test evaluation 1008/2016
+official_test evaluation 1152/2016
+official_test evaluation 1296/2016
+official_test evaluation 1440/2016
+official_test evaluation 1584/2016
+official_test evaluation 1728/2016
+official_test evaluation 1872/2016
+official_test evaluation 2016/2016
+official complete: {"absrel": 0.0016348054856281065, "contour_absrel": 0.00407720439946583, "interior_absrel": 0.001299888151501949, "within_1pct": 0.974329049875798, "valid_fraction": 1.0}
+fine_tuned_test evaluation 144/2016
+fine_tuned_test evaluation 288/2016
+fine_tuned_test evaluation 432/2016
+fine_tuned_test evaluation 576/2016
+fine_tuned_test evaluation 720/2016
+fine_tuned_test evaluation 864/2016
+fine_tuned_test evaluation 1008/2016
+fine_tuned_test evaluation 1152/2016
+fine_tuned_test evaluation 1296/2016
+fine_tuned_test evaluation 1440/2016
+fine_tuned_test evaluation 1584/2016
+fine_tuned_test evaluation 1728/2016
+fine_tuned_test evaluation 1872/2016
+fine_tuned_test evaluation 2016/2016
+fine_tuned complete: {"absrel": 0.0013345537664262487, "contour_absrel": 0.003538052639386649, "interior_absrel": 0.0010329331325143092, "within_1pct": 0.9806674177475543, "valid_fraction": 1.0}
+TEST COMPLETE {"relative_error_reduction_pct": {"absrel": 18.366204532675557, "contour_absrel": 13.223564659888465, "interior_absrel": 20.536768388817762}, "improved_scans": {"absrel": 56, "contour_absrel": 56, "interior_absrel": 56}}

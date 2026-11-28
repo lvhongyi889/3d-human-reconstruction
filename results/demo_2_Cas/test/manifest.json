@@ -1,0 +1,150 @@
+{
+  "frozen": {
+    "fine_tuned_sha256": "b0f25ecfe1334d7876c280af9086ee2b9b08ae739f88e83e7a9e58f0fe2a0c12",
+    "test_split_sha256": "0daee77cd39f52b6db172bd2d0a7b27ad62296d2d824081a1d269f9527fc0b6c",
+    "protocol": "Single fixed inference seed per reference, paired official vs trained checkpoint, all 56 test scans",
+    "width_height": [
+      768,
+      1024
+    ],
+    "views_per_scan": 36,
+    "source_views": 4,
+    "checkpoint_selection": "Frozen before test image upload; no tuning or model selection on test",
+    "frozen_at": "2026-11-28T08:32:28.650004+00:00"
+  },
+  "evaluator_sha256": "ec21b0ad883402a69655ba2d958a6c4dc92464e50d7cbd8f97118cd14834fd18",
+  "trainer_sha256": "aa1fd93611627708964ecf888634674aef88b64db3434c782e71bb4cf04b2dba",
+  "checkpoint_hashes": {
+    "official": "ffb694f960ebf05d221adb7cfee6b483bdb322bcd6b9598ad48c6776d1243fdf",
+    "fine_tuned": "b0f25ecfe1334d7876c280af9086ee2b9b08ae739f88e83e7a9e58f0fe2a0c12"
+  },
+  "test_capture_hashes": {
+    "0012": "48bc425526bd3e6df67089f575ac1e377c9542f0a9b3332b9817abebd7eebdbe",
+    "0025": "9c9856224ae7800689c9d79105bc58bf8e8433a5ca732cba4a5ed72edd353867",
+    "0026": "91ba38e1358b0cc421563afe6b53cbf326f1037da0e12933edc82dd043369751",
+    "0028": "d6f588fc6495d72ed4799eb34dd8000cac42f835da35ca6fb0ddad2b0f6c8ea4",
+    "0037": "4889e066b5fd541f230b6e9e1c8e85e473b89bcf54371727c65d833d8748a35e",
+    "0040": "cc91709d19c6660851ceca51861b7f2c2ed490a6e3deed4ff35dd27b5eedb044",
+    "0047": "ad017dac6f55dc7f34fd3404a618615b8307662ee88c988c216a295ec214a259",
+    "0053": "b41810d684b93f0dd3fb79d31e27396a7758d2014a317b0bebe6d919a70e5c18",
+    "0073": "f4c5bd3c33425c78a29f3cd86bdc63c52215905f04b02c1534edd7fb6986ba2b",
+    "0075": "c259ef51a2929af8e10b6f9cf9dab73822fcf20af51a97261177a466f46cf509",
+    "0079": "c440fcc71790c2db1d9119ccc5a4a253c0616cfc5f52fa81946e581eff654fb8",
+    "0086": "95e05d59eb7cf692bf4bda61e9915dcad7271b27dd4fc080220158e7d44f23ec",
+    "0088": "7c87bd06f413c327b0c77779f350699fffb03a336b6fbba2af9ee8e52c50543d",
+    "0105": "fd2e03360991e864cc7714173ceb4e8bbd39073157787d2485b271ae4fc9aee7",
+    "0107": "253e62bcbf891ba332f08e1d0a06f09aff719547d04a6d9f598125db178ca2db",
+    "0112": "b89b9bdd86459a4b9ebd3ca2563f528df28e925588a7d8a971bec0fad0823e05",
+    "0127": "2886828530c3b50a52415ddd0116ea11f06d1409c95eb8d27f974719ad3cfd01",
+    "0132": "1fb8dc3a3a4a6a0fd8bc205cf10168662c34ddf27523a2dbc0c2d73ad4cf205c",
+    "0139": "4a72f17bc061b01670a8cc5f35b2ea8f4d8c7b29d0be9b42cf228e466a3bcffb",
+    "0151": "d9b1559e104bad3d6c365c7522858c901de8fb29ba0f5ad4bc927017ad7b3176",
+    "0156": "e2182c0335c8c7dd8e012ceabcd140a760b25530ae5313bb89af0137c1caf2c5",
+    "0164": "6cd1e884c684564e17b8f6c70c2507faa50a872ec6490cc4e708ea9a6dfe9e6d",
+    "0187": "d09f5ba8dc2b9f5b11e25cac58c557fdfb166d4ea8512658f7aca4f00a4cb0ab",
+    "0190": "db7551a929a2920aa771a6e976b0f69d25f6299356d930848a9ebb572704953e",
+    "0191": "f138bb87b913c6393c5f8da3643b0c649fb215f5c2bc129573f85ad8880db89a",
+    "0199": "b70e31f5bf668328a07472f267b6a3e0306c46c383c56d751ecbe9c270239fe7",
+    "0226": "1ea34929a632c2897a40822b8bb9fafbb4cab8a23b19b50be23858b26a9c2e3f",
+    "0230": "1a2b6bc4b88aa79ec1c18be96f38fa389bd6c177dca2d12daa16dd6718f5ceb6",
+    "0242": "b6bae21bc875bd420b3c78ee2bf4ac2d188fc54ad7155249af9b3ff7d53d1d3c",
+    "0244": "ebdb75c07ac03cc02982d39388ae3b885c4d3159e77bc941488a4a6a781338b8",
+    "0248": "26dea867bc4a6720809fa03b14b642bb96e67291c15ac8a01248922b1da8108e",
+    "0263": "1aa10241ac204a1d4e8684c1868282ad399be7585eaef6b5c1c89595a9458254",
+    "0272": "7e54a3d6aabb2c24d2011f4093f53b467d6e069739a4f8a012ddc587e06e572e",
+    "0275": "0a9a5adcb003e363a20c516c4e6579d6305213c7d19f9f3e188abcba08308e8d",
+    "0281": "067cea2376e26773556ac03660a4e1c505d1dcb8075b04dce7b1b4fe079a9bdb",
+    "0289": "b1964a6adafa591d5da076daa9ae4d590981240b1872270c1c56e0cf499abef1",
+    "0296": "5cf31e820474db921e1d7c4ef2672afa4bf8716597c6cb2e407ff28889cc3f28",
+    "0299": "2021e8e5b46ab8803df11be9a4bb701df47da4a4deab9697f60ec3e62cb28ee7",
+    "0332": "13dac0acdc843cb3bf6339e105cc7d54c73a9bcff0621ae50aecbfed6f4332cd",
+    "0333": "3d25ac78d870fd9e042b3b8b4e4d0391c98bc57b9c94004171c22de509adc8d5",
+    "0338": "108087ca1860cf219e63ccc361fee5603a147cb54f652837f8d88a4dfa7ac3d6",
+    "0364": "6722b75e1d2af4697dea327d5a3b566f0e31c67865d33180c1593503800fb03c",
+    "0377": "9799a3959dded64dbb4b35819bb8c031497a383caf94abedfe9ceb3a9d81d4b6",
+    "0420": "021a936ef2e8dd63751563c25a7d01f52f7fd7d1ef08f808ce754a2ed9d897ec",
+    "0437": "3c828cf135a51756f48af84a3c9647d95db094f5b7f80aa2d45867c0db81c469",
+    "0461": "a6c2657124d2369cf9a4f5971bbb88711d2fafc941c948d63bc5a2a051c2a62b",
+    "0469": "e168ba6c1545bb4abcb5e7a911b515aebad3de2cafbe1d07fc3fdbca1be651e7",
+    "0477": "e8f4dabbef901a56854e01ab29669f2eac57aa097d6a69b838830df3c40abdcd",
+    "0479": "0b10b1245006e9e487258c660b7fcf5aa45c91f2814cf1c94b6aab4a19491f06",
+    "0499": "09e61f5837fc843c4fe6e57bd1b31e13ac8b5373f5fe48eda94d9e71b8381757",
+    "0508": "31879965aedb74ae1be8a82164b7995fc03b60ba8ea3b5e7d639052d760d048d",
+    "0518": "51a276c477c01d752921edec44a6e65e444af4c77606408cede378a526c2f5cd",
+    "0520": "167b5712b8716065565ece83c59548267280a89b728cc5688735700236167cac",
+    "0534": "a859f8eb263e3d2042f81a79ade535df6a9b2121044934b912d79626bf4ae041",
+    "0543": "884790c2c4fd2dc868c6a9ac2dea93e272896ac6c85b46b306345b137692ddb2",
+    "0548": "a39625a4217f2112b6b64073b99d11746f954b20d27683e04b3e7ce03dca902b"
+  },
+  "options": {
+    "numdepth_initial": 48,
+    "numdepth": 384,
+    "scale": [
+      0.0,
+      0.125,
+      0.025
+    ],
+    "timesteps": [
+      1000,
+      1000,
+      1000
+    ],
+    "sampling_timesteps": [
+      0,
+      1,
+      1
+    ],
+    "ddim_eta": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "stage_iters": [
+      1,
+      3,
+      3
+    ],
+    "cost_dim_stage": [
+      4,
+      4,
+      4
+    ],
+    "CostNum": [
+      0,
+      4,
+      4
+    ],
+    "hidden_dim": [
+      0,
+      32,
+      20
+    ],
+    "context_dim": [
+      32,
+      32,
+      16
+    ],
+    "unet_dim": [
+      0,
+      16,
+      8
+    ],
+    "min_radius": 0.125,
+    "max_radius": 8,
+    "conf_weight": 0.05
+  },
+  "width_height": [
+    768,
+    1024
+  ],
+  "views_per_scan": 36,
+  "sources_per_reference": 4,
+  "seed_policy": "123 + scan_id*100 + view_index; identical noise per reference for both weights",
+  "metric_policy": "Same foreground/5-pixel contour masks and scan-macro AbsRel as validation",
+  "predictions": "Unmasked native camera-Z float32 arrays in body-height units",
+  "test_used_for_training": false,
+  "checkpoint_selection_on_test": false,
+  "pointr_outputs_used": false,
+  "source_scope": "0000-0552 only; part3 excluded",
+  "started_at": "2026-11-28T08:36:12.494131+00:00"
+}

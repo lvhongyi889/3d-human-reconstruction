@@ -1,0 +1,41 @@
+{
+  "test_scans": 56,
+  "reference_views": 2016,
+  "width_height": [
+    768,
+    1024
+  ],
+  "official": {
+    "absrel": 0.0016348054856281065,
+    "contour_absrel": 0.00407720439946583,
+    "interior_absrel": 0.001299888151501949,
+    "within_1pct": 0.974329049875798,
+    "valid_fraction": 1.0
+  },
+  "fine_tuned": {
+    "absrel": 0.0013345537664262487,
+    "contour_absrel": 0.003538052639386649,
+    "interior_absrel": 0.0010329331325143092,
+    "within_1pct": 0.9806674177475543,
+    "valid_fraction": 1.0
+  },
+  "relative_error_reduction_pct": {
+    "absrel": 18.366204532675557,
+    "contour_absrel": 13.223564659888465,
+    "interior_absrel": 20.536768388817762
+  },
+  "improved_scans": {
+    "absrel": 56,
+    "contour_absrel": 56,
+    "interior_absrel": 56
+  },
+  "regressed_absrel_scans": [],
+  "within_1pct_gain_percentage_points": 0.6338367871756234,
+  "checkpoint_sha256": "b0f25ecfe1334d7876c280af9086ee2b9b08ae739f88e83e7a9e58f0fe2a0c12",
+  "weights_modified": false,
+  "test_used_for_training": false,
+  "evaluation_scope": "Calibrated synthetic-render depth evaluation; no mesh or real-photo accuracy claim",
+  "identity_scope": "Disjoint scan IDs; real-person identity mapping is unavailable",
+  "extra_metric_definition": "Extra MAE/RMSE/P95 are per-view statistics averaged within scans, then across scans; mean P95 is not a pooled-pixel percentile",
+  "prediction_artifact_layout": "{official,fine_tuned}/predictions/<scan>/<view>.npy"
+}

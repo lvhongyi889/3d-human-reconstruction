@@ -1,0 +1,5 @@
+torch==2.8.0+cu128
+numpy==2.3.2
+Pillow==11.3.0
+opencv-python-headless==4.11.0.86
+einops==0.8.1

@@ -3,3 +3,6 @@
 *.sh text eol=lf
 # Training verifies the published split files byte for byte.
 results/demo_1/casdiffmvs_split/*.json -text whitespace=cr-at-eol
+# Frozen experiment artifacts retain their original bytes and SHA-256 values.
+results/demo_2_Cas/** -text whitespace=cr-at-eol
+results/demo_2_Cas/figures/*.svg -diff

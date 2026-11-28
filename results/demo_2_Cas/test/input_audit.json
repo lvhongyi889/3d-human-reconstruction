@@ -1,0 +1,8 @@
+{
+  "test_scans": 56,
+  "reference_views": 2016,
+  "finite_native1k_targets": true,
+  "all_gt_inside_declared_depth_bounds": true,
+  "parameters_changed": false,
+  "seconds": 11.90599999999904
+}

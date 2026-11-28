@@ -1,0 +1,40 @@
+{
+  "approved_split": {
+    "train": 441,
+    "validation": 56,
+    "test": 56
+  },
+  "width_height": [
+    768,
+    1024
+  ],
+  "sources_per_reference": 4,
+  "initial_checkpoint_sha256": "ffb694f960ebf05d221adb7cfee6b483bdb322bcd6b9598ad48c6776d1243fdf",
+  "pointr_outputs_used": false,
+  "part3_used": false,
+  "test_assets_uploaded": false,
+  "pilot": {
+    "variants": [
+      "official_loss",
+      "contour_weight2_final_stage"
+    ],
+    "updates_each": 200,
+    "feature_encoder_frozen": true,
+    "learning_rate": 1e-05
+  },
+  "full": {
+    "epochs": 2,
+    "max_updates": 3970,
+    "encoder_learning_rate": 2e-06,
+    "other_learning_rate": 1e-05,
+    "early_stopping_full_validation_patience": 4
+  },
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "batch_size": 2,
+  "accumulation": 4,
+  "precision": "FP32 with TF32",
+  "validation_monitor_views": 36,
+  "full_validation_views": 2016,
+  "trainer_sha256": "aa1fd93611627708964ecf888634674aef88b64db3434c782e71bb4cf04b2dba"
+}
