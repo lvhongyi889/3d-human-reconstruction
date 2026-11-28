@@ -1,0 +1,25 @@
+{
+  "split_sha256": {
+    "train": "d1dde3c4eb7ca1f9636411b2a82a479a641737b37ecebdcf99b2e18a50a42c38",
+    "validation": "3fdc2277b2bff57a11d8d5f5a533e79939d44fafba7beb0996985e3f20c567cb",
+    "test": "0daee77cd39f52b6db172bd2d0a7b27ad62296d2d824081a1d269f9527fc0b6c"
+  },
+  "fine_tuned_sha256": "380af2002da227e52496a00b2f0690d3560cc95d3bc2315d9c3440cbfe9d11f6",
+  "official_sha256": "00878bab903b1d384cd6bb9ea092e247a9036d429cb8bcc3d6dcbb81f67e556d",
+  "evaluator_sha256": "5800a4029ba7d261bbb65f0ddb0984d8bb4477917c48a5cb136761588c0c8436",
+  "trainer_sha256": "0f265eb031d2f8b911eb4cf686ae97a9ccf30679b5ecd8d5e0fa80179269dc2e",
+  "training_manifest_sha256": "3e44f06ff2c273935ea1f5872cfc059f23a101246e682d66d658489367a30bd5",
+  "policy": "Frozen before opening test captures; paired official and fine-tuned weights; no test model selection",
+  "width_height": [
+    768,
+    1024
+  ],
+  "source_views": 4,
+  "reference_views": 2016,
+  "depth_range": "fixed capture.depth_bounds in training and evaluation; no automatic refinement",
+  "raster_pixel_center": 0.5,
+  "predictions": "Unmasked camera-Z float32 numpy arrays; zlib compressed without loss",
+  "metric_policy": "Foreground overall/inner5px contour/interior, scan-macro",
+  "test_used_for_training": false,
+  "pointr_outputs_used": false
+}

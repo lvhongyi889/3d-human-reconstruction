@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "test_scans": 56,
+  "reference_views": 2016,
+  "width_height": [
+    768,
+    1024
+  ],
+  "sources_per_reference": 4,
+  "selected_variant": "B",
+  "official": {
+    "absrel": 0.013081379645714295,
+    "contour_absrel": 0.014303251908029528,
+    "interior_absrel": 0.012926965541039486,
+    "within_1pct": 0.520400407282994,
+    "valid_fraction": 1.0
+  },
+  "fine_tuned": {
+    "absrel": 0.0031111849493555624,
+    "contour_absrel": 0.004828441169332722,
+    "interior_absrel": 0.002874774993553321,
+    "within_1pct": 0.9607669466337756,
+    "valid_fraction": 1.0
+  },
+  "relative_reduction_pct": {
+    "absrel": 76.21669094838293,
+    "contour_absrel": 66.24235383408062,
+    "interior_absrel": 77.76140901415172
+  },
+  "improved_scans": {
+    "absrel": 56,
+    "contour_absrel": 56,
+    "interior_absrel": 56
+  },
+  "within_1pct_gain_percentage_points": 44.036653935078164,
+  "checkpoint_sha256": "380af2002da227e52496a00b2f0690d3560cc95d3bc2315d9c3440cbfe9d11f6",
+  "test_used_for_model_selection": false,
+  "scope": "Calibrated synthetic camera-Z depth; no test mesh or real-photo evaluation",
+  "identity_scope": "Disjoint scan IDs; real-person identity mapping unavailable"
+}

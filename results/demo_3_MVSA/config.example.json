@@ -1,0 +1,12 @@
+{
+  "mvs": {
+    "hero": {
+      "source_archive": "assets/official_source_5bd49bb.zip",
+      "checkpoint": "assets/mvsanywhere_hero.ckpt",
+      "checkpoint_sha256": "00878bab903b1d384cd6bb9ea092e247a9036d429cb8bcc3d6dcbb81f67e556d",
+      "dino_source_archive": "assets/dinov2_2302b6bf.zip",
+      "hub": "hub",
+      "python_paths": []
+    }
+  }
+}

@@ -28,6 +28,8 @@
 
 CasDiffMVS 的 1K 人体微调、441/56/56 数据划分及独立测试结果见 [demo_2_Cas](results/demo_2_Cas/README.md)。
 
+MVSA（MVSAnywhere Hero）按相同划分重新微调的训练代码、权重校验及独立测试结果见 [demo_3_MVSA](results/demo_3_MVSA/README.md)。
+
 ## 目录索引
 
 | 目录 | 内容 |

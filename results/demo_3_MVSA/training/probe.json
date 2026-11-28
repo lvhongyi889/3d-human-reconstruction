@@ -1,0 +1,23 @@
+{
+  "batch_size": 2,
+  "effective_batch": 8,
+  "results": [
+    {
+      "batch_size": 2,
+      "safe": true,
+      "peak_reserved_mib": 4572.0,
+      "seconds": 2.052458886988461,
+      "training_absrel": 0.012516793794929981,
+      "gradient_norm": 1.214440941810608,
+      "decoder_weights_updated": true
+    }
+  ],
+  "precision": "FP32 with TF32",
+  "width_height": [
+    768,
+    1024
+  ],
+  "probe_weights_discarded": true,
+  "source_checkpoint_sha256": "00878bab903b1d384cd6bb9ea092e247a9036d429cb8bcc3d6dcbb81f67e556d",
+  "trainer_sha256": "0f265eb031d2f8b911eb4cf686ae97a9ccf30679b5ecd8d5e0fa80179269dc2e"
+}

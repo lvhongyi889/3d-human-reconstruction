@@ -1,0 +1,11 @@
+{
+  "git_ref": "demo_3_MVSA",
+  "assets": {
+    "demo_3_MVSA_results.zip": {
+      "bytes": 366751,
+      "sha256": "e237769068208059cc892f099c855d99bf45f51422b19b19529470910614457a",
+      "url": "https://github.com/lvhongyi889/3d-human-reconstruction/releases/download/demo_3_MVSA/demo_3_MVSA_results.zip"
+    }
+  },
+  "bundle_note": "release_assets.json is outside the ZIP to avoid a self-referential archive digest."
+}

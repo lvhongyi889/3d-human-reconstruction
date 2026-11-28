@@ -1,0 +1,33 @@
+{
+  "seed": 20261128,
+  "width_height": [
+    768,
+    1024
+  ],
+  "views_per_scan": 36,
+  "source_views": 4,
+  "batch_size": 2,
+  "effective_batch": 8,
+  "precision": "FP32 with TF32",
+  "optimizer": "AdamW",
+  "learning_rate": 5e-06,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "batchnorm": "frozen running statistics",
+  "feature_flip": false,
+  "loss": "four-scale logL1 + gradient/6 + 0.1*cosine normal; B doubles logL1 contour weight",
+  "depth_range": "fixed capture.depth_bounds in training and evaluation; no automatic refinement",
+  "raster_pixel_center": 0.5,
+  "matching_scale": 0.25,
+  "depth_bins": 64,
+  "trainable_parameters": 11167172,
+  "pilot_updates_each": 200,
+  "full_epochs": 2,
+  "full_updates": 3970,
+  "warmup_updates": 100,
+  "cosine_final_lr_fraction": 0.1,
+  "full_validation_interval": 250,
+  "early_stop_checks": 4,
+  "test_assets_loaded": false,
+  "pointr_outputs_used": false
+}

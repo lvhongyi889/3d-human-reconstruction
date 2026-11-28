@@ -1,0 +1,12 @@
+{
+  "filename": "mvsa_thuman_1k_best.ckpt",
+  "bytes": 812858056,
+  "sha256": "380af2002da227e52496a00b2f0690d3560cc95d3bc2315d9c3440cbfe9d11f6",
+  "availability": "Retained in the experiment environment; not redistributed in Git or Release",
+  "upstream_license_url": "https://github.com/nianticlabs/mvsanywhere/blob/5bd49bba0992aa56060e1aa3bb40b2150b04726f/LICENSE",
+  "format": "PyTorch checkpoint: complete state_dict, hyper_parameters.opts, training_metadata, validation, selected_from",
+  "initial_checkpoint_sha256": "00878bab903b1d384cd6bb9ea092e247a9036d429cb8bcc3d6dcbb81f67e556d",
+  "upstream_commit": "5bd49bba0992aa56060e1aa3bb40b2150b04726f",
+  "trainer_sha256": "0f265eb031d2f8b911eb4cf686ae97a9ccf30679b5ecd8d5e0fa80179269dc2e",
+  "evaluator_sha256": "5800a4029ba7d261bbb65f0ddb0984d8bb4477917c48a5cb136761588c0c8436"
+}

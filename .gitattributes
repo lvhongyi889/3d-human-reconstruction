@@ -6,3 +6,8 @@ results/demo_1/casdiffmvs_split/*.json -text whitespace=cr-at-eol
 # Frozen experiment artifacts retain their original bytes and SHA-256 values.
 results/demo_2_Cas/** -text whitespace=cr-at-eol
 results/demo_2_Cas/figures/*.svg -diff
+# MVSA records and frozen-source checks retain exact experiment bytes.
+results/demo_3_MVSA/** -text whitespace=cr-at-eol
+results/demo_3_MVSA/figures/*.svg -diff
+# Preserve upstream console output, including its original spacing.
+results/demo_3_MVSA/training/*console.txt -whitespace

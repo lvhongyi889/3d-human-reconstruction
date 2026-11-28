@@ -1,0 +1,11 @@
+{
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "gpu_memory_bytes": 33794359296,
+  "trainable_parameters": 11167172,
+  "precision": "FP32 with TF32",
+  "freeze_file": "requirements-tested.txt",
+  "note": "pip freeze includes inherited base-environment packages and local Conda build paths; it is an environment record, not a portable install lock."
+}

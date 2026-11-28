@@ -1,0 +1,10 @@
+demo_3_MVSA: independent 56-scan test
+
+Metric | Official | Fine-tuned | Relative reduction
+absrel | 0.013081380 | 0.003111185 | 76.22%
+contour_absrel | 0.014303252 | 0.004828441 | 66.24%
+interior_absrel | 0.012926966 | 0.002874775 | 77.76%
+
+Within 1%: 52.0400% -> 96.0767%
+Improved scans: {'absrel': 56, 'contour_absrel': 56, 'interior_absrel': 56}
+Metrics are scan-macro averages; contour is the foreground inner 5px band.
