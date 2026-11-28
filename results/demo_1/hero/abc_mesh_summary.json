@@ -1,0 +1,426 @@
+{
+  "baseline": {
+    "per_scan": {
+      "0000": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 15.828387573361397,
+          "poisson_seconds": 20.052149079740047
+        },
+        "mesh_sha256": "fd4be87bb5059220dc1c8378ec0338790d2fc26570dfad42c28f436171621fe5",
+        "views": 36,
+        "mesh_vertices": 579363,
+        "mesh_triangles": 1157834,
+        "fusion": {
+          "raw_points": 215339,
+          "kept_points": 215089,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.0025981485264518424,
+          "mean_completion_h": 0.002620988969015941,
+          "0.005": {
+            "precision": 0.9144133333333333,
+            "recall": 0.9128866666666666,
+            "fscore": 0.913649362252747
+          },
+          "0.01": {
+            "precision": 0.9934266666666667,
+            "recall": 0.9929533333333334,
+            "fscore": 0.9931899436048379
+          }
+        }
+      },
+      "0013": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 15.608901120722294,
+          "poisson_seconds": 22.10306765884161
+        },
+        "mesh_sha256": "6d04a3cd15f251a509bc39d1b74d9c30ccf5684d5d8f3ab6c43128d2eba2d832",
+        "views": 36,
+        "mesh_vertices": 592342,
+        "mesh_triangles": 1183604,
+        "fusion": {
+          "raw_points": 225950,
+          "kept_points": 225669,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.003086454270267535,
+          "mean_completion_h": 0.003471297942723021,
+          "0.005": {
+            "precision": 0.8704466666666667,
+            "recall": 0.8496066666666666,
+            "fscore": 0.8599004189534174
+          },
+          "0.01": {
+            "precision": 0.98054,
+            "recall": 0.96602,
+            "fscore": 0.9732258453887884
+          }
+        }
+      },
+      "0018": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 17.72816990315914,
+          "poisson_seconds": 28.51980197429657
+        },
+        "mesh_sha256": "9fcb705cdb99dc06566d1198ae4a2f98fb5b140397f7c8d8d377ad8b5f47f32e",
+        "views": 36,
+        "mesh_vertices": 786490,
+        "mesh_triangles": 1570952,
+        "fusion": {
+          "raw_points": 294158,
+          "kept_points": 293906,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.0037749829655902446,
+          "mean_completion_h": 0.0036297886540243023,
+          "0.005": {
+            "precision": 0.7841066666666666,
+            "recall": 0.7898733333333333,
+            "fscore": 0.7869794361921865
+          },
+          "0.01": {
+            "precision": 0.9617533333333333,
+            "recall": 0.9724333333333334,
+            "fscore": 0.96706384745124
+          }
+        }
+      }
+    },
+    "meshes": 3,
+    "mean_fscore_005": 0.8535097391327836,
+    "mean_recall_005": 0.8507888888888888
+  },
+  "A": {
+    "per_scan": {
+      "0000": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 14.670578710734844,
+          "poisson_seconds": 18.778909891843796
+        },
+        "mesh_sha256": "2e90265b8f90334d6eb760ef65a9303c1897b5d92a73b1cfceb8dc375c7ae185",
+        "views": 36,
+        "mesh_vertices": 569918,
+        "mesh_triangles": 1138912,
+        "fusion": {
+          "raw_points": 213778,
+          "kept_points": 213483,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.002465625913923776,
+          "mean_completion_h": 0.0025195795798848377,
+          "0.005": {
+            "precision": 0.9335866666666667,
+            "recall": 0.9255333333333333,
+            "fscore": 0.9295425572911438
+          },
+          "0.01": {
+            "precision": 0.9970466666666666,
+            "recall": 0.9962533333333333,
+            "fscore": 0.99664984212668
+          }
+        }
+      },
+      "0013": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 11.648363761603832,
+          "poisson_seconds": 19.217847019433975
+        },
+        "mesh_sha256": "6e2b21014e04687851469d7ec42a20c10b993d520ec1f0875798bbe42a53996c",
+        "views": 36,
+        "mesh_vertices": 606672,
+        "mesh_triangles": 1212588,
+        "fusion": {
+          "raw_points": 225500,
+          "kept_points": 225269,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.0027651821181922704,
+          "mean_completion_h": 0.0032612835330384365,
+          "0.005": {
+            "precision": 0.90382,
+            "recall": 0.8689333333333333,
+            "fscore": 0.8860333928766175
+          },
+          "0.01": {
+            "precision": 0.9872266666666667,
+            "recall": 0.96628,
+            "fscore": 0.9766410319903354
+          }
+        }
+      },
+      "0018": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 18.9905616492033,
+          "poisson_seconds": 26.323353074491024
+        },
+        "mesh_sha256": "08210874ad474741a955dc78760fe524c1cb9867271aff021fcd2cf65baf8875",
+        "views": 36,
+        "mesh_vertices": 777525,
+        "mesh_triangles": 1553494,
+        "fusion": {
+          "raw_points": 291794,
+          "kept_points": 291555,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.0034633466881311037,
+          "mean_completion_h": 0.0034002662890074867,
+          "0.005": {
+            "precision": 0.8305266666666666,
+            "recall": 0.8228066666666667,
+            "fscore": 0.8266486429569893
+          },
+          "0.01": {
+            "precision": 0.96664,
+            "recall": 0.97322,
+            "fscore": 0.9699188403286836
+          }
+        }
+      }
+    },
+    "meshes": 3,
+    "mean_fscore_005": 0.8807415310415835,
+    "mean_recall_005": 0.8724244444444444
+  },
+  "B": {
+    "per_scan": {
+      "0000": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 16.676640935242176,
+          "poisson_seconds": 24.157571464776993
+        },
+        "mesh_sha256": "319f2e8982b5124702582a2d82b40f6eae18fa4d2e4ab3dff9e47144a7e31f53",
+        "views": 36,
+        "mesh_vertices": 538057,
+        "mesh_triangles": 1075334,
+        "fusion": {
+          "raw_points": 201166,
+          "kept_points": 200901,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.002396686133282404,
+          "mean_completion_h": 0.00242365070834095,
+          "0.005": {
+            "precision": 0.9406933333333334,
+            "recall": 0.9396266666666667,
+            "fscore": 0.9401596974510248
+          },
+          "0.01": {
+            "precision": 0.9972266666666667,
+            "recall": 0.9975266666666667,
+            "fscore": 0.9973766441074864
+          }
+        }
+      },
+      "0013": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 12.417889580130577,
+          "poisson_seconds": 16.81666047871113
+        },
+        "mesh_sha256": "3d601264e47d5b317e2bb6b65190f76a2ec96e6f76ae6dcfaaddfdf56ed50367",
+        "views": 36,
+        "mesh_vertices": 540148,
+        "mesh_triangles": 1079708,
+        "fusion": {
+          "raw_points": 202254,
+          "kept_points": 202058,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.002550592911148679,
+          "mean_completion_h": 0.0029808132664678132,
+          "0.005": {
+            "precision": 0.9251466666666667,
+            "recall": 0.8973866666666667,
+            "fscore": 0.9110552528104958
+          },
+          "0.01": {
+            "precision": 0.99112,
+            "recall": 0.9748266666666666,
+            "fscore": 0.9829058155528125
+          }
+        }
+      },
+      "0018": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 14.411164306104183,
+          "poisson_seconds": 22.660993047058582
+        },
+        "mesh_sha256": "448ea135393063952929946b67b8c3e4fdef0063b29152950f77ab55771ab6bc",
+        "views": 36,
+        "mesh_vertices": 744066,
+        "mesh_triangles": 1487084,
+        "fusion": {
+          "raw_points": 274128,
+          "kept_points": 273952,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.0032177328492067614,
+          "mean_completion_h": 0.003162581137497242,
+          "0.005": {
+            "precision": 0.8609533333333333,
+            "recall": 0.8513733333333333,
+            "fscore": 0.8561365345916602
+          },
+          "0.01": {
+            "precision": 0.97456,
+            "recall": 0.98424,
+            "fscore": 0.9793760816826628
+          }
+        }
+      }
+    },
+    "meshes": 3,
+    "mean_fscore_005": 0.9024504949510602,
+    "mean_recall_005": 0.8961288888888889
+  },
+  "C": {
+    "per_scan": {
+      "0000": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 13.98091021925211,
+          "poisson_seconds": 16.22717286646366
+        },
+        "mesh_sha256": "430d2e04f78cd5c90c67884746f08415241dfc60c4c6bb219b6c2f0371c87f3b",
+        "views": 36,
+        "mesh_vertices": 531160,
+        "mesh_triangles": 1061736,
+        "fusion": {
+          "raw_points": 198242,
+          "kept_points": 197953,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.0023238753414109568,
+          "mean_completion_h": 0.0023781679309708248,
+          "0.005": {
+            "precision": 0.9502266666666667,
+            "recall": 0.94294,
+            "fscore": 0.946569310397042
+          },
+          "0.01": {
+            "precision": 0.9978666666666667,
+            "recall": 0.9980266666666666,
+            "fscore": 0.9979466602534983
+          }
+        }
+      },
+      "0013": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 12.860433101654053,
+          "poisson_seconds": 16.021056674420834
+        },
+        "mesh_sha256": "eaf750a982c21680d47a59274a99376ef001afda1e676f4c06965974232373b4",
+        "views": 36,
+        "mesh_vertices": 519834,
+        "mesh_triangles": 1039264,
+        "fusion": {
+          "raw_points": 195132,
+          "kept_points": 194919,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.002535579902868425,
+          "mean_completion_h": 0.002967033537278497,
+          "0.005": {
+            "precision": 0.9295733333333334,
+            "recall": 0.9007733333333333,
+            "fscore": 0.9149467533047776
+          },
+          "0.01": {
+            "precision": 0.99498,
+            "recall": 0.9768933333333333,
+            "fscore": 0.9858537182577649
+          }
+        }
+      },
+      "0018": {
+        "backend": "hero",
+        "attempt": "attempt_01",
+        "timing": {
+          "fusion_and_filter_seconds": 15.70839499682188,
+          "poisson_seconds": 25.1128653511405
+        },
+        "mesh_sha256": "1e2de6ddfe7bce681ab12d1da330ef20f16904abc8627036ced007508ced19f1",
+        "views": 36,
+        "mesh_vertices": 726595,
+        "mesh_triangles": 1451978,
+        "fusion": {
+          "raw_points": 272134,
+          "kept_points": 271961,
+          "minimum_different_views": 3,
+          "internal_consistency_only": true,
+          "raw_points_and_rejected_points_preserved": true
+        },
+        "mesh": {
+          "mean_accuracy_h": 0.003197927610831435,
+          "mean_completion_h": 0.0031001084029949975,
+          "0.005": {
+            "precision": 0.86672,
+            "recall": 0.8599733333333334,
+            "fscore": 0.8633334861237665
+          },
+          "0.01": {
+            "precision": 0.9748266666666666,
+            "recall": 0.9860466666666666,
+            "fscore": 0.9804045665820105
+          }
+        }
+      }
+    },
+    "meshes": 3,
+    "mean_fscore_005": 0.9082831832751953,
+    "mean_recall_005": 0.9012288888888889
+  }
+}

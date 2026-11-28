@@ -132,7 +132,7 @@ def run(job_path):
         visibility_only_fallback_faces=int((evidence==2).sum()),gray_unknown_faces=int((evidence==0).sum()),
         colored_face_fraction=float((evidence>0).mean()),appearance_coverage_is_not_geometry_accuracy=True,
         color_correction=False,automatic_hole_depth_filling=False,source_geometry_changed=False))
-    if job.get('blender'):
+    if job.get('blender') and job.get('preview', True):
         command([job['blender'],'-b','-t',str(job['resources']['cpu_threads']),'--python',Path(__file__).with_name('preview.py'),'--',out],
             out/'preview.log',600,job['resources']['cpu_threads'],job['resources']['max_process_memory_gb'])
 

@@ -1,0 +1,14 @@
+{
+  "0013_six_backend_geometry.zip": {
+    "bytes": 57279055,
+    "sha256": "a9fb7408c2e4b95b6a6819b4470eb86364b5d575e7ec8f21be9db378a7ce948b"
+  },
+  "1k_dual_textured_meshes.zip": {
+    "bytes": 429497376,
+    "sha256": "b2a584533f71786b8cea958545c4d5323a2ad60459e99af580983bb352be2c42"
+  },
+  "1k_three_level_textured_meshes.zip": {
+    "bytes": 373466594,
+    "sha256": "04d005133f3da3f00545bdbee6206afa834f58f6909e51f799fb549e02f95aff"
+  }
+}

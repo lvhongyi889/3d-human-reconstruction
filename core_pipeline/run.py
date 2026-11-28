@@ -37,8 +37,10 @@ def config(path,args):
     mvs=cfg['mvs']
     require(mvs['backend'] in ('colmap','mvsanywhere_hero'),'未知 MVS 深度后端。')
     if mvs['backend']=='mvsanywhere_hero':
+        from hero import depth_range_settings
         require(not cfg['existing'],'Hero 需要照片/视频或已标定影像入口。')
         h=mvs['hero']
+        depth_range_settings(h)
         for key in ('python','source_archive','checkpoint','hub','ffmpeg','dino_source_archive'):
             if h.get(key):h[key]=str((path.parent/h[key]).resolve())
         h['python_paths']=[str((path.parent/p).resolve()) for p in h['python_paths']]

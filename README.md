@@ -24,6 +24,8 @@
 
 首次克隆后的环境配置、分支开发与回滚命令见 [Git 协作说明](docs/git-workflow.md)。
 
+六个深度后端的点云、网格和贴图实验见 [demo_1 结果](results/demo_1/README.md)。
+
 ## 目录索引
 
 | 目录 | 内容 |

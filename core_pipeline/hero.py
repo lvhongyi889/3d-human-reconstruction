@@ -1,9 +1,10 @@
-"""Run the pinned MVSAnywhere Hero checkpoint on an undistorted COLMAP workspace."""
+"""Run MVSAnywhere Hero on an undistorted COLMAP workspace."""
 import argparse
 import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import sys
 import tempfile
 import time
@@ -27,6 +28,14 @@ def require(condition, message):
         raise RuntimeError(message)
 
 
+def depth_range_settings(settings):
+    mode = settings.get('depth_range_mode', 'auto')
+    steps = settings.get('refinement_steps', 1)
+    require(mode in ('auto', 'silhouette_hull'), 'Hero 深度范围模式必须是 auto 或 silhouette_hull。')
+    require(type(steps) is int and steps in (0, 1), 'Hero 自动深度范围细化次数必须是 0 或 1。')
+    return mode, steps
+
+
 def asset_files(settings):
     hub = Path(settings['hub'])
     files = {
@@ -42,11 +51,15 @@ def asset_files(settings):
 def check_assets(settings, verify_hashes=False):
     for key in ('hub', 'source_archive', 'checkpoint'):
         require(settings.get(key), f'请配置 mvs.hero.{key}')
+    checkpoint_hash = settings.get('checkpoint_sha256', ASSETS['checkpoint'])
+    require(isinstance(checkpoint_hash, str) and re.fullmatch(r'[0-9a-fA-F]{64}', checkpoint_hash),
+            'mvs.hero.checkpoint_sha256 必须是 64 位十六进制 SHA-256。')
+    expected = {**ASSETS, 'checkpoint': checkpoint_hash.lower()}
     for name, path in asset_files(settings).items():
         require(path.is_file(), f'缺少 Hero 运行文件：{path}')
         if verify_hashes:
             with path.open('rb') as stream:
-                require(hashlib.file_digest(stream, 'sha256').hexdigest() == ASSETS[name],
+                require(hashlib.file_digest(stream, 'sha256').hexdigest() == expected[name],
                         f'Hero 文件 SHA-256 不符：{path}')
     dino_source = Path(settings['hub']) / 'facebookresearch_dinov2_main'
     require((dino_source / 'hubconf.py').is_file() or
@@ -57,6 +70,20 @@ def check_assets(settings, verify_hashes=False):
     for key in ('python', 'ffmpeg'):
         if settings.get(key):
             require(Path(settings[key]).is_file(), f'Hero {key} 路径不存在：{settings[key]}')
+    return expected
+
+
+def configure_checkpoint_options(checkpoint):
+    options = checkpoint['hyper_parameters']['opts']
+    options.da_weights_path = None  # The checkpoint includes the full model state.
+    grid = checkpoint['state_dict']['compute_normals.backproject.pix_coords_13N']
+    saved_width, saved_height = (int(grid[0, axis, -1] + 0.5) for axis in (0, 1))
+    configured_size = (int(options.image_width * options.prediction_scale),
+                       int(options.image_height * options.prediction_scale))
+    if configured_size != (saved_width, saved_height):
+        # Fine-tuning exports can store the inference scale with the original training buffers.
+        options.prediction_scale = max(saved_width / options.image_width, saved_height / options.image_height)
+    return options
 
 
 def extract_archive(archive, target):
@@ -130,8 +157,11 @@ def write_map(path, array):
 
 
 def infer(job):
+    from hero_depth_range import predict_with_depth_range, silhouette_hull_depth_ranges
+
     settings = job['settings']
-    check_assets(settings, verify_hashes=True)
+    range_mode, refinement_steps = depth_range_settings(settings)
+    asset_hashes = check_assets(settings, verify_hashes=True)
     os.environ.setdefault('PWD', str(Path.cwd()))  # Upstream tuple loader reads PWD on all platforms.
     gpu = settings.get('gpu')
     if gpu:
@@ -143,6 +173,7 @@ def infer(job):
     results = Path(job['results'])
     results.mkdir()
     cameras = job['cameras']
+    depth_ranges = silhouette_hull_depth_ranges(cameras, masks) if range_mode == 'silhouette_hull' else {}
     by_id = {str(c['image_id']): c for c in cameras}
     by_name = {c['name']: c for c in cameras}
     with tempfile.TemporaryDirectory(prefix='hero-source-') as temp:
@@ -177,9 +208,14 @@ def infer(job):
             c['image_id'] in poses['images'] and poses['images'][c['image_id']].name == c['name']
             for c in cameras), 'Hero 输入相机与 COLMAP 二进制模型的图像表不一致。')
         sources = select_sources(cameras, poses['images'], job.get('fixed_sources'))
+        reference_names = job.get('reference_images', list(sources))
+        require(isinstance(reference_names, list) and reference_names and
+                all(isinstance(name, str) and name in sources for name in reference_names) and
+                len(reference_names) == len(set(reference_names)), 'Hero 参考图子集为空、重复或包含未知图像。')
+        reference_sources = {name: sources[name] for name in reference_names}
         (staging / 'test_hero.txt').write_text(''.join(
             'scene:0 ' + ' '.join(str(by_name[n]['image_id']) for n in [name, *group]) + '\n'
-            for name, group in sources.items()), encoding='ascii')
+            for name, group in reference_sources.items()), encoding='ascii')
 
         class WorkspaceDataset(ColmapDataset):
             def load_capture_poses(self, scan_id):
@@ -189,8 +225,7 @@ def infer(job):
                 return str(workspace / 'images' / by_id[str(frame_id)]['name'])
 
         checkpoint = torch.load(settings['checkpoint'], map_location='cpu', weights_only=False, mmap=True)
-        options = checkpoint['hyper_parameters']['opts']
-        options.da_weights_path = None  # Initialization comes from the full strict Hero state dict.
+        options = configure_checkpoint_options(checkpoint)
         require(not options.fast_cost_volume, 'Hero checkpoint 的代价体配置不符。')
         hub_load = torch.hub.load
         dino_source_path = Path(settings['hub']) / 'facebookresearch_dinov2_main'
@@ -211,17 +246,17 @@ def infer(job):
         dataset = WorkspaceDataset(str(staging), 'test', '_hero.txt', limit_to_scan_id='scene:0',
             tuple_info_file_location=str(staging), num_images_in_tuple=5, image_width=width, image_height=height,
             prediction_scale=1.0, matching_scale=options.matching_scale, pass_frame_id=True, disable_flip=True)
-        require(len(dataset) == len(cameras), 'Hero 参考图数量不符。')
+        require(len(dataset) == len(reference_sources), 'Hero 参考图数量不符。')
         normals = NormalGenerator(height, width).cuda().eval()
         stereo = workspace / 'stereo'
         for folder in ('depth_maps', 'normal_maps'):
             (stereo / folder).mkdir(parents=True, exist_ok=True)
-        (stereo / 'fusion.cfg').write_text('\n'.join(sources) + '\n', encoding='utf-8')
-        report = dict(backend='mvsanywhere_hero', official_commit=COMMIT, asset_sha256=ASSETS,
+        (stereo / 'fusion.cfg').write_text('\n'.join(reference_sources) + '\n', encoding='utf-8')
+        report = dict(backend='mvsanywhere_hero', official_commit=COMMIT, asset_sha256=asset_hashes,
             torch=torch.__version__, cuda=torch.version.cuda, gpu_name=device.name,
             gpu_uuid=str(device.uuid), image_size=[width, height], depth_units='COLMAP camera Z in SfM units',
             source_selection='fixed' if job.get('fixed_sources') is not None else 'shared_sparse_tracks',
-            refinement_steps=1, fusion_filename_suffix=SUFFIX, views={})
+            depth_range_mode=range_mode, refinement_steps=refinement_steps, fusion_filename_suffix=SUFFIX, views={})
         with torch.inference_mode():
             for current, source in DataLoader(dataset, batch_size=1, num_workers=0):
                 camera = by_id[current['frame_id_string'][0]]
@@ -238,8 +273,8 @@ def infer(job):
                 source = {k: v.cuda().float() for k, v in source.items() if torch.is_tensor(v)}
                 torch.cuda.reset_peak_memory_stats()
                 start = time.monotonic()
-                prediction = model('test', current, source, unbatched_matching_encoder_forward=True,
-                                   return_mask=True, num_refinement_steps=1)
+                bounds = depth_ranges.get(name)
+                prediction = predict_with_depth_range(model, current, source, refinement_steps, bounds, return_mask=True)
                 tensor = prediction['depth_pred_s0_b1hw']
                 depth = tensor[0, 0].cpu().numpy()
                 require(depth.shape == (height, width) and np.isfinite(depth).all() and (depth > 0).all(),
@@ -257,10 +292,12 @@ def infer(job):
                     output.parent.mkdir(parents=True, exist_ok=True)
                     write_map(output, data)
                 report['views'][name] = dict(sources=source_names, valid_fusion_pixels=int(valid.sum()),
-                    seconds=time.monotonic() - start, torch_peak_reserved_bytes=torch.cuda.max_memory_reserved())
+                    seconds=time.monotonic() - start, torch_peak_reserved_bytes=torch.cuda.max_memory_reserved(),
+                    depth_range_source='silhouette_hull' if bounds is not None else 'auto',
+                    depth_range=[float(current['min_depth'].item()), float(current['max_depth'].item())])
                 print('Hero', name, report['views'][name], flush=True)
                 del current, source, prediction, tensor
-        require(set(report['views']) == set(by_name), 'Hero 深度输出缺少视图。')
+        require(set(report['views']) == set(reference_sources), 'Hero 深度输出缺少视图。')
     (results / 'report.json').write_text(json.dumps(report, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
 

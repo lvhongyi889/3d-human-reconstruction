@@ -37,6 +37,21 @@ def fixture(root,views=8,size=160):
     write_points(root/'points.ply',p,p,np.full(p.shape,150,np.uint8));return root
 
 class Checks(unittest.TestCase):
+    def test_hero_silhouette_bounds_cover_visible_surface_and_reject_repeated_pose(self):
+        from hero_depth_range import silhouette_hull_depth_ranges
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = fixture(directory)
+            cameras = load(root/'cameras.json')
+            ranges = silhouette_hull_depth_ranges(cameras, root/'masks')
+            self.assertEqual(set(ranges), {camera['name'] for camera in cameras})
+            for name, (near, far) in ranges.items():
+                depth = depth_map(root/'depth'/(name+'.geometric.bin'))
+                foreground = depth[depth > 0]
+                self.assertTrue(np.all((near <= foreground) & (foreground <= far)))
+            repeated = [dict(camera, cam_from_world=cameras[0]['cam_from_world']) for camera in cameras]
+            self.assertEqual(silhouette_hull_depth_ranges(repeated, root/'masks'), {})
+
     def test_hero_camera_grid_fixed_sources_and_depth_layout(self):
         from hero import image_size, select_sources, write_map
 

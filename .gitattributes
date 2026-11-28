@@ -1,3 +1,5 @@
 * text=auto
 *.py text eol=lf
 *.sh text eol=lf
+# Training verifies the published split files byte for byte.
+results/demo_1/casdiffmvs_split/*.json -text whitespace=cr-at-eol

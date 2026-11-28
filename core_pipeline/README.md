@@ -10,6 +10,8 @@ Hero 使用 Niantic 作者发布的源码和 Hero 权重。相机由 COLMAP 从�
 
 输出 `04_dense/hero_raw` 保留逐图原始深度、相机、源图列表及权重校验记录。融合使用掩码内的 Hero 深度及由深度计算的相机坐标系法向。输出 `04_dense/points.ply` 是经过原有多视图深度和 RGB 检查的彩色点云，后续沿用泊松与原图贴图。默认配置仍选择 COLMAP PatchMatch。
 
+静态人体的环绕采集可以把 `mvs.hero.depth_range_mode` 设置为 `silhouette_hull`。Hero 用去畸变后的掩码和相机估计每张图的相机 Z 深度范围，并在 `hero_raw/report.json` 记录范围及来源。轮廓无法提供可靠范围的视图使用自动范围。`mvs.hero.refinement_steps` 可设为 `0` 或 `1`，用于自动范围推理和回退，默认 `1`。
+
 本机照片入口，视频可把 `--images` 改成 `--video`。
 
 ```powershell
