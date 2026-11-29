@@ -32,6 +32,8 @@ MVSA（MVSAnywhere Hero）按相同划分重新微调的训练代码、权重校
 
 PatchmatchNet 按相同划分进行原生 1K 人体域微调，训练代码、最佳权重及独立测试结果见 [demo_4_PatchmatchNet](results/demo_4_PatchmatchNet/README.md)。
 
+MonoMVSNet 按相同划分进行原生 1K 人体域微调，独立测试整体 AbsRel 相对官方权重下降 66.07%，训练代码、权重与实验记录见 [demo_4_MonoMVSNet](results/demo_4_MonoMVSNet/README.md)。
+
 ## 目录索引
 
 | 目录 | 内容 |

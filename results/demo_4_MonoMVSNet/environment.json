@@ -1,0 +1,9 @@
+{
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "precision": "FP32 with TF32",
+  "python_major_minor": "3.12",
+  "provenance": "Torch and GPU recorded in training/manifest.json; Python 3.12 recorded in the console traceback.",
+  "shared_environment": "CasDiffMVS experiment venv",
+  "xformers_available": false
+}

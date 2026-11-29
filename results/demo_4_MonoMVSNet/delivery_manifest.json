@@ -1,0 +1,30 @@
+{
+  "verified_at": "2026-11-29T09:05:48.651123+00:00",
+  "files": {
+    "probe.json": "208517d885a07938ae28c4cac9fa926f47454b0b6c1a6946e34e7d856448eb84",
+    "manifest.json": "8ece270e88b373035d7778864156438f8cf37aef13aa2691f3ffdd49277c4865",
+    "status.json": "66c7a661a48f1a07f6b0f08c216d8e1bc7611fd7e1d9476cddb0d69cf49b138a",
+    "baseline.json": "b621fc9d94a6026e0887964d917f9ceffb515c24e44538c1aa1f230c05b90a4e",
+    "pilot_selection.json": "59860e363caf390088e5c55e6333a040383306f0f92fa85ff2ee8c4166c422a2",
+    "result.json": "16e7eb4681d4e34d18702866eaa791e866d53dc40ae3607cd03d4a93124ff93f",
+    "pilot_A/history.json": "14ec70ee3be3f566d848d54f7aeab8f3d268f811f567a818afa6c00fcbf3a9a8",
+    "pilot_A/full_validation.json": "d0b1a639b9bb368ecfcc1e3e54319043280a59aa786decedf10486a598d256cc",
+    "pilot_B/history.json": "eda2f434d8cc1e0d619de86d3d31927d43e74f7863f1fc8d3c9e8d96754b3e19",
+    "pilot_B/full_validation.json": "be1fc62e25d336bdf9d7a43f352d9a6891611e9694943f91c0a1904b255f4ace",
+    "full/history.json": "c888ef4ed5e7c66c027d1689da5d69fdaa0a363c34d1a38d1900b52736006ab6",
+    "test/frozen_manifest.json": "8ff281e591b8c136099c17b753e2e9ea51c94887120c2a0b91d74b6c64142c24",
+    "test/result.json": "406d1bfd5610712391149f9eb2b08745fb9571a7ddbb8c146373c7d0288cb73b",
+    "test/official/metrics.json": "a9485d001ce83e92309d0185399de34fdc9e00e60c1bacbe57cb0a71881e7231",
+    "test/fine_tuned/metrics.json": "44612fdaed4dd39b27c5e894856659b534b7c1aaf4a11b1b2a67d6203c3aa3b7",
+    "monomvsnet_thuman_1k_best.ckpt": "3df3d85e010d042084ba1b7be290c74838b617f179ef81fe09a5f3c8ff576264",
+    "code/train_monomvsnet_thuman.py": "27b62d00acba477f932b5e0b0c237c0bdf080ebad814a36eab11594a7519faa8",
+    "code/train_casdiffmvs_thuman.py": "aa1fd93611627708964ecf888634674aef88b64db3434c782e71bb4cf04b2dba",
+    "code/run.sh": "911a0771c5fbcc22f2082de266c34dd744c80045369308d1fc9074b88ee6449d",
+    "code/console.log": "5a5ad7567e6664e988e40433e6a12acc151258b360c9e40fe84e21cc80da7c58",
+    "splits/train.json": "d1dde3c4eb7ca1f9636411b2a82a479a641737b37ecebdcf99b2e18a50a42c38",
+    "splits/validation.json": "3fdc2277b2bff57a11d8d5f5a533e79939d44fafba7beb0996985e3f20c567cb",
+    "splits/test.json": "0daee77cd39f52b6db172bd2d0a7b27ad62296d2d824081a1d269f9527fc0b6c"
+  },
+  "raw_predictions": "/root/monomvs_thuman_1k_20261129/runs/test",
+  "raw_prediction_files": 4032
+}

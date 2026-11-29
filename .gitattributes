@@ -14,3 +14,6 @@ results/demo_3_MVSA/training/*console.txt -whitespace
 # PatchmatchNet records retain the bytes from the training server.
 results/demo_4_PatchmatchNet/** -text whitespace=cr-at-eol
 results/demo_4_PatchmatchNet/training/console.txt -whitespace
+# MonoMVSNet records retain their frozen hashes and original console spacing.
+results/demo_4_MonoMVSNet/** -text whitespace=cr-at-eol
+results/demo_4_MonoMVSNet/training/console.txt -whitespace

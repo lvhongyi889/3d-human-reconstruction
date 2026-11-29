@@ -1,0 +1,16 @@
+{
+  "git_ref": "demo_4_MonoMVSNet",
+  "assets": {
+    "demo_4_MonoMVSNet_best.ckpt": {
+      "bytes": 111069995,
+      "sha256": "3df3d85e010d042084ba1b7be290c74838b617f179ef81fe09a5f3c8ff576264",
+      "url": "https://github.com/lvhongyi889/3d-human-reconstruction/releases/download/demo_4_MonoMVSNet/demo_4_MonoMVSNet_best.ckpt"
+    },
+    "demo_4_MonoMVSNet_results.zip": {
+      "bytes": 506953,
+      "sha256": "42fb41ed10daab5e714a26641f393099f1b14b0f34c29da8ac9de77cb84d9aaf",
+      "url": "https://github.com/lvhongyi889/3d-human-reconstruction/releases/download/demo_4_MonoMVSNet/demo_4_MonoMVSNet_results.zip"
+    }
+  },
+  "bundle_note": "release_assets.json is stored outside the ZIP to avoid a self-referential archive hash."
+}

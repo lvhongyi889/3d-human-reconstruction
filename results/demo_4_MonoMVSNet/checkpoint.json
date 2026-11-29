@@ -1,0 +1,18 @@
+{
+  "file": "demo_4_MonoMVSNet_best.ckpt",
+  "bytes": 111069995,
+  "sha256": "3df3d85e010d042084ba1b7be290c74838b617f179ef81fe09a5f3c8ff576264",
+  "format": "PyTorch checkpoint",
+  "state_dict_key": "model",
+  "source_checkpoint_sha256": "823eaf210493d26866e3f7c8ea40dc49d2b8158cd6c2bcd6fef6bb3491665b70",
+  "upstream_commit": "04858189f0f69b9299750a7c5d2fd168c64086e7",
+  "variant": "B",
+  "source_step": 3970,
+  "selected_from": "full/best.ckpt",
+  "download": "https://github.com/lvhongyi889/3d-human-reconstruction/releases/download/demo_4_MonoMVSNet/demo_4_MonoMVSNet_best.ckpt",
+  "license_notices": [
+    "licenses/MonoMVSNet_MIT.txt",
+    "licenses/DepthAnythingV2_APACHE2.txt",
+    "licenses/TEED_MIT.txt"
+  ]
+}

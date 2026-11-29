@@ -1,0 +1,45 @@
+{
+  "test": {
+    "status": "completed",
+    "test_scans": 56,
+    "views_per_model": 2016,
+    "official": {
+      "absrel": 0.005981012738583444,
+      "contour_absrel": 0.013926226850878826,
+      "interior_absrel": 0.004848889025632124,
+      "within_1pct": 0.898853400265115,
+      "valid_fraction": 1.0
+    },
+    "fine_tuned": {
+      "absrel": 0.0020293304165240485,
+      "contour_absrel": 0.004376739112387197,
+      "interior_absrel": 0.0017098664441314961,
+      "within_1pct": 0.9669208157155398,
+      "valid_fraction": 1.0
+    },
+    "relative_reduction_pct": {
+      "absrel": 66.07045486740294,
+      "contour_absrel": 68.5719674162065,
+      "interior_absrel": 64.7369441723078
+    },
+    "completed_at": "2026-11-29T09:05:24.172663+00:00"
+  },
+  "improved_scans": {
+    "absrel": 56,
+    "contour_absrel": 56,
+    "interior_absrel": 56
+  },
+  "selected_variant": "B",
+  "selected_checkpoint": "demo_4_MonoMVSNet_best.ckpt",
+  "selected_from": "full/best.ckpt",
+  "validation": {
+    "absrel": 0.0018335006312909738,
+    "contour_absrel": 0.004110843764798707,
+    "interior_absrel": 0.0015175855833553275,
+    "within_1pct": 0.9708041123688079,
+    "valid_fraction": 1.0
+  },
+  "source_sha256": "823eaf210493d26866e3f7c8ea40dc49d2b8158cd6c2bcd6fef6bb3491665b70",
+  "checkpoint_sha256": "3df3d85e010d042084ba1b7be290c74838b617f179ef81fe09a5f3c8ff576264",
+  "last_full_update": 3970
+}
