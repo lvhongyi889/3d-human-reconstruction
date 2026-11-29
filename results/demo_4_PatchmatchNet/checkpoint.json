@@ -1,0 +1,13 @@
+{
+  "file": "demo_4_PatchmatchNet_best.ckpt",
+  "bytes": 1035827,
+  "sha256": "edec6fa2bc008977dfae9e22eace92ff24b15e48ab3fa0b68acca3aa648a3217",
+  "format": "PyTorch checkpoint",
+  "state_dict_key": "model",
+  "source_checkpoint_sha256": "477b056c62355d82649cdd00a01086a34183ac11f2ce0ddabbf84efb0248d8d4",
+  "upstream_commit": "8dc6cb40bdb7053e856598b378425c76a9dcf5e0",
+  "variant": "B",
+  "source_step": 3970,
+  "download": "https://github.com/lvhongyi889/3d-human-reconstruction/releases/download/demo_4_PatchmatchNet/demo_4_PatchmatchNet_best.ckpt",
+  "license_notice": "UPSTREAM_LICENSE.txt"
+}

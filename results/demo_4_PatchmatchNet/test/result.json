@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "test_scans": 56,
+  "views_per_model": 2016,
+  "official": {
+    "absrel": 0.0045464568519722115,
+    "contour_absrel": 0.009651359120868582,
+    "interior_absrel": 0.0038419136772068997,
+    "within_1pct": 0.9254777657975775,
+    "valid_fraction": 1.0
+  },
+  "fine_tuned": {
+    "absrel": 0.0029133090144575513,
+    "contour_absrel": 0.005864049601687714,
+    "interior_absrel": 0.002504309437127754,
+    "within_1pct": 0.9518502384087215,
+    "valid_fraction": 1.0
+  },
+  "relative_reduction_pct": {
+    "absrel": 35.921331504690635,
+    "contour_absrel": 39.24120397708324,
+    "interior_absrel": 34.81609303235553
+  },
+  "completed_at": "2026-11-28T21:35:38.043144+00:00"
+}

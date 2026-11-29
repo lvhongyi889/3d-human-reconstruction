@@ -1,0 +1,11 @@
+{
+  "fine_tuned_sha256": "edec6fa2bc008977dfae9e22eace92ff24b15e48ab3fa0b68acca3aa648a3217",
+  "official_sha256": "477b056c62355d82649cdd00a01086a34183ac11f2ce0ddabbf84efb0248d8d4",
+  "training_manifest_sha256": "7792cd4993fbc239c4c88f0550cae772b890f6e32a2d38b8f53d83202cd191af",
+  "evaluator_sha256": "a8f4faa87b6d90c0e5dec3a712cadf2188d75917235a42cd5fac1606a2d04eb6",
+  "data_loader_sha256": "aa1fd93611627708964ecf888634674aef88b64db3434c782e71bb4cf04b2dba",
+  "test_split_sha256": "0daee77cd39f52b6db172bd2d0a7b27ad62296d2d824081a1d269f9527fc0b6c",
+  "capture_receipt_sha256": "0a60a1d3ed18b1284e603d0ad508f78570f0904dfdfb947c368cf06ed411aee0",
+  "seed_policy": "123 + scan_id * 100 + view_id",
+  "depth_units": "camera Z in body-height units"
+}

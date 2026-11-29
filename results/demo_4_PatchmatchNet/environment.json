@@ -1,0 +1,11 @@
+{
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "torch_cuda": "12.8",
+  "opencv": "4.11.0",
+  "numpy": "2.3.2",
+  "pillow": "11.3.0",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "gpu_memory_mib": 32228,
+  "gpu_driver": "580.105.08"
+}

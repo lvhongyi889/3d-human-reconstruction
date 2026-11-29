@@ -1,0 +1,31 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "checkpoint.json": "5117368fe988cf6a96b1cc9758383afdb2b1cf7ea5e7817da2a2be75db29b4ca",
+    "environment.json": "11e4211a58028b49b0122e43bb7c6035a5062b28277e4a6d8e21a699c784f8b5",
+    "input_capture_checksums.json": "0a60a1d3ed18b1284e603d0ad508f78570f0904dfdfb947c368cf06ed411aee0",
+    "README.md": "0b174591a2c0c307c31504ece1f8801d8c74462b4cba9b6a9602b92642cab92d",
+    "splits/test.json": "0daee77cd39f52b6db172bd2d0a7b27ad62296d2d824081a1d269f9527fc0b6c",
+    "splits/train.json": "d1dde3c4eb7ca1f9636411b2a82a479a641737b37ecebdcf99b2e18a50a42c38",
+    "splits/validation.json": "3fdc2277b2bff57a11d8d5f5a533e79939d44fafba7beb0996985e3f20c567cb",
+    "test/by_scan.csv": "d985bc55a9d2f6507339682276b5a78818a9389ef8a74e0f64148ad09d048c54",
+    "test/fine_tuned_metrics.json": "e4b73f5392b19fb237656928370b3dedd39374db9854ab2cfebf5021e96eb32a",
+    "test/frozen_manifest.json": "580ce0682f4f2d440a63075da046baf0a74e2f5a1dc50f1adbba944c37196b31",
+    "test/official_metrics.json": "625a4353cbc400b1abfcc612f75c47d664fc5529e3760b3254799f8b1f46ccff",
+    "test/result.json": "cdb3a4aca6209bf68388b108cc7ee5fdf8ac09ac08cf1c876fedb18b0987fa23",
+    "training/baseline.json": "cd07a92103c38695d986281c848bdef2694392852215c3350d87db9e762023e3",
+    "training/console.txt": "14becd1e571dd9fb1330520155628b2ae63c5231f4238ab68b665e7b8665794f",
+    "training/exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "training/full_history.json": "59efe3a9631fda4c889e137ccf269e2f20760648cc78de9ff44e1b89db3a9d1e",
+    "training/manifest.json": "7792cd4993fbc239c4c88f0550cae772b890f6e32a2d38b8f53d83202cd191af",
+    "training/pilot_A_full_validation.json": "98211d591ad9f56db887b97fb931b788473c73a1fd39f246a0d3f09282351632",
+    "training/pilot_A_history.json": "c19819c9321c31c15264246930c1aa5fdc1e4f14d676ae0f0e29e4cfd0546b6f",
+    "training/pilot_B_full_validation.json": "368c7b7efbbae16b204937c9f9b3fea04c7aa287616657bf53508d13d41191de",
+    "training/pilot_B_history.json": "9059631ec44ae46888275279dc0e67ea71978ce725ca01a2055796bfb8247d4e",
+    "training/pilot_selection.json": "98c8f4df9dc36b5b157f0c6834000251346c5275da46aa9f86ed9a910d5f86fb",
+    "training/probe.json": "9ff22bd1eec286cda0c2a0dc94a0eb9bfb81689de1741ccbc6a4bf60a16aa84a",
+    "training/result.json": "985545cfe9608d8f3086d26f094bd8f680369cb4c938fddcf87d776806c5833b",
+    "training/status.json": "66c7a661a48f1a07f6b0f08c216d8e1bc7611fd7e1d9476cddb0d69cf49b138a",
+    "UPSTREAM_LICENSE.txt": "169dfa822b4a7bd11da9d71e20d7629ac30f35c26d42b787a44b7041aa876bcb"
+  }
+}

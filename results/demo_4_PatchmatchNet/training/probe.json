@@ -1,0 +1,113 @@
+{
+  "batch_size": 2,
+  "effective_batch": 8,
+  "precision": "FP32 with TF32",
+  "width_height": [
+    768,
+    1024
+  ],
+  "results": [
+    {
+      "batch_size": 2,
+      "peak_reserved_mib": 16344.0,
+      "seconds": 2.1457251738756895,
+      "loss": 0.1052984818816185,
+      "gradient_norm": 0.51183021068573,
+      "safe": true
+    }
+  ],
+  "reprojection": [
+    {
+      "scan": "0001",
+      "reference": "view_000.png",
+      "sources": [
+        {
+          "source": "view_011.png",
+          "matched_points": 886,
+          "in_frame_foreground": 1129,
+          "fraction_within_001": 0.7847652790079717
+        },
+        {
+          "source": "view_001.png",
+          "matched_points": 1039,
+          "in_frame_foreground": 1127,
+          "fraction_within_001": 0.9219165927240461
+        },
+        {
+          "source": "view_012.png",
+          "matched_points": 1054,
+          "in_frame_foreground": 1132,
+          "fraction_within_001": 0.931095406360424
+        },
+        {
+          "source": "view_023.png",
+          "matched_points": 923,
+          "in_frame_foreground": 1129,
+          "fraction_within_001": 0.8175376439326838
+        }
+      ]
+    },
+    {
+      "scan": "0002",
+      "reference": "view_012.png",
+      "sources": [
+        {
+          "source": "view_023.png",
+          "matched_points": 1421,
+          "in_frame_foreground": 1642,
+          "fraction_within_001": 0.8654080389768575
+        },
+        {
+          "source": "view_013.png",
+          "matched_points": 1350,
+          "in_frame_foreground": 1644,
+          "fraction_within_001": 0.8211678832116789
+        },
+        {
+          "source": "view_000.png",
+          "matched_points": 1435,
+          "in_frame_foreground": 1654,
+          "fraction_within_001": 0.8675937122128174
+        },
+        {
+          "source": "view_024.png",
+          "matched_points": 1469,
+          "in_frame_foreground": 1656,
+          "fraction_within_001": 0.8870772946859904
+        }
+      ]
+    },
+    {
+      "scan": "0001",
+      "reference": "view_024.png",
+      "sources": [
+        {
+          "source": "view_035.png",
+          "matched_points": 1016,
+          "in_frame_foreground": 1295,
+          "fraction_within_001": 0.7845559845559845
+        },
+        {
+          "source": "view_025.png",
+          "matched_points": 1153,
+          "in_frame_foreground": 1288,
+          "fraction_within_001": 0.8951863354037267
+        },
+        {
+          "source": "view_012.png",
+          "matched_points": 1179,
+          "in_frame_foreground": 1295,
+          "fraction_within_001": 0.9104247104247104
+        },
+        {
+          "source": "view_023.png",
+          "matched_points": 1133,
+          "in_frame_foreground": 1295,
+          "fraction_within_001": 0.8749034749034749
+        }
+      ]
+    }
+  ],
+  "checkpoint_roundtrip": true,
+  "probe_weights_discarded": true
+}

@@ -1,0 +1,15 @@
+{
+  "git_ref": "demo_4_PatchmatchNet",
+  "assets": {
+    "demo_4_PatchmatchNet_best.ckpt": {
+      "bytes": 1035827,
+      "sha256": "edec6fa2bc008977dfae9e22eace92ff24b15e48ab3fa0b68acca3aa648a3217",
+      "url": "https://github.com/lvhongyi889/3d-human-reconstruction/releases/download/demo_4_PatchmatchNet/demo_4_PatchmatchNet_best.ckpt"
+    },
+    "demo_4_PatchmatchNet_results.zip": {
+      "bytes": 389086,
+      "sha256": "6342ddb98243fb846a3f2d191d5e7e80fa3590e1c3987058b64fcfe80817f9fd",
+      "url": "https://github.com/lvhongyi889/3d-human-reconstruction/releases/download/demo_4_PatchmatchNet/demo_4_PatchmatchNet_results.zip"
+    }
+  }
+}

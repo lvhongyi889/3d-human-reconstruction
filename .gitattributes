@@ -11,3 +11,6 @@ results/demo_3_MVSA/** -text whitespace=cr-at-eol
 results/demo_3_MVSA/figures/*.svg -diff
 # Preserve upstream console output, including its original spacing.
 results/demo_3_MVSA/training/*console.txt -whitespace
+# PatchmatchNet records retain the bytes from the training server.
+results/demo_4_PatchmatchNet/** -text whitespace=cr-at-eol
+results/demo_4_PatchmatchNet/training/console.txt -whitespace
