@@ -28,6 +28,8 @@
 
 CasDiffMVS 的 1K 人体微调、441/56/56 数据划分及独立测试结果见 [demo_2_Cas](results/demo_2_Cas/README.md)。
 
+CasDiffMVS 的新版 1K 随机 36 视角训练、COLMAP 伪深度监督及独立测试见 [demo_5_Cas_plus](results/demo_5_Cas_plus/README.md)。
+
 MVSA（MVSAnywhere Hero）按相同划分重新微调的训练代码、权重校验及独立测试结果见 [demo_3_MVSA](results/demo_3_MVSA/README.md)。
 
 PatchmatchNet 按相同划分进行原生 1K 人体域微调，训练代码、最佳权重及独立测试结果见 [demo_4_PatchmatchNet](results/demo_4_PatchmatchNet/README.md)。

@@ -1,0 +1,652 @@
+{
+  "overall": {
+    "absrel": 0.0013229482232238819,
+    "contour_absrel": 0.0033714630465083674,
+    "contour_supervision_coverage": 0.2238012771298688,
+    "interior_absrel": 0.0012311856201071487,
+    "supervision_coverage": 0.5538422965128212
+  },
+  "by_scan": {
+    "0000": {
+      "absrel": 0.0009904770073868956,
+      "contour_absrel": 0.0024436029844865617,
+      "contour_supervision_coverage": 0.20009464853339726,
+      "interior_absrel": 0.0008989615493596324,
+      "supervision_coverage": 0.43326809960934853
+    },
+    "0001": {
+      "absrel": 0.002771005639159638,
+      "contour_absrel": 0.006693994736350659,
+      "contour_supervision_coverage": 0.2118326731854015,
+      "interior_absrel": 0.0025771088807636667,
+      "supervision_coverage": 0.5007579413553079
+    },
+    "0013": {
+      "absrel": 0.0009042344431185888,
+      "contour_absrel": 0.0027354327677231696,
+      "contour_supervision_coverage": 0.2136505220292343,
+      "interior_absrel": 0.0008363236192963086,
+      "supervision_coverage": 0.5988611943191953
+    },
+    "0014": {
+      "absrel": 0.0010420718261027811,
+      "contour_absrel": 0.0036588316013674354,
+      "contour_supervision_coverage": 0.27128909362687004,
+      "interior_absrel": 0.0009339524234140603,
+      "supervision_coverage": 0.6228332726491822
+    },
+    "0015": {
+      "absrel": 0.001214808100485243,
+      "contour_absrel": 0.003026900631893012,
+      "contour_supervision_coverage": 0.2130185305658314,
+      "interior_absrel": 0.0011305510367189224,
+      "supervision_coverage": 0.4877857342362404
+    },
+    "0016": {
+      "absrel": 0.0011700474003899014,
+      "contour_absrel": 0.0028142715778408777,
+      "contour_supervision_coverage": 0.2336202043419083,
+      "interior_absrel": 0.0010943855757230064,
+      "supervision_coverage": 0.5003819345600076
+    },
+    "0017": {
+      "absrel": 0.00582537768382786,
+      "contour_absrel": 0.014508650858058698,
+      "contour_supervision_coverage": 0.11629119517035885,
+      "interior_absrel": 0.00554854348107862,
+      "supervision_coverage": 0.35570535260356134
+    },
+    "0018": {
+      "absrel": 0.0013112554766444697,
+      "contour_absrel": 0.003191869482786084,
+      "contour_supervision_coverage": 0.12813597855468592,
+      "interior_absrel": 0.0012427600223519322,
+      "supervision_coverage": 0.3598126901520623
+    },
+    "0037": {
+      "absrel": 0.0016849168508391206,
+      "contour_absrel": 0.002567822304424933,
+      "contour_supervision_coverage": 0.2773098688986566,
+      "interior_absrel": 0.0016130468138726428,
+      "supervision_coverage": 0.44799502773417366
+    },
+    "0038": {
+      "absrel": 0.0011126002096312328,
+      "contour_absrel": 0.002839772991137579,
+      "contour_supervision_coverage": 0.24811950025873053,
+      "interior_absrel": 0.0010197360356364192,
+      "supervision_coverage": 0.5392167444030443
+    },
+    "0039": {
+      "absrel": 0.0012075347622158006,
+      "contour_absrel": 0.0031662101553390836,
+      "contour_supervision_coverage": 0.10793160856701434,
+      "interior_absrel": 0.0011361664267800127,
+      "supervision_coverage": 0.3687253486779001
+    },
+    "0040": {
+      "absrel": 0.0023784352492334116,
+      "contour_absrel": 0.00458190308806176,
+      "contour_supervision_coverage": 0.242922842502594,
+      "interior_absrel": 0.0023133644863264635,
+      "supervision_coverage": 0.5581733898984061
+    },
+    "0041": {
+      "absrel": 0.0008661857185264429,
+      "contour_absrel": 0.00325001652042071,
+      "contour_supervision_coverage": 0.2964998868604501,
+      "interior_absrel": 0.0007651572159375064,
+      "supervision_coverage": 0.7297058155139288
+    },
+    "0042": {
+      "absrel": 0.0009004470290771375,
+      "contour_absrel": 0.0028704514164322368,
+      "contour_supervision_coverage": 0.25493714089194935,
+      "interior_absrel": 0.0008256893884713969,
+      "supervision_coverage": 0.7097110897302628
+    },
+    "0043": {
+      "absrel": 0.001267458818296695,
+      "contour_absrel": 0.0025442739877487635,
+      "contour_supervision_coverage": 0.21599797769967052,
+      "interior_absrel": 0.001212949292190994,
+      "supervision_coverage": 0.5441332848535644
+    },
+    "0044": {
+      "absrel": 0.001568797343578707,
+      "contour_absrel": 0.0037440294044144037,
+      "contour_supervision_coverage": 0.15548530616150755,
+      "interior_absrel": 0.0014701408993763228,
+      "supervision_coverage": 0.4133310391464167
+    },
+    "0045": {
+      "absrel": 0.0027179133099065546,
+      "contour_absrel": 0.004097367453417091,
+      "contour_supervision_coverage": 0.23750907930833123,
+      "interior_absrel": 0.0026507680081789766,
+      "supervision_coverage": 0.554361389565576
+    },
+    "0046": {
+      "absrel": 0.0009192607895885077,
+      "contour_absrel": 0.00268145262897532,
+      "contour_supervision_coverage": 0.31726810791426235,
+      "interior_absrel": 0.0008148582653828069,
+      "supervision_coverage": 0.7084921987520324
+    },
+    "0165": {
+      "absrel": 0.0011748667667335314,
+      "contour_absrel": 0.003940860672931497,
+      "contour_supervision_coverage": 0.26812475159143406,
+      "interior_absrel": 0.001066302421451029,
+      "supervision_coverage": 0.6504687877992789
+    },
+    "0166": {
+      "absrel": 0.0011155191023135558,
+      "contour_absrel": 0.0024042668875255105,
+      "contour_supervision_coverage": 0.16869613321291077,
+      "interior_absrel": 0.0010473938099393207,
+      "supervision_coverage": 0.45356572543581325
+    },
+    "0167": {
+      "absrel": 0.001211533832247369,
+      "contour_absrel": 0.003103953065066081,
+      "contour_supervision_coverage": 0.25585618139141136,
+      "interior_absrel": 0.0011117317561810422,
+      "supervision_coverage": 0.5601210561063554
+    },
+    "0262": {
+      "absrel": 0.0011961788243044997,
+      "contour_absrel": 0.0035222491779778567,
+      "contour_supervision_coverage": 0.15901199692032403,
+      "interior_absrel": 0.0011298817569493419,
+      "supervision_coverage": 0.46199716068804264
+    },
+    "0263": {
+      "absrel": 0.0009900272626610887,
+      "contour_absrel": 0.0027801707749151522,
+      "contour_supervision_coverage": 0.16420860567854512,
+      "interior_absrel": 0.0009143942055137207,
+      "supervision_coverage": 0.5369858261611726
+    },
+    "0264": {
+      "absrel": 0.0010627867579589495,
+      "contour_absrel": 0.0030447194003500044,
+      "contour_supervision_coverage": 0.1637792041939166,
+      "interior_absrel": 0.0009859999206835507,
+      "supervision_coverage": 0.49102745660477215
+    },
+    "0265": {
+      "absrel": 0.0024289913061592313,
+      "contour_absrel": 0.0037213088556503258,
+      "contour_supervision_coverage": 0.15296948515525502,
+      "interior_absrel": 0.002375220186271084,
+      "supervision_coverage": 0.5049942955374718
+    },
+    "0266": {
+      "absrel": 0.0009828982793907118,
+      "contour_absrel": 0.003388868373197814,
+      "contour_supervision_coverage": 0.17156992433592677,
+      "interior_absrel": 0.000900254062596812,
+      "supervision_coverage": 0.421788823687368
+    },
+    "0267": {
+      "absrel": 0.0010646169943760873,
+      "contour_absrel": 0.002125369937857613,
+      "contour_supervision_coverage": 0.1690818957156605,
+      "interior_absrel": 0.0010180283311961426,
+      "supervision_coverage": 0.3867543962680631
+    },
+    "0268": {
+      "absrel": 0.001088799142356341,
+      "contour_absrel": 0.0028701322056197873,
+      "contour_supervision_coverage": 0.17575852821270624,
+      "interior_absrel": 0.0010054249384362872,
+      "supervision_coverage": 0.45690683937735027
+    },
+    "0269": {
+      "absrel": 0.001517984132482929,
+      "contour_absrel": 0.005992444927364381,
+      "contour_supervision_coverage": 0.17081319915855098,
+      "interior_absrel": 0.0013356607450987212,
+      "supervision_coverage": 0.37725927458248204
+    },
+    "0270": {
+      "absrel": 0.0014178610144881532,
+      "contour_absrel": 0.004397553058677456,
+      "contour_supervision_coverage": 0.1608776282519102,
+      "interior_absrel": 0.001301605972306182,
+      "supervision_coverage": 0.48199981285466087
+    },
+    "0326": {
+      "absrel": 0.0010714718227973208,
+      "contour_absrel": 0.003420346859557968,
+      "contour_supervision_coverage": 0.21083030394381946,
+      "interior_absrel": 0.0009739420840762452,
+      "supervision_coverage": 0.6446616566843457
+    },
+    "0327": {
+      "absrel": 0.0012996931715557973,
+      "contour_absrel": 0.0031972066402280084,
+      "contour_supervision_coverage": 0.27332853556921083,
+      "interior_absrel": 0.0011844228461591734,
+      "supervision_coverage": 0.5817207396030426
+    },
+    "0365": {
+      "absrel": 0.0011071249577475505,
+      "contour_absrel": 0.002867802039771858,
+      "contour_supervision_coverage": 0.24419528245925903,
+      "interior_absrel": 0.0009959880424301243,
+      "supervision_coverage": 0.5413111100594202
+    },
+    "0366": {
+      "absrel": 0.0011668363456717795,
+      "contour_absrel": 0.0028025536513369945,
+      "contour_supervision_coverage": 0.20281216460797521,
+      "interior_absrel": 0.0010719620218474625,
+      "supervision_coverage": 0.5004821883307563
+    },
+    "0367": {
+      "absrel": 0.0009457112642444877,
+      "contour_absrel": 0.002488235412682924,
+      "contour_supervision_coverage": 0.39397309596339863,
+      "interior_absrel": 0.0008233924098830256,
+      "supervision_coverage": 0.7561963929070367
+    },
+    "0368": {
+      "absrel": 0.0010355641845510239,
+      "contour_absrel": 0.003261344203363276,
+      "contour_supervision_coverage": 0.24637367700537047,
+      "interior_absrel": 0.0009678733848785567,
+      "supervision_coverage": 0.6119503999749819
+    },
+    "0369": {
+      "absrel": 0.0010561104071611124,
+      "contour_absrel": 0.002419584087975737,
+      "contour_supervision_coverage": 0.24559001334839398,
+      "interior_absrel": 0.000986517885596388,
+      "supervision_coverage": 0.6579474715722932
+    },
+    "0393": {
+      "absrel": 0.0011157554464362976,
+      "contour_absrel": 0.004116466097507833,
+      "contour_supervision_coverage": 0.1666526979663306,
+      "interior_absrel": 0.0010313990666569832,
+      "supervision_coverage": 0.5968370934327444
+    },
+    "0394": {
+      "absrel": 0.000991358507437528,
+      "contour_absrel": 0.003256633418560442,
+      "contour_supervision_coverage": 0.19077484620114168,
+      "interior_absrel": 0.0008970580351564826,
+      "supervision_coverage": 0.6168673063317934
+    },
+    "0395": {
+      "absrel": 0.0008881935047813588,
+      "contour_absrel": 0.004034128525139143,
+      "contour_supervision_coverage": 0.12041829236679608,
+      "interior_absrel": 0.000817796989900267,
+      "supervision_coverage": 0.5827980778283544
+    },
+    "0396": {
+      "absrel": 0.0009912962042209175,
+      "contour_absrel": 0.003068412133466659,
+      "contour_supervision_coverage": 0.16170013137161732,
+      "interior_absrel": 0.0009248337082681246,
+      "supervision_coverage": 0.621830590069294
+    },
+    "0409": {
+      "absrel": 0.0012734928556407492,
+      "contour_absrel": 0.003160223161103204,
+      "contour_supervision_coverage": 0.20172152994200587,
+      "interior_absrel": 0.0011980260864624546,
+      "supervision_coverage": 0.6162018229564031
+    },
+    "0461": {
+      "absrel": 0.0012109932237459968,
+      "contour_absrel": 0.002767886989103216,
+      "contour_supervision_coverage": 0.24481628297103775,
+      "interior_absrel": 0.0011336678807209763,
+      "supervision_coverage": 0.5740111668904623
+    },
+    "0462": {
+      "absrel": 0.0011691357633228311,
+      "contour_absrel": 0.0031906184158287942,
+      "contour_supervision_coverage": 0.19171371538605955,
+      "interior_absrel": 0.0010883461315340053,
+      "supervision_coverage": 0.5385546311736107
+    },
+    "0463": {
+      "absrel": 0.0012470550637873304,
+      "contour_absrel": 0.002624658505535788,
+      "contour_supervision_coverage": 0.24183924578958088,
+      "interior_absrel": 0.001171581810922362,
+      "supervision_coverage": 0.515247243973944
+    },
+    "0535": {
+      "absrel": 0.0014694750199042675,
+      "contour_absrel": 0.0030700676660570833,
+      "contour_supervision_coverage": 0.23986025713384151,
+      "interior_absrel": 0.0013970682953691317,
+      "supervision_coverage": 0.6506228521466255
+    },
+    "0536": {
+      "absrel": 0.0008352387877595094,
+      "contour_absrel": 0.0023809536457216987,
+      "contour_supervision_coverage": 0.22235337272286415,
+      "interior_absrel": 0.0007661857881531534,
+      "supervision_coverage": 0.6376060388154454
+    },
+    "0537": {
+      "absrel": 0.000981585294034125,
+      "contour_absrel": 0.00289749086368829,
+      "contour_supervision_coverage": 0.09370406065136194,
+      "interior_absrel": 0.0009341964339708082,
+      "supervision_coverage": 0.47648151011930573
+    },
+    "0538": {
+      "absrel": 0.0009374311565706092,
+      "contour_absrel": 0.0026155891828238964,
+      "contour_supervision_coverage": 0.22380165134867033,
+      "interior_absrel": 0.0008576431654445413,
+      "supervision_coverage": 0.6237024027440283
+    },
+    "0539": {
+      "absrel": 0.001061747833672497,
+      "contour_absrel": 0.003549529650222717,
+      "contour_supervision_coverage": 0.2146345805376768,
+      "interior_absrel": 0.0009626699740894967,
+      "supervision_coverage": 0.6374387832151519
+    },
+    "0540": {
+      "absrel": 0.0011133809748571366,
+      "contour_absrel": 0.0026015068740687436,
+      "contour_supervision_coverage": 0.398060426943832,
+      "interior_absrel": 0.0010031625085199873,
+      "supervision_coverage": 0.7060078200366762
+    },
+    "0541": {
+      "absrel": 0.001096849328152732,
+      "contour_absrel": 0.0031910805167475096,
+      "contour_supervision_coverage": 0.1987321867297093,
+      "interior_absrel": 0.0010099474360079814,
+      "supervision_coverage": 0.5850170234011279
+    },
+    "0542": {
+      "absrel": 0.0013794767615359484,
+      "contour_absrel": 0.0029218731506261975,
+      "contour_supervision_coverage": 0.2744476771923574,
+      "interior_absrel": 0.0012905559738606422,
+      "supervision_coverage": 0.5703333605908685
+    },
+    "0543": {
+      "absrel": 0.00100422707974859,
+      "contour_absrel": 0.0026600758072971883,
+      "contour_supervision_coverage": 0.3400536156776879,
+      "interior_absrel": 0.0008740627607848081,
+      "supervision_coverage": 0.66261176019907
+    },
+    "0544": {
+      "absrel": 0.0009440159370165525,
+      "contour_absrel": 0.0024417544094224772,
+      "contour_supervision_coverage": 0.31725096371438766,
+      "interior_absrel": 0.0008469056281481042,
+      "supervision_coverage": 0.6709358443816503
+    },
+    "0545": {
+      "absrel": 0.0009833501915434478,
+      "contour_absrel": 0.003050350532349613,
+      "contour_supervision_coverage": 0.36509065619773334,
+      "interior_absrel": 0.0008216124357810864,
+      "supervision_coverage": 0.7433327221208148
+    },
+    "0546": {
+      "absrel": 0.0009433878456345863,
+      "contour_absrel": 0.002659384374661992,
+      "contour_supervision_coverage": 0.40432268174158204,
+      "interior_absrel": 0.0008117690223217425,
+      "supervision_coverage": 0.7339564429389106
+    },
+    "0547": {
+      "absrel": 0.0010169135089704974,
+      "contour_absrel": 0.0028372953141418598,
+      "contour_supervision_coverage": 0.29209758672449326,
+      "interior_absrel": 0.0008859846865460794,
+      "supervision_coverage": 0.6586773072679838
+    },
+    "0679": {
+      "absrel": 0.0014320096977624213,
+      "contour_absrel": 0.0035987028709819745,
+      "contour_supervision_coverage": 0.1249554440793064,
+      "interior_absrel": 0.0013422392124387745,
+      "supervision_coverage": 0.3657917380332947
+    },
+    "0680": {
+      "absrel": 0.0011600336583796889,
+      "contour_absrel": 0.00286496562572817,
+      "contour_supervision_coverage": 0.17569018579605553,
+      "interior_absrel": 0.0010879060298773563,
+      "supervision_coverage": 0.4483859096136358
+    },
+    "0681": {
+      "absrel": 0.0009479216710638462,
+      "contour_absrel": 0.0022683086863253266,
+      "contour_supervision_coverage": 0.310482425822152,
+      "interior_absrel": 0.0008749973817935421,
+      "supervision_coverage": 0.6014765285783343
+    },
+    "0682": {
+      "absrel": 0.001494455633089981,
+      "contour_absrel": 0.0029887006999666076,
+      "contour_supervision_coverage": 0.29138366878032684,
+      "interior_absrel": 0.0014089718105323198,
+      "supervision_coverage": 0.6274806890222762
+    },
+    "0683": {
+      "absrel": 0.0015642387087508622,
+      "contour_absrel": 0.0038086883368022325,
+      "contour_supervision_coverage": 0.26204508082527256,
+      "interior_absrel": 0.0014353272668409368,
+      "supervision_coverage": 0.6027817610237334
+    },
+    "0684": {
+      "absrel": 0.0018965927932489042,
+      "contour_absrel": 0.003607273832636161,
+      "contour_supervision_coverage": 0.21318742788086334,
+      "interior_absrel": 0.0018132083140598196,
+      "supervision_coverage": 0.5327188935544755
+    },
+    "0685": {
+      "absrel": 0.0008316988726922622,
+      "contour_absrel": 0.0023532514783760738,
+      "contour_supervision_coverage": 0.33531831329067546,
+      "interior_absrel": 0.0007312783119333391,
+      "supervision_coverage": 0.7340821797649065
+    },
+    "0686": {
+      "absrel": 0.003950873443197149,
+      "contour_absrel": 0.008361369850010507,
+      "contour_supervision_coverage": 0.3080973453405831,
+      "interior_absrel": 0.0036756370294218263,
+      "supervision_coverage": 0.6735948191748725
+    },
+    "0687": {
+      "absrel": 0.0009397781549422587,
+      "contour_absrel": 0.002429944227009805,
+      "contour_supervision_coverage": 0.3958664731019073,
+      "interior_absrel": 0.000826817327631741,
+      "supervision_coverage": 0.7277990811400943
+    },
+    "0688": {
+      "absrel": 0.0010559485979481703,
+      "contour_absrel": 0.002381298409697289,
+      "contour_supervision_coverage": 0.3098256788733933,
+      "interior_absrel": 0.0009680321899294439,
+      "supervision_coverage": 0.6730942461225722
+    },
+    "0689": {
+      "absrel": 0.001338311191324869,
+      "contour_absrel": 0.002746182649085919,
+      "contour_supervision_coverage": 0.27326644191311467,
+      "interior_absrel": 0.0012538792959983563,
+      "supervision_coverage": 0.5752840431200134
+    },
+    "0690": {
+      "absrel": 0.0016584184179211864,
+      "contour_absrel": 0.002781506637499357,
+      "contour_supervision_coverage": 0.12473382562812832,
+      "interior_absrel": 0.0016055695676995027,
+      "supervision_coverage": 0.30848278519180083
+    },
+    "0769": {
+      "absrel": 0.0011459231140583546,
+      "contour_absrel": 0.003016087045479152,
+      "contour_supervision_coverage": 0.18687600207825503,
+      "interior_absrel": 0.0010610949401679034,
+      "supervision_coverage": 0.4566654645734363
+    },
+    "0770": {
+      "absrel": 0.0007943151641585347,
+      "contour_absrel": 0.002389081346336752,
+      "contour_supervision_coverage": 0.20200825275646317,
+      "interior_absrel": 0.0007230164087054112,
+      "supervision_coverage": 0.505171548989084
+    },
+    "0771": {
+      "absrel": 0.0010528051287918869,
+      "contour_absrel": 0.0027463301990388166,
+      "contour_supervision_coverage": 0.2103029050760799,
+      "interior_absrel": 0.0009669546416262165,
+      "supervision_coverage": 0.46776215566529167
+    },
+    "0772": {
+      "absrel": 0.0012201272701430651,
+      "contour_absrel": 0.003192110549813757,
+      "contour_supervision_coverage": 0.15828488611926636,
+      "interior_absrel": 0.001119572767897302,
+      "supervision_coverage": 0.38531791584359276
+    },
+    "0773": {
+      "absrel": 0.001272282404695741,
+      "contour_absrel": 0.003334783143751944,
+      "contour_supervision_coverage": 0.16442919781871346,
+      "interior_absrel": 0.0011594172505687715,
+      "supervision_coverage": 0.36584361932343906
+    },
+    "0774": {
+      "absrel": 0.0010127972604499923,
+      "contour_absrel": 0.0030678670930986605,
+      "contour_supervision_coverage": 0.16191528530584443,
+      "interior_absrel": 0.0009163799275281943,
+      "supervision_coverage": 0.42023778582612675
+    },
+    "0775": {
+      "absrel": 0.0010696696942128863,
+      "contour_absrel": 0.0026798864548456753,
+      "contour_supervision_coverage": 0.27581693045794964,
+      "interior_absrel": 0.0009765134988507876,
+      "supervision_coverage": 0.6260595925980144
+    },
+    "0776": {
+      "absrel": 0.002231250402271851,
+      "contour_absrel": 0.002501190446006755,
+      "contour_supervision_coverage": 0.29606244537798276,
+      "interior_absrel": 0.0021552325367035032,
+      "supervision_coverage": 0.6767351692542434
+    },
+    "0777": {
+      "absrel": 0.001035796709604458,
+      "contour_absrel": 0.0024936418889814783,
+      "contour_supervision_coverage": 0.308498341176245,
+      "interior_absrel": 0.0009515844835227148,
+      "supervision_coverage": 0.6667386045058569
+    },
+    "0778": {
+      "absrel": 0.0009361352955844874,
+      "contour_absrel": 0.0021318604703992605,
+      "contour_supervision_coverage": 0.3493932510415713,
+      "interior_absrel": 0.0008598627432042526,
+      "supervision_coverage": 0.6880799581607183
+    },
+    "0779": {
+      "absrel": 0.0009657726946493818,
+      "contour_absrel": 0.0022623655386269093,
+      "contour_supervision_coverage": 0.31008772262268597,
+      "interior_absrel": 0.0008864357320514197,
+      "supervision_coverage": 0.6675714958045218
+    }
+  },
+  "by_person": {
+    "person_01": {
+      "absrel": 0.001269104445012859,
+      "contour_absrel": 0.0029963693767089523,
+      "contour_supervision_coverage": 0.23350788781152734,
+      "interior_absrel": 0.0011732411816115212,
+      "supervision_coverage": 0.527708411654537
+    },
+    "person_05": {
+      "absrel": 0.0019112991550948074,
+      "contour_absrel": 0.0049893261532782136,
+      "contour_supervision_coverage": 0.19600092071481479,
+      "interior_absrel": 0.0017977526930971416,
+      "supervision_coverage": 0.4875633630867082
+    },
+    "person_09": {
+      "absrel": 0.0015958717679798915,
+      "contour_absrel": 0.003288927134740839,
+      "contour_supervision_coverage": 0.21907095505674887,
+      "interior_absrel": 0.0015205784406538846,
+      "supervision_coverage": 0.4785276276783811
+    },
+    "person_10": {
+      "absrel": 0.0013733438348290073,
+      "contour_absrel": 0.003197931901901421,
+      "contour_supervision_coverage": 0.24628291647269518,
+      "interior_absrel": 0.0012899271782563337,
+      "supervision_coverage": 0.6099558029269635
+    },
+    "person_30": {
+      "absrel": 0.001167306567098152,
+      "contour_absrel": 0.0031496935418410294,
+      "contour_supervision_coverage": 0.2308923553985854,
+      "interior_absrel": 0.0010751426625237972,
+      "supervision_coverage": 0.5547185231138159
+    },
+    "person_44": {
+      "absrel": 0.0013055715237975548,
+      "contour_absrel": 0.003538090745734488,
+      "contour_supervision_coverage": 0.16534116306919952,
+      "interior_absrel": 0.0012184966798946492,
+      "supervision_coverage": 0.45774598730682037
+    },
+    "person_54": {
+      "absrel": 0.001088233598087148,
+      "contour_absrel": 0.002915920540544903,
+      "contour_supervision_coverage": 0.2668931304232021,
+      "interior_absrel": 0.0009886346953559646,
+      "supervision_coverage": 0.6374567554513406
+    },
+    "person_62": {
+      "absrel": 0.0010622694318751908,
+      "contour_absrel": 0.0027679038790261582,
+      "contour_supervision_coverage": 0.26658884667687943,
+      "interior_absrel": 0.0009691467489271113,
+      "supervision_coverage": 0.6135775125688976
+    },
+    "person_67": {
+      "absrel": 0.0009966509157190255,
+      "contour_absrel": 0.0036189100436685192,
+      "contour_supervision_coverage": 0.15988649197647142,
+      "interior_absrel": 0.0009177719499954644,
+      "supervision_coverage": 0.6045832669155465
+    },
+    "person_86": {
+      "absrel": 0.0014598309927451839,
+      "contour_absrel": 0.0032515571476391474,
+      "contour_supervision_coverage": 0.25354810369856384,
+      "interior_absrel": 0.0013611639707556203,
+      "supervision_coverage": 0.5665857144252019
+    }
+  },
+  "evaluated_views": 2914,
+  "metric_scope": "agreement with fixed COLMAP pseudo-depth"
+}

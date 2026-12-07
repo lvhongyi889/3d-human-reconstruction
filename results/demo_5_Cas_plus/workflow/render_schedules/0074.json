@@ -1,0 +1,289 @@
+{
+  "scan": "0074",
+  "seed": 10946752449641236698,
+  "width_height": [
+    768,
+    1024
+  ],
+  "layers": [
+    {
+      "baseline_degrees": 25,
+      "view_count": 12,
+      "views": [
+        "view_000.png",
+        "view_001.png",
+        "view_002.png",
+        "view_003.png",
+        "view_004.png",
+        "view_005.png",
+        "view_006.png",
+        "view_007.png",
+        "view_008.png",
+        "view_009.png",
+        "view_010.png",
+        "view_011.png"
+      ],
+      "minimum_azimuth_gap_degrees": 24.102974119645395,
+      "maximum_azimuth_gap_degrees": 37.572599832402666
+    },
+    {
+      "baseline_degrees": 0,
+      "view_count": 14,
+      "views": [
+        "view_012.png",
+        "view_013.png",
+        "view_014.png",
+        "view_015.png",
+        "view_016.png",
+        "view_017.png",
+        "view_018.png",
+        "view_019.png",
+        "view_020.png",
+        "view_021.png",
+        "view_022.png",
+        "view_023.png",
+        "view_024.png",
+        "view_025.png"
+      ],
+      "minimum_azimuth_gap_degrees": 19.077295086254114,
+      "maximum_azimuth_gap_degrees": 31.449240496992015
+    },
+    {
+      "baseline_degrees": -25,
+      "view_count": 10,
+      "views": [
+        "view_026.png",
+        "view_027.png",
+        "view_028.png",
+        "view_029.png",
+        "view_030.png",
+        "view_031.png",
+        "view_032.png",
+        "view_033.png",
+        "view_034.png",
+        "view_035.png"
+      ],
+      "minimum_azimuth_gap_degrees": 28.406298678362813,
+      "maximum_azimuth_gap_degrees": 43.42685990613129
+    }
+  ],
+  "views": [
+    {
+      "name": "view_000.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 19.197683386020366,
+      "azimuth_degrees": 7.138663707805563
+    },
+    {
+      "name": "view_001.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 28.015951916903703,
+      "azimuth_degrees": 44.71126354020822
+    },
+    {
+      "name": "view_002.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 32.04753198869332,
+      "azimuth_degrees": 72.97827353783123
+    },
+    {
+      "name": "view_003.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 22.13553597236308,
+      "azimuth_degrees": 105.50220998038537
+    },
+    {
+      "name": "view_004.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 16.706157017516336,
+      "azimuth_degrees": 139.59112369000803
+    },
+    {
+      "name": "view_005.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 27.858240130177926,
+      "azimuth_degrees": 169.3596006347767
+    },
+    {
+      "name": "view_006.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 33.744673149818446,
+      "azimuth_degrees": 196.36205321222621
+    },
+    {
+      "name": "view_007.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 24.223615424471056,
+      "azimuth_degrees": 223.0191550038595
+    },
+    {
+      "name": "view_008.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 27.5625021734972,
+      "azimuth_degrees": 254.32201805290546
+    },
+    {
+      "name": "view_009.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 23.33062490817296,
+      "azimuth_degrees": 278.5357751750973
+    },
+    {
+      "name": "view_010.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 29.013860208555144,
+      "azimuth_degrees": 307.9329117311073
+    },
+    {
+      "name": "view_011.png",
+      "ring_baseline_degrees": 25,
+      "elevation_degrees": 30.928090968608984,
+      "azimuth_degrees": 343.03568958816015
+    },
+    {
+      "name": "view_012.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": -1.6274755212318155,
+      "azimuth_degrees": 13.274414657816521
+    },
+    {
+      "name": "view_013.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": 1.2535375517815002,
+      "azimuth_degrees": 38.221495055767264
+    },
+    {
+      "name": "view_014.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": 1.6114056529889673,
+      "azimuth_degrees": 65.43154158952439
+    },
+    {
+      "name": "view_015.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": -8.452470785217708,
+      "azimuth_degrees": 88.79918973708652
+    },
+    {
+      "name": "view_016.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": 9.062013762281566,
+      "azimuth_degrees": 117.4942605526075
+    },
+    {
+      "name": "view_017.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": 4.301072182737901,
+      "azimuth_degrees": 148.9435010495995
+    },
+    {
+      "name": "view_018.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": 7.806534930441707,
+      "azimuth_degrees": 168.02079613585363
+    },
+    {
+      "name": "view_019.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": -5.630687109050139,
+      "azimuth_degrees": 188.2306480413073
+    },
+    {
+      "name": "view_020.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": 9.785746040641325,
+      "azimuth_degrees": 219.6008641512468
+    },
+    {
+      "name": "view_021.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": 2.8718258020607497,
+      "azimuth_degrees": 241.2109062345192
+    },
+    {
+      "name": "view_022.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": -6.262766659052175,
+      "azimuth_degrees": 268.8378497963712
+    },
+    {
+      "name": "view_023.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": 1.2423037076374843,
+      "azimuth_degrees": 295.4536972800906
+    },
+    {
+      "name": "view_024.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": 7.599947995711354,
+      "azimuth_degrees": 326.38239338803527
+    },
+    {
+      "name": "view_025.png",
+      "ring_baseline_degrees": 0,
+      "elevation_degrees": 3.5408121366779355,
+      "azimuth_degrees": 350.9207724456606
+    },
+    {
+      "name": "view_026.png",
+      "ring_baseline_degrees": -25,
+      "elevation_degrees": -23.200451038960924,
+      "azimuth_degrees": 27.708180142384776
+    },
+    {
+      "name": "view_027.png",
+      "ring_baseline_degrees": -25,
+      "elevation_degrees": -18.555916471786166,
+      "azimuth_degrees": 61.9703846418858
+    },
+    {
+      "name": "view_028.png",
+      "ring_baseline_degrees": -25,
+      "elevation_degrees": -32.892084133011124,
+      "azimuth_degrees": 100.46021266681663
+    },
+    {
+      "name": "view_029.png",
+      "ring_baseline_degrees": -25,
+      "elevation_degrees": -24.730810285152415,
+      "azimuth_degrees": 130.86901557707887
+    },
+    {
+      "name": "view_030.png",
+      "ring_baseline_degrees": -25,
+      "elevation_degrees": -31.249164453101493,
+      "azimuth_degrees": 172.90121418128513
+    },
+    {
+      "name": "view_031.png",
+      "ring_baseline_degrees": -25,
+      "elevation_degrees": -30.632054364370376,
+      "azimuth_degrees": 209.57803379205234
+    },
+    {
+      "name": "view_032.png",
+      "ring_baseline_degrees": -25,
+      "elevation_degrees": -21.362042882090204,
+      "azimuth_degrees": 249.71713144276316
+    },
+    {
+      "name": "view_033.png",
+      "ring_baseline_degrees": -25,
+      "elevation_degrees": -32.64324975425816,
+      "azimuth_degrees": 280.9965620222939
+    },
+    {
+      "name": "view_034.png",
+      "ring_baseline_degrees": -25,
+      "elevation_degrees": -25.178251313450346,
+      "azimuth_degrees": 309.40286070065673
+    },
+    {
+      "name": "view_035.png",
+      "ring_baseline_degrees": -25,
+      "elevation_degrees": -23.486067841185612,
+      "azimuth_degrees": 344.28132023625346
+    }
+  ],
+  "usage": "Rendering RGB and reproducibility audit only; do not supply these angles or renderer cameras to training SfM"
+}

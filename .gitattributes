@@ -17,3 +17,6 @@ results/demo_4_PatchmatchNet/training/console.txt -whitespace
 # MonoMVSNet records retain their frozen hashes and original console spacing.
 results/demo_4_MonoMVSNet/** -text whitespace=cr-at-eol
 results/demo_4_MonoMVSNet/training/console.txt -whitespace
+# Preserve the archived training plan, schedules, and source byte hashes.
+results/demo_5_Cas_plus/** -text whitespace=cr-at-eol
+results/demo_5_Cas_plus/workflow/upstream/** -whitespace

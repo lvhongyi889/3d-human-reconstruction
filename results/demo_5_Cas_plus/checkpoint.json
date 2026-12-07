@@ -1,0 +1,16 @@
+{
+  "file": "demo_5_Cas_plus_best.ckpt",
+  "bytes": 4017157,
+  "sha256": "49893746843d0150593cd652ebf0e1b1b1ce4621b5a2bdee29e892056326dcda",
+  "format": "PyTorch checkpoint with complete CasDiffMVS model state under model",
+  "main_update": 11000,
+  "state_entries": 784,
+  "training_dataset_manifest_sha256": "86356bd6ea837c116e682508d0efb9710b74395f465bf0df4098b6b80d04fa49",
+  "validation_path": "training/best_validation.json",
+  "verified_load": "strict CPU state_dict load with archived model and configuration",
+  "upstream": {
+    "repository": "https://github.com/cvg/diffmvs",
+    "commit": "cd10d5c282a9cabd45a2f64598cd2b990b408d35",
+    "official_checkpoint_sha256": "ffb694f960ebf05d221adb7cfee6b483bdb322bcd6b9598ad48c6776d1243fdf"
+  }
+}
