@@ -1,0 +1,1588 @@
+{
+  "schema": 1,
+  "experiment": "CasDiffMVS third training plan",
+  "dataset_directory": "data/thuman21_model/person_packages",
+  "inventory_check": "ZIP directories contain one nonempty OBJ and material0.jpeg for each listed scan",
+  "qualification": "Candidate only, 4K RGB preparation and SfM/PatchMatch qualification are pending",
+  "person_split_source": "Same identity roles as second training. All structurally complete scans included as candidates.",
+  "frozen_label_policy": "All retry and exclusion decisions stay within the assigned role",
+  "total_persons": 103,
+  "total_scans": 811,
+  "views_per_scan": 36,
+  "splits": {
+    "train": {
+      "person_count": 82,
+      "scan_count": 641,
+      "planned_rgb_views": 23076,
+      "scans_file": "train.json",
+      "sha256": "18f1e178a54613d147c5e599fa221fa14d8d49ea8e9d4bb5d2df32493848b518",
+      "previous_run_excluded_scans_to_recheck": [
+        "0012",
+        "0027",
+        "0101",
+        "0108",
+        "0117",
+        "0133",
+        "0135",
+        "0144",
+        "0147",
+        "0180",
+        "0224"
+      ],
+      "persons": [
+        {
+          "person": "person_02",
+          "archive": "person_02.zip",
+          "scans": [
+            "0002",
+            "0003",
+            "0004",
+            "0005",
+            "0006",
+            "0007",
+            "0780",
+            "0781",
+            "0782",
+            "0783",
+            "0784",
+            "0785",
+            "0786",
+            "0787",
+            "0788"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_04",
+          "archive": "person_04.zip",
+          "scans": [
+            "0011",
+            "0012",
+            "0025",
+            "0026",
+            "0789",
+            "0790",
+            "0791",
+            "0792",
+            "0793",
+            "0794",
+            "0795",
+            "0796",
+            "0797",
+            "0798",
+            "0799"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_06",
+          "archive": "person_06.zip",
+          "scans": [
+            "0019",
+            "0020",
+            "0021",
+            "0022",
+            "0023",
+            "0024"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_07",
+          "archive": "person_07.zip",
+          "scans": [
+            "0027",
+            "0028",
+            "0029",
+            "0030"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_08",
+          "archive": "person_08.zip",
+          "scans": [
+            "0031",
+            "0032",
+            "0033",
+            "0034",
+            "0035",
+            "0036"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_101",
+          "archive": "person_101.zip",
+          "scans": [
+            "0522",
+            "0523",
+            "0524",
+            "0525"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_102",
+          "archive": "person_102.zip",
+          "scans": [
+            "0609"
+          ],
+          "scan_count": 1
+        },
+        {
+          "person": "person_103",
+          "archive": "person_103.zip",
+          "scans": [
+            "0633"
+          ],
+          "scan_count": 1
+        },
+        {
+          "person": "person_11",
+          "archive": "person_11.zip",
+          "scans": [
+            "0047",
+            "0048",
+            "0049",
+            "0384",
+            "0385",
+            "0386",
+            "0387",
+            "0388"
+          ],
+          "scan_count": 8
+        },
+        {
+          "person": "person_12",
+          "archive": "person_12.zip",
+          "scans": [
+            "0050",
+            "0051",
+            "0052",
+            "0053",
+            "0054"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_13",
+          "archive": "person_13.zip",
+          "scans": [
+            "0055",
+            "0056",
+            "0057"
+          ],
+          "scan_count": 3
+        },
+        {
+          "person": "person_14",
+          "archive": "person_14.zip",
+          "scans": [
+            "0058",
+            "0059",
+            "0060",
+            "0061"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_17",
+          "archive": "person_17.zip",
+          "scans": [
+            "0081",
+            "0082",
+            "0083",
+            "0084",
+            "0085",
+            "0086",
+            "0087",
+            "0088",
+            "0089",
+            "0090",
+            "0091",
+            "0092",
+            "0093"
+          ],
+          "scan_count": 13
+        },
+        {
+          "person": "person_18",
+          "archive": "person_18.zip",
+          "scans": [
+            "0094",
+            "0095",
+            "0096",
+            "0097",
+            "0332",
+            "0333",
+            "0334",
+            "0335",
+            "0336"
+          ],
+          "scan_count": 9
+        },
+        {
+          "person": "person_19",
+          "archive": "person_19.zip",
+          "scans": [
+            "0098",
+            "0099",
+            "0100",
+            "0101"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_20",
+          "archive": "person_20.zip",
+          "scans": [
+            "0102",
+            "0103",
+            "0104",
+            "0105",
+            "0106",
+            "0107",
+            "0108"
+          ],
+          "scan_count": 7
+        },
+        {
+          "person": "person_22",
+          "archive": "person_22.zip",
+          "scans": [
+            "0114",
+            "0115",
+            "0116",
+            "0117",
+            "0118",
+            "0119"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_23",
+          "archive": "person_23.zip",
+          "scans": [
+            "0120",
+            "0121",
+            "0122",
+            "0123",
+            "0124"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_24",
+          "archive": "person_24.zip",
+          "scans": [
+            "0125",
+            "0126",
+            "0127",
+            "0128",
+            "0129",
+            "0130"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_25",
+          "archive": "person_25.zip",
+          "scans": [
+            "0131",
+            "0132",
+            "0133",
+            "0134",
+            "0135"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_26",
+          "archive": "person_26.zip",
+          "scans": [
+            "0136",
+            "0137",
+            "0138",
+            "0139",
+            "0140"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_27",
+          "archive": "person_27.zip",
+          "scans": [
+            "0141",
+            "0142",
+            "0143",
+            "0144",
+            "0145"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_28",
+          "archive": "person_28.zip",
+          "scans": [
+            "0146",
+            "0147",
+            "0148",
+            "0149",
+            "0150",
+            "0151",
+            "0152",
+            "0153",
+            "0154",
+            "0155",
+            "0156",
+            "0157",
+            "0158",
+            "0159",
+            "0160"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_31",
+          "archive": "person_31.zip",
+          "scans": [
+            "0168",
+            "0169",
+            "0170",
+            "0171",
+            "0172",
+            "0173"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_32",
+          "archive": "person_32.zip",
+          "scans": [
+            "0174",
+            "0175",
+            "0176",
+            "0177",
+            "0178"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_33",
+          "archive": "person_33.zip",
+          "scans": [
+            "0179",
+            "0180",
+            "0181",
+            "0182",
+            "0183",
+            "0184"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_34",
+          "archive": "person_34.zip",
+          "scans": [
+            "0185",
+            "0186",
+            "0187",
+            "0188",
+            "0189"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_35",
+          "archive": "person_35.zip",
+          "scans": [
+            "0190",
+            "0191",
+            "0192",
+            "0193",
+            "0194"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_36",
+          "archive": "person_36.zip",
+          "scans": [
+            "0195",
+            "0196",
+            "0197",
+            "0198",
+            "0199",
+            "0200",
+            "0201"
+          ],
+          "scan_count": 7
+        },
+        {
+          "person": "person_37",
+          "archive": "person_37.zip",
+          "scans": [
+            "0202",
+            "0203",
+            "0204",
+            "0205",
+            "0206"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_38",
+          "archive": "person_38.zip",
+          "scans": [
+            "0207",
+            "0208",
+            "0209",
+            "0210",
+            "0211",
+            "0212",
+            "0213",
+            "0214"
+          ],
+          "scan_count": 8
+        },
+        {
+          "person": "person_39",
+          "archive": "person_39.zip",
+          "scans": [
+            "0215",
+            "0216",
+            "0217",
+            "0218",
+            "0219"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_40",
+          "archive": "person_40.zip",
+          "scans": [
+            "0220",
+            "0221",
+            "0222",
+            "0223",
+            "0224",
+            "0225",
+            "0226",
+            "0227",
+            "0228",
+            "0229",
+            "0230",
+            "0231"
+          ],
+          "scan_count": 12
+        },
+        {
+          "person": "person_41",
+          "archive": "person_41.zip",
+          "scans": [
+            "0232",
+            "0233",
+            "0234",
+            "0235",
+            "0236",
+            "0237"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_42",
+          "archive": "person_42.zip",
+          "scans": [
+            "0238",
+            "0239",
+            "0240",
+            "0241",
+            "0242",
+            "0243",
+            "0244"
+          ],
+          "scan_count": 7
+        },
+        {
+          "person": "person_43",
+          "archive": "person_43.zip",
+          "scans": [
+            "0245",
+            "0246",
+            "0247",
+            "0248",
+            "0249",
+            "0250",
+            "0251",
+            "0252",
+            "0253",
+            "0254",
+            "0255",
+            "0256",
+            "0257",
+            "0258",
+            "0259",
+            "0260",
+            "0261"
+          ],
+          "scan_count": 17
+        },
+        {
+          "person": "person_46",
+          "archive": "person_46.zip",
+          "scans": [
+            "0279",
+            "0280",
+            "0281",
+            "0282",
+            "0283",
+            "0340",
+            "0341",
+            "0342",
+            "0343",
+            "0344"
+          ],
+          "scan_count": 10
+        },
+        {
+          "person": "person_47",
+          "archive": "person_47.zip",
+          "scans": [
+            "0284",
+            "0285",
+            "0286",
+            "0287",
+            "0288"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_48",
+          "archive": "person_48.zip",
+          "scans": [
+            "0289",
+            "0290",
+            "0291",
+            "0292",
+            "0293",
+            "0294"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_50",
+          "archive": "person_50.zip",
+          "scans": [
+            "0300",
+            "0301",
+            "0302",
+            "0303"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_51",
+          "archive": "person_51.zip",
+          "scans": [
+            "0304",
+            "0305",
+            "0306",
+            "0307",
+            "0308",
+            "0309",
+            "0310"
+          ],
+          "scan_count": 7
+        },
+        {
+          "person": "person_53",
+          "archive": "person_53.zip",
+          "scans": [
+            "0320",
+            "0321",
+            "0322",
+            "0323",
+            "0324",
+            "0325"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_55",
+          "archive": "person_55.zip",
+          "scans": [
+            "0328",
+            "0329",
+            "0330",
+            "0331"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_57",
+          "archive": "person_57.zip",
+          "scans": [
+            "0345",
+            "0346",
+            "0347",
+            "0348"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_58",
+          "archive": "person_58.zip",
+          "scans": [
+            "0349",
+            "0350",
+            "0351",
+            "0352"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_59",
+          "archive": "person_59.zip",
+          "scans": [
+            "0353",
+            "0354",
+            "0355",
+            "0356"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_60",
+          "archive": "person_60.zip",
+          "scans": [
+            "0357",
+            "0358",
+            "0359",
+            "0360"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_61",
+          "archive": "person_61.zip",
+          "scans": [
+            "0361",
+            "0362",
+            "0363",
+            "0364"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_63",
+          "archive": "person_63.zip",
+          "scans": [
+            "0370",
+            "0371",
+            "0372",
+            "0373"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_64",
+          "archive": "person_64.zip",
+          "scans": [
+            "0374",
+            "0375",
+            "0376",
+            "0377"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_65",
+          "archive": "person_65.zip",
+          "scans": [
+            "0378",
+            "0379",
+            "0380",
+            "0381",
+            "0382",
+            "0383",
+            "0526",
+            "0527",
+            "0528",
+            "0529",
+            "0530",
+            "0531",
+            "0532",
+            "0533",
+            "0534"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_66",
+          "archive": "person_66.zip",
+          "scans": [
+            "0389",
+            "0390",
+            "0391",
+            "0392"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_68",
+          "archive": "person_68.zip",
+          "scans": [
+            "0397",
+            "0398",
+            "0399"
+          ],
+          "scan_count": 3
+        },
+        {
+          "person": "person_69",
+          "archive": "person_69.zip",
+          "scans": [
+            "0400",
+            "0401",
+            "0402",
+            "0403"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_70",
+          "archive": "person_70.zip",
+          "scans": [
+            "0404",
+            "0405"
+          ],
+          "scan_count": 2
+        },
+        {
+          "person": "person_71",
+          "archive": "person_71.zip",
+          "scans": [
+            "0406",
+            "0407",
+            "0408"
+          ],
+          "scan_count": 3
+        },
+        {
+          "person": "person_72",
+          "archive": "person_72.zip",
+          "scans": [
+            "0410",
+            "0411",
+            "0412"
+          ],
+          "scan_count": 3
+        },
+        {
+          "person": "person_73",
+          "archive": "person_73.zip",
+          "scans": [
+            "0413",
+            "0414",
+            "0415",
+            "0416"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_74",
+          "archive": "person_74.zip",
+          "scans": [
+            "0417",
+            "0418",
+            "0419",
+            "0420"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_75",
+          "archive": "person_75.zip",
+          "scans": [
+            "0421",
+            "0422",
+            "0548",
+            "0549",
+            "0550",
+            "0551",
+            "0552",
+            "0553",
+            "0554",
+            "0555",
+            "0556",
+            "0557",
+            "0558",
+            "0559",
+            "0560"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_76",
+          "archive": "person_76.zip",
+          "scans": [
+            "0423",
+            "0424",
+            "0425",
+            "0426",
+            "0478",
+            "0479",
+            "0480",
+            "0561",
+            "0562",
+            "0563",
+            "0564",
+            "0565",
+            "0566",
+            "0567",
+            "0568",
+            "0569",
+            "0570",
+            "0571",
+            "0626",
+            "0627",
+            "0628",
+            "0629",
+            "0630",
+            "0631",
+            "0632",
+            "0634",
+            "0635",
+            "0636",
+            "0637"
+          ],
+          "scan_count": 29
+        },
+        {
+          "person": "person_77",
+          "archive": "person_77.zip",
+          "scans": [
+            "0427",
+            "0428",
+            "0429",
+            "0572",
+            "0573",
+            "0574",
+            "0575",
+            "0576",
+            "0577",
+            "0578",
+            "0579",
+            "0580",
+            "0581",
+            "0582",
+            "0583"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_78",
+          "archive": "person_78.zip",
+          "scans": [
+            "0430",
+            "0431",
+            "0432",
+            "0433",
+            "0434",
+            "0584",
+            "0585",
+            "0586",
+            "0587",
+            "0588",
+            "0589",
+            "0590",
+            "0591",
+            "0592",
+            "0593"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_79",
+          "archive": "person_79.zip",
+          "scans": [
+            "0435",
+            "0436",
+            "0437",
+            "0438",
+            "0594",
+            "0595",
+            "0596",
+            "0597",
+            "0598",
+            "0599",
+            "0600",
+            "0601",
+            "0602",
+            "0603",
+            "0604"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_80",
+          "archive": "person_80.zip",
+          "scans": [
+            "0439",
+            "0440",
+            "0441",
+            "0605",
+            "0606",
+            "0607",
+            "0608",
+            "0610",
+            "0611",
+            "0612",
+            "0613",
+            "0614",
+            "0615",
+            "0616"
+          ],
+          "scan_count": 14
+        },
+        {
+          "person": "person_81",
+          "archive": "person_81.zip",
+          "scans": [
+            "0442",
+            "0443",
+            "0444",
+            "0445",
+            "0617",
+            "0618",
+            "0619",
+            "0620",
+            "0621",
+            "0622",
+            "0623",
+            "0624",
+            "0625"
+          ],
+          "scan_count": 13
+        },
+        {
+          "person": "person_82",
+          "archive": "person_82.zip",
+          "scans": [
+            "0446",
+            "0447",
+            "0448",
+            "0449"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_83",
+          "archive": "person_83.zip",
+          "scans": [
+            "0450",
+            "0451",
+            "0452",
+            "0453",
+            "0454"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_84",
+          "archive": "person_84.zip",
+          "scans": [
+            "0455",
+            "0456"
+          ],
+          "scan_count": 2
+        },
+        {
+          "person": "person_85",
+          "archive": "person_85.zip",
+          "scans": [
+            "0457",
+            "0458",
+            "0459",
+            "0460"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_87",
+          "archive": "person_87.zip",
+          "scans": [
+            "0464",
+            "0465",
+            "0466",
+            "0467",
+            "0468",
+            "0469",
+            "0670",
+            "0671",
+            "0672",
+            "0673",
+            "0674",
+            "0675",
+            "0676",
+            "0677",
+            "0678"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_88",
+          "archive": "person_88.zip",
+          "scans": [
+            "0470",
+            "0471",
+            "0472",
+            "0746",
+            "0747",
+            "0748",
+            "0749",
+            "0750",
+            "0751",
+            "0752",
+            "0753",
+            "0754",
+            "0755",
+            "0756",
+            "0757"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_89",
+          "archive": "person_89.zip",
+          "scans": [
+            "0473",
+            "0474",
+            "0475",
+            "0476",
+            "0477",
+            "0660",
+            "0661",
+            "0662",
+            "0663",
+            "0664",
+            "0665",
+            "0666",
+            "0667",
+            "0668",
+            "0669"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_90",
+          "archive": "person_90.zip",
+          "scans": [
+            "0481",
+            "0484",
+            "0485",
+            "0486",
+            "0711",
+            "0712",
+            "0713",
+            "0714",
+            "0715",
+            "0716",
+            "0717",
+            "0718",
+            "0719",
+            "0720",
+            "0721",
+            "0722"
+          ],
+          "scan_count": 16
+        },
+        {
+          "person": "person_91",
+          "archive": "person_91.zip",
+          "scans": [
+            "0482",
+            "0483",
+            "0638",
+            "0639",
+            "0640",
+            "0641",
+            "0642",
+            "0643",
+            "0644",
+            "0645",
+            "0646",
+            "0647",
+            "0648",
+            "0649"
+          ],
+          "scan_count": 14
+        },
+        {
+          "person": "person_92",
+          "archive": "person_92.zip",
+          "scans": [
+            "0487",
+            "0488",
+            "0489",
+            "0490",
+            "0491",
+            "0650",
+            "0651",
+            "0652",
+            "0653",
+            "0654",
+            "0655",
+            "0656",
+            "0657",
+            "0658",
+            "0659"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_93",
+          "archive": "person_93.zip",
+          "scans": [
+            "0492",
+            "0493",
+            "0494",
+            "0691",
+            "0692",
+            "0693",
+            "0694",
+            "0695",
+            "0696",
+            "0697",
+            "0698",
+            "0699"
+          ],
+          "scan_count": 12
+        },
+        {
+          "person": "person_94",
+          "archive": "person_94.zip",
+          "scans": [
+            "0495",
+            "0496",
+            "0497",
+            "0498",
+            "0700",
+            "0701",
+            "0702",
+            "0703",
+            "0704",
+            "0705",
+            "0706",
+            "0707",
+            "0708",
+            "0709",
+            "0710"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_96",
+          "archive": "person_96.zip",
+          "scans": [
+            "0501",
+            "0502",
+            "0503",
+            "0504",
+            "0505",
+            "0736",
+            "0737",
+            "0738",
+            "0739",
+            "0740",
+            "0741",
+            "0742",
+            "0743",
+            "0744",
+            "0745"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_97",
+          "archive": "person_97.zip",
+          "scans": [
+            "0506",
+            "0507",
+            "0508",
+            "0509",
+            "0758",
+            "0759",
+            "0760",
+            "0761",
+            "0762",
+            "0763",
+            "0764",
+            "0765",
+            "0766",
+            "0767",
+            "0768"
+          ],
+          "scan_count": 15
+        },
+        {
+          "person": "person_98",
+          "archive": "person_98.zip",
+          "scans": [
+            "0510",
+            "0511",
+            "0512"
+          ],
+          "scan_count": 3
+        },
+        {
+          "person": "person_99",
+          "archive": "person_99.zip",
+          "scans": [
+            "0513",
+            "0514"
+          ],
+          "scan_count": 2
+        }
+      ]
+    },
+    "validation": {
+      "person_count": 10,
+      "scan_count": 81,
+      "planned_rgb_views": 2916,
+      "scans_file": "validation.json",
+      "sha256": "a68ca4a18f182025953f36736548298fe7c3669b0f8e416774ec329cf1a1eca4",
+      "previous_run_excluded_scans_to_recheck": [],
+      "persons": [
+        {
+          "person": "person_01",
+          "archive": "person_01.zip",
+          "scans": [
+            "0000",
+            "0001",
+            "0769",
+            "0770",
+            "0771",
+            "0772",
+            "0773",
+            "0774",
+            "0775",
+            "0776",
+            "0777",
+            "0778",
+            "0779"
+          ],
+          "scan_count": 13
+        },
+        {
+          "person": "person_05",
+          "archive": "person_05.zip",
+          "scans": [
+            "0013",
+            "0014",
+            "0015",
+            "0016",
+            "0017",
+            "0018"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_09",
+          "archive": "person_09.zip",
+          "scans": [
+            "0037",
+            "0038",
+            "0039",
+            "0040"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_10",
+          "archive": "person_10.zip",
+          "scans": [
+            "0041",
+            "0042",
+            "0043",
+            "0044",
+            "0045",
+            "0046"
+          ],
+          "scan_count": 6
+        },
+        {
+          "person": "person_30",
+          "archive": "person_30.zip",
+          "scans": [
+            "0165",
+            "0166",
+            "0167"
+          ],
+          "scan_count": 3
+        },
+        {
+          "person": "person_44",
+          "archive": "person_44.zip",
+          "scans": [
+            "0262",
+            "0263",
+            "0264",
+            "0265",
+            "0266",
+            "0267",
+            "0268",
+            "0269",
+            "0270"
+          ],
+          "scan_count": 9
+        },
+        {
+          "person": "person_54",
+          "archive": "person_54.zip",
+          "scans": [
+            "0326",
+            "0327",
+            "0409",
+            "0535",
+            "0536",
+            "0537",
+            "0538",
+            "0539",
+            "0540",
+            "0541",
+            "0542",
+            "0543",
+            "0544",
+            "0545",
+            "0546",
+            "0547"
+          ],
+          "scan_count": 16
+        },
+        {
+          "person": "person_62",
+          "archive": "person_62.zip",
+          "scans": [
+            "0365",
+            "0366",
+            "0367",
+            "0368",
+            "0369"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_67",
+          "archive": "person_67.zip",
+          "scans": [
+            "0393",
+            "0394",
+            "0395",
+            "0396"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_86",
+          "archive": "person_86.zip",
+          "scans": [
+            "0461",
+            "0462",
+            "0463",
+            "0679",
+            "0680",
+            "0681",
+            "0682",
+            "0683",
+            "0684",
+            "0685",
+            "0686",
+            "0687",
+            "0688",
+            "0689",
+            "0690"
+          ],
+          "scan_count": 15
+        }
+      ]
+    },
+    "test": {
+      "person_count": 11,
+      "scan_count": 89,
+      "planned_rgb_views": 3204,
+      "scans_file": "test.json",
+      "sha256": "13e6f358fefdddd861f16cd6558e2f73912ff88f8656944d8900a70aecbce652",
+      "previous_run_excluded_scans_to_recheck": [],
+      "persons": [
+        {
+          "person": "person_03",
+          "archive": "person_03.zip",
+          "scans": [
+            "0008",
+            "0009",
+            "0010",
+            "0800",
+            "0801",
+            "0802",
+            "0803",
+            "0804",
+            "0805",
+            "0806",
+            "0807",
+            "0808",
+            "0809",
+            "0810"
+          ],
+          "scan_count": 14
+        },
+        {
+          "person": "person_100",
+          "archive": "person_100.zip",
+          "scans": [
+            "0515",
+            "0516",
+            "0517",
+            "0518",
+            "0519",
+            "0520",
+            "0521"
+          ],
+          "scan_count": 7
+        },
+        {
+          "person": "person_15",
+          "archive": "person_15.zip",
+          "scans": [
+            "0062",
+            "0063",
+            "0064",
+            "0065",
+            "0066"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_16",
+          "archive": "person_16.zip",
+          "scans": [
+            "0067",
+            "0068",
+            "0069",
+            "0070",
+            "0071",
+            "0072",
+            "0073",
+            "0074",
+            "0075",
+            "0076",
+            "0077",
+            "0078",
+            "0079",
+            "0080"
+          ],
+          "scan_count": 14
+        },
+        {
+          "person": "person_21",
+          "archive": "person_21.zip",
+          "scans": [
+            "0109",
+            "0110",
+            "0111",
+            "0112",
+            "0113"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_29",
+          "archive": "person_29.zip",
+          "scans": [
+            "0161",
+            "0162",
+            "0163",
+            "0164"
+          ],
+          "scan_count": 4
+        },
+        {
+          "person": "person_45",
+          "archive": "person_45.zip",
+          "scans": [
+            "0271",
+            "0272",
+            "0273",
+            "0274",
+            "0275",
+            "0276",
+            "0277",
+            "0278"
+          ],
+          "scan_count": 8
+        },
+        {
+          "person": "person_49",
+          "archive": "person_49.zip",
+          "scans": [
+            "0295",
+            "0296",
+            "0297",
+            "0298",
+            "0299"
+          ],
+          "scan_count": 5
+        },
+        {
+          "person": "person_52",
+          "archive": "person_52.zip",
+          "scans": [
+            "0311",
+            "0312",
+            "0313",
+            "0314",
+            "0315",
+            "0316",
+            "0317",
+            "0318",
+            "0319"
+          ],
+          "scan_count": 9
+        },
+        {
+          "person": "person_56",
+          "archive": "person_56.zip",
+          "scans": [
+            "0337",
+            "0338",
+            "0339"
+          ],
+          "scan_count": 3
+        },
+        {
+          "person": "person_95",
+          "archive": "person_95.zip",
+          "scans": [
+            "0499",
+            "0500",
+            "0723",
+            "0724",
+            "0725",
+            "0726",
+            "0727",
+            "0728",
+            "0729",
+            "0730",
+            "0731",
+            "0732",
+            "0733",
+            "0734",
+            "0735"
+          ],
+          "scan_count": 15
+        }
+      ]
+    }
+  }
+}

@@ -49,3 +49,5 @@ MonoMVSNet 按相同划分进行原生 1K 人体域微调，独立测试整体 A
 | [`docs/`](docs/) | 主线开发文档 |
 
 根目录的 `.venv` 供 Hero 使用，`core_pipeline/.venv312` 是主线 Python 环境。旧版指标和处理参数见本地 `archive/docs/早期流程.md` 和 `archive/delivery_2026-11-22/README.md`。
+
+CasDiffMVS 方案三的 2K 分块微调、训练复现和独立测试见 [demo_6_Cas_2K](results/demo_6_Cas_2K/README.md)。

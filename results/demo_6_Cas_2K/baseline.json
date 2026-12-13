@@ -1,0 +1,2608 @@
+{
+  "label": "baseline",
+  "update": 0,
+  "scans": 81,
+  "patches": 324,
+  "by_region": {
+    "head": 0.0023466078308493343,
+    "hand": 0.0042867457114866385,
+    "junction": 0.0016596674698631144,
+    "general": 0.003588596582337162
+  },
+  "metric": "person-macro AbsRel vs frozen COLMAP pseudo-Z",
+  "score": 0.0028184531039601992,
+  "rows": [
+    {
+      "scan": "0000",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_010.png",
+      "absrel": 0.0006566475494764745,
+      "valid_fraction": 0.8154527781545278
+    },
+    {
+      "scan": "0000",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_018.png",
+      "absrel": 0.0007434730650857091,
+      "valid_fraction": 0.786953793108663
+    },
+    {
+      "scan": "0000",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_029.png",
+      "absrel": 0.000881437910720706,
+      "valid_fraction": 0.7982515373326491
+    },
+    {
+      "scan": "0000",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_001.png",
+      "absrel": 0.00042108839261345565,
+      "valid_fraction": 0.8376958445156842
+    },
+    {
+      "scan": "0001",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_024.png",
+      "absrel": 0.000569403637200594,
+      "valid_fraction": 0.8506469900470628
+    },
+    {
+      "scan": "0001",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_035.png",
+      "absrel": 0.0008908957242965698,
+      "valid_fraction": 0.8598823170874651
+    },
+    {
+      "scan": "0001",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_024.png",
+      "absrel": 0.0006260678637772799,
+      "valid_fraction": 0.8661052975801177
+    },
+    {
+      "scan": "0001",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_034.png",
+      "absrel": 0.0006065824418328702,
+      "valid_fraction": 0.8667247695370902
+    },
+    {
+      "scan": "0013",
+      "person": "person_05",
+      "region": "head",
+      "view": "view_015.png",
+      "absrel": 0.00043340216507203877,
+      "valid_fraction": 0.9519703746667708
+    },
+    {
+      "scan": "0013",
+      "person": "person_05",
+      "region": "hand",
+      "view": "view_019.png",
+      "absrel": 0.0005739881889894605,
+      "valid_fraction": 0.8464115946290307
+    },
+    {
+      "scan": "0013",
+      "person": "person_05",
+      "region": "junction",
+      "view": "view_033.png",
+      "absrel": 0.0020042245741933584,
+      "valid_fraction": 0.8476293227695374
+    },
+    {
+      "scan": "0013",
+      "person": "person_05",
+      "region": "general",
+      "view": "view_007.png",
+      "absrel": 0.0006748043233528733,
+      "valid_fraction": 0.5457150636444081
+    },
+    {
+      "scan": "0014",
+      "person": "person_05",
+      "region": "head",
+      "view": "view_008.png",
+      "absrel": 0.00043215780169703066,
+      "valid_fraction": 0.9026932815942649
+    },
+    {
+      "scan": "0014",
+      "person": "person_05",
+      "region": "hand",
+      "view": "view_035.png",
+      "absrel": 0.0011596322292461991,
+      "valid_fraction": 0.7281343895110626
+    },
+    {
+      "scan": "0014",
+      "person": "person_05",
+      "region": "junction",
+      "view": "view_021.png",
+      "absrel": 0.0004784486663993448,
+      "valid_fraction": 0.9573206589042706
+    },
+    {
+      "scan": "0014",
+      "person": "person_05",
+      "region": "general",
+      "view": "view_019.png",
+      "absrel": 0.0005000254604965448,
+      "valid_fraction": 0.594223488315892
+    },
+    {
+      "scan": "0015",
+      "person": "person_05",
+      "region": "head",
+      "view": "view_013.png",
+      "absrel": 0.0008177309646271169,
+      "valid_fraction": 0.8944982737498608
+    },
+    {
+      "scan": "0015",
+      "person": "person_05",
+      "region": "hand",
+      "view": "view_014.png",
+      "absrel": 0.0009618541807867587,
+      "valid_fraction": 0.8051263307696495
+    },
+    {
+      "scan": "0015",
+      "person": "person_05",
+      "region": "junction",
+      "view": "view_030.png",
+      "absrel": 0.0005215625278651714,
+      "valid_fraction": 0.8967212038662882
+    },
+    {
+      "scan": "0015",
+      "person": "person_05",
+      "region": "general",
+      "view": "view_007.png",
+      "absrel": 0.0007427344098687172,
+      "valid_fraction": 0.5520576606628296
+    },
+    {
+      "scan": "0016",
+      "person": "person_05",
+      "region": "head",
+      "view": "view_014.png",
+      "absrel": 0.0006759774405509233,
+      "valid_fraction": 0.922247714354889
+    },
+    {
+      "scan": "0016",
+      "person": "person_05",
+      "region": "hand",
+      "view": "view_018.png",
+      "absrel": 0.002955901436507702,
+      "valid_fraction": 0.4831366001097686
+    },
+    {
+      "scan": "0016",
+      "person": "person_05",
+      "region": "junction",
+      "view": "view_009.png",
+      "absrel": 0.0008693108684383333,
+      "valid_fraction": 0.9450150748633042
+    },
+    {
+      "scan": "0016",
+      "person": "person_05",
+      "region": "general",
+      "view": "view_006.png",
+      "absrel": 0.002404044847935438,
+      "valid_fraction": 0.5350385987484648
+    },
+    {
+      "scan": "0017",
+      "person": "person_05",
+      "region": "head",
+      "view": "view_022.png",
+      "absrel": 0.0005227273213677108,
+      "valid_fraction": 0.9454223210717451
+    },
+    {
+      "scan": "0017",
+      "person": "person_05",
+      "region": "hand",
+      "view": "view_033.png",
+      "absrel": 0.0007815813878551126,
+      "valid_fraction": 0.7881576977328784
+    },
+    {
+      "scan": "0017",
+      "person": "person_05",
+      "region": "junction",
+      "view": "view_030.png",
+      "absrel": 0.0004251509963069111,
+      "valid_fraction": 0.8675392560395251
+    },
+    {
+      "scan": "0017",
+      "person": "person_05",
+      "region": "general",
+      "view": "view_033.png",
+      "absrel": 0.00041416785097680986,
+      "valid_fraction": 0.319216302938864
+    },
+    {
+      "scan": "0018",
+      "person": "person_05",
+      "region": "head",
+      "view": "view_004.png",
+      "absrel": 0.000368431064998731,
+      "valid_fraction": 0.8689276472197093
+    },
+    {
+      "scan": "0018",
+      "person": "person_05",
+      "region": "hand",
+      "view": "view_035.png",
+      "absrel": 0.0007733406964689493,
+      "valid_fraction": 0.659066339066339
+    },
+    {
+      "scan": "0018",
+      "person": "person_05",
+      "region": "junction",
+      "view": "view_017.png",
+      "absrel": 0.0005384751711972058,
+      "valid_fraction": 0.9470249545794592
+    },
+    {
+      "scan": "0018",
+      "person": "person_05",
+      "region": "general",
+      "view": "view_012.png",
+      "absrel": 0.0025184331461787224,
+      "valid_fraction": 0.35374820390421624
+    },
+    {
+      "scan": "0037",
+      "person": "person_09",
+      "region": "head",
+      "view": "view_032.png",
+      "absrel": 0.0003519522724673152,
+      "valid_fraction": 0.8735241672557688
+    },
+    {
+      "scan": "0037",
+      "person": "person_09",
+      "region": "hand",
+      "view": "view_007.png",
+      "absrel": 0.0007080397335812449,
+      "valid_fraction": 0.8031918057161738
+    },
+    {
+      "scan": "0037",
+      "person": "person_09",
+      "region": "junction",
+      "view": "view_033.png",
+      "absrel": 0.00029817293398082256,
+      "valid_fraction": 0.844991010978082
+    },
+    {
+      "scan": "0037",
+      "person": "person_09",
+      "region": "general",
+      "view": "view_014.png",
+      "absrel": 0.0005113517981953919,
+      "valid_fraction": 0.9301273408239701
+    },
+    {
+      "scan": "0038",
+      "person": "person_09",
+      "region": "head",
+      "view": "view_034.png",
+      "absrel": 0.0009308481821790338,
+      "valid_fraction": 0.8114104172784793
+    },
+    {
+      "scan": "0038",
+      "person": "person_09",
+      "region": "hand",
+      "view": "view_013.png",
+      "absrel": 0.0006588578107766807,
+      "valid_fraction": 0.8418171572705074
+    },
+    {
+      "scan": "0038",
+      "person": "person_09",
+      "region": "junction",
+      "view": "view_000.png",
+      "absrel": 0.0007109642610885203,
+      "valid_fraction": 0.7822000426110756
+    },
+    {
+      "scan": "0038",
+      "person": "person_09",
+      "region": "general",
+      "view": "view_014.png",
+      "absrel": 0.0004156212671659887,
+      "valid_fraction": 0.8380456838764182
+    },
+    {
+      "scan": "0039",
+      "person": "person_09",
+      "region": "head",
+      "view": "view_024.png",
+      "absrel": 0.000813562364783138,
+      "valid_fraction": 0.521577517952495
+    },
+    {
+      "scan": "0039",
+      "person": "person_09",
+      "region": "hand",
+      "view": "view_006.png",
+      "absrel": 0.000986318220384419,
+      "valid_fraction": 0.7480418858795865
+    },
+    {
+      "scan": "0039",
+      "person": "person_09",
+      "region": "junction",
+      "view": "view_032.png",
+      "absrel": 0.0007405363139696419,
+      "valid_fraction": 0.6901604976458054
+    },
+    {
+      "scan": "0039",
+      "person": "person_09",
+      "region": "general",
+      "view": "view_033.png",
+      "absrel": 0.001110586104914546,
+      "valid_fraction": 0.8282530125533538
+    },
+    {
+      "scan": "0040",
+      "person": "person_09",
+      "region": "head",
+      "view": "view_031.png",
+      "absrel": 0.0008567912736907601,
+      "valid_fraction": 0.7970026860033599
+    },
+    {
+      "scan": "0040",
+      "person": "person_09",
+      "region": "hand",
+      "view": "view_005.png",
+      "absrel": 0.0009177214233204722,
+      "valid_fraction": 0.7766057683094318
+    },
+    {
+      "scan": "0040",
+      "person": "person_09",
+      "region": "junction",
+      "view": "view_002.png",
+      "absrel": 0.0004481048381421715,
+      "valid_fraction": 0.9411913363621222
+    },
+    {
+      "scan": "0040",
+      "person": "person_09",
+      "region": "general",
+      "view": "view_019.png",
+      "absrel": 0.0004130865854676813,
+      "valid_fraction": 0.945343017578125
+    },
+    {
+      "scan": "0041",
+      "person": "person_10",
+      "region": "head",
+      "view": "view_021.png",
+      "absrel": 0.0005057434318587184,
+      "valid_fraction": 0.9106048890739309
+    },
+    {
+      "scan": "0041",
+      "person": "person_10",
+      "region": "hand",
+      "view": "view_004.png",
+      "absrel": 0.0005233459523878992,
+      "valid_fraction": 0.7890392580061832
+    },
+    {
+      "scan": "0041",
+      "person": "person_10",
+      "region": "junction",
+      "view": "view_013.png",
+      "absrel": 0.000517111795488745,
+      "valid_fraction": 0.8030400371803108
+    },
+    {
+      "scan": "0041",
+      "person": "person_10",
+      "region": "general",
+      "view": "view_020.png",
+      "absrel": 0.0007230408955365419,
+      "valid_fraction": 0.7569160350532247
+    },
+    {
+      "scan": "0042",
+      "person": "person_10",
+      "region": "head",
+      "view": "view_013.png",
+      "absrel": 0.000771691557019949,
+      "valid_fraction": 0.8912624119235689
+    },
+    {
+      "scan": "0042",
+      "person": "person_10",
+      "region": "hand",
+      "view": "view_013.png",
+      "absrel": 0.0009066293714568019,
+      "valid_fraction": 0.8959989038092628
+    },
+    {
+      "scan": "0042",
+      "person": "person_10",
+      "region": "junction",
+      "view": "view_029.png",
+      "absrel": 0.0009573757415637374,
+      "valid_fraction": 0.8701453840776562
+    },
+    {
+      "scan": "0042",
+      "person": "person_10",
+      "region": "general",
+      "view": "view_009.png",
+      "absrel": 0.0006396262906491756,
+      "valid_fraction": 0.732046638193581
+    },
+    {
+      "scan": "0043",
+      "person": "person_10",
+      "region": "head",
+      "view": "view_013.png",
+      "absrel": 0.0007026875973679125,
+      "valid_fraction": 0.7841760924714365
+    },
+    {
+      "scan": "0043",
+      "person": "person_10",
+      "region": "hand",
+      "view": "view_012.png",
+      "absrel": 0.0011563372099772096,
+      "valid_fraction": 0.7772897336662208
+    },
+    {
+      "scan": "0043",
+      "person": "person_10",
+      "region": "junction",
+      "view": "view_034.png",
+      "absrel": 0.00191905302926898,
+      "valid_fraction": 0.6472640581245743
+    },
+    {
+      "scan": "0043",
+      "person": "person_10",
+      "region": "general",
+      "view": "view_013.png",
+      "absrel": 0.002460141433402896,
+      "valid_fraction": 0.7895232189915184
+    },
+    {
+      "scan": "0044",
+      "person": "person_10",
+      "region": "head",
+      "view": "view_032.png",
+      "absrel": 0.009693418629467487,
+      "valid_fraction": 0.688291855799307
+    },
+    {
+      "scan": "0044",
+      "person": "person_10",
+      "region": "hand",
+      "view": "view_015.png",
+      "absrel": 0.0062683685682713985,
+      "valid_fraction": 0.6298382669650775
+    },
+    {
+      "scan": "0044",
+      "person": "person_10",
+      "region": "junction",
+      "view": "view_003.png",
+      "absrel": 0.004664948675781488,
+      "valid_fraction": 0.6056190854636702
+    },
+    {
+      "scan": "0044",
+      "person": "person_10",
+      "region": "general",
+      "view": "view_016.png",
+      "absrel": 0.002856413833796978,
+      "valid_fraction": 0.6452721911486639
+    },
+    {
+      "scan": "0045",
+      "person": "person_10",
+      "region": "head",
+      "view": "view_012.png",
+      "absrel": 0.0004228032776154578,
+      "valid_fraction": 0.8977268663654894
+    },
+    {
+      "scan": "0045",
+      "person": "person_10",
+      "region": "hand",
+      "view": "view_026.png",
+      "absrel": 0.0004848168755415827,
+      "valid_fraction": 0.7712425784805995
+    },
+    {
+      "scan": "0045",
+      "person": "person_10",
+      "region": "junction",
+      "view": "view_002.png",
+      "absrel": 0.0008719388279132545,
+      "valid_fraction": 0.8087094290452499
+    },
+    {
+      "scan": "0045",
+      "person": "person_10",
+      "region": "general",
+      "view": "view_000.png",
+      "absrel": 0.0006837388500571251,
+      "valid_fraction": 0.8805383126140669
+    },
+    {
+      "scan": "0046",
+      "person": "person_10",
+      "region": "head",
+      "view": "view_000.png",
+      "absrel": 0.0004436416202224791,
+      "valid_fraction": 0.8714135625596944
+    },
+    {
+      "scan": "0046",
+      "person": "person_10",
+      "region": "hand",
+      "view": "view_002.png",
+      "absrel": 0.0005951307830400765,
+      "valid_fraction": 0.635102492393743
+    },
+    {
+      "scan": "0046",
+      "person": "person_10",
+      "region": "junction",
+      "view": "view_034.png",
+      "absrel": 0.0005930007318966091,
+      "valid_fraction": 0.7910848863702752
+    },
+    {
+      "scan": "0046",
+      "person": "person_10",
+      "region": "general",
+      "view": "view_034.png",
+      "absrel": 0.0006200723582878709,
+      "valid_fraction": 0.8359438394555783
+    },
+    {
+      "scan": "0165",
+      "person": "person_30",
+      "region": "head",
+      "view": "view_025.png",
+      "absrel": 0.00043091917177662253,
+      "valid_fraction": 0.9167150585286836
+    },
+    {
+      "scan": "0165",
+      "person": "person_30",
+      "region": "hand",
+      "view": "view_015.png",
+      "absrel": 0.000636509561445564,
+      "valid_fraction": 0.8655451086443823
+    },
+    {
+      "scan": "0165",
+      "person": "person_30",
+      "region": "junction",
+      "view": "view_026.png",
+      "absrel": 0.0005683947238139808,
+      "valid_fraction": 0.914328803682677
+    },
+    {
+      "scan": "0165",
+      "person": "person_30",
+      "region": "general",
+      "view": "view_008.png",
+      "absrel": 0.0006554968422278762,
+      "valid_fraction": 0.7062613470309524
+    },
+    {
+      "scan": "0166",
+      "person": "person_30",
+      "region": "head",
+      "view": "view_014.png",
+      "absrel": 0.0006639749044552445,
+      "valid_fraction": 0.9331706291746462
+    },
+    {
+      "scan": "0166",
+      "person": "person_30",
+      "region": "hand",
+      "view": "view_018.png",
+      "absrel": 0.0005591204972006381,
+      "valid_fraction": 0.9162067045958466
+    },
+    {
+      "scan": "0166",
+      "person": "person_30",
+      "region": "junction",
+      "view": "view_019.png",
+      "absrel": 0.0010744353057816625,
+      "valid_fraction": 0.8378821520068318
+    },
+    {
+      "scan": "0166",
+      "person": "person_30",
+      "region": "general",
+      "view": "view_000.png",
+      "absrel": 0.0004855821607634425,
+      "valid_fraction": 0.6902534262307634
+    },
+    {
+      "scan": "0167",
+      "person": "person_30",
+      "region": "head",
+      "view": "view_022.png",
+      "absrel": 0.00037469141534529626,
+      "valid_fraction": 0.9555593249088288
+    },
+    {
+      "scan": "0167",
+      "person": "person_30",
+      "region": "hand",
+      "view": "view_012.png",
+      "absrel": 0.0006147649837657809,
+      "valid_fraction": 0.8754352709912946
+    },
+    {
+      "scan": "0167",
+      "person": "person_30",
+      "region": "junction",
+      "view": "view_021.png",
+      "absrel": 0.0003562774509191513,
+      "valid_fraction": 0.9376586646914246
+    },
+    {
+      "scan": "0167",
+      "person": "person_30",
+      "region": "general",
+      "view": "view_009.png",
+      "absrel": 0.0005931515479460359,
+      "valid_fraction": 0.6851611507678996
+    },
+    {
+      "scan": "0262",
+      "person": "person_44",
+      "region": "head",
+      "view": "view_026.png",
+      "absrel": 0.0005481126136146486,
+      "valid_fraction": 0.8813129032581756
+    },
+    {
+      "scan": "0262",
+      "person": "person_44",
+      "region": "hand",
+      "view": "view_007.png",
+      "absrel": 0.0005263375933282077,
+      "valid_fraction": 0.7417377886014759
+    },
+    {
+      "scan": "0262",
+      "person": "person_44",
+      "region": "junction",
+      "view": "view_033.png",
+      "absrel": 0.000871815427672118,
+      "valid_fraction": 0.911102786102786
+    },
+    {
+      "scan": "0262",
+      "person": "person_44",
+      "region": "general",
+      "view": "view_014.png",
+      "absrel": 0.0005597831914201379,
+      "valid_fraction": 0.9479406301654653
+    },
+    {
+      "scan": "0263",
+      "person": "person_44",
+      "region": "head",
+      "view": "view_004.png",
+      "absrel": 0.0016924901865422726,
+      "valid_fraction": 0.7670085889570553
+    },
+    {
+      "scan": "0263",
+      "person": "person_44",
+      "region": "hand",
+      "view": "view_021.png",
+      "absrel": 0.00117328274063766,
+      "valid_fraction": 0.4734158285787421
+    },
+    {
+      "scan": "0263",
+      "person": "person_44",
+      "region": "junction",
+      "view": "view_034.png",
+      "absrel": 0.0006975439027883112,
+      "valid_fraction": 0.8221453236674771
+    },
+    {
+      "scan": "0263",
+      "person": "person_44",
+      "region": "general",
+      "view": "view_002.png",
+      "absrel": 0.0014570782659575343,
+      "valid_fraction": 0.46271956762068545
+    },
+    {
+      "scan": "0264",
+      "person": "person_44",
+      "region": "head",
+      "view": "view_010.png",
+      "absrel": 0.0022722892463207245,
+      "valid_fraction": 0.5734202445725368
+    },
+    {
+      "scan": "0264",
+      "person": "person_44",
+      "region": "hand",
+      "view": "view_018.png",
+      "absrel": 0.0008281940827146173,
+      "valid_fraction": 0.605145755668276
+    },
+    {
+      "scan": "0264",
+      "person": "person_44",
+      "region": "junction",
+      "view": "view_031.png",
+      "absrel": 0.0006131576956249774,
+      "valid_fraction": 0.6251095025127945
+    },
+    {
+      "scan": "0264",
+      "person": "person_44",
+      "region": "general",
+      "view": "view_011.png",
+      "absrel": 0.0019030310213565826,
+      "valid_fraction": 0.5703188230399758
+    },
+    {
+      "scan": "0265",
+      "person": "person_44",
+      "region": "head",
+      "view": "view_021.png",
+      "absrel": 0.0004637838574126363,
+      "valid_fraction": 0.7021914363338347
+    },
+    {
+      "scan": "0265",
+      "person": "person_44",
+      "region": "hand",
+      "view": "view_018.png",
+      "absrel": 0.0003598522744141519,
+      "valid_fraction": 0.7372760682949321
+    },
+    {
+      "scan": "0265",
+      "person": "person_44",
+      "region": "junction",
+      "view": "view_033.png",
+      "absrel": 0.0004633574280887842,
+      "valid_fraction": 0.6563592056084785
+    },
+    {
+      "scan": "0265",
+      "person": "person_44",
+      "region": "general",
+      "view": "view_016.png",
+      "absrel": 0.0006834329687990248,
+      "valid_fraction": 0.6123275534742437
+    },
+    {
+      "scan": "0266",
+      "person": "person_44",
+      "region": "head",
+      "view": "view_025.png",
+      "absrel": 0.0003688750439323485,
+      "valid_fraction": 0.9284700886979066
+    },
+    {
+      "scan": "0266",
+      "person": "person_44",
+      "region": "hand",
+      "view": "view_022.png",
+      "absrel": 0.0008518110262230039,
+      "valid_fraction": 0.770726857533438
+    },
+    {
+      "scan": "0266",
+      "person": "person_44",
+      "region": "junction",
+      "view": "view_026.png",
+      "absrel": 0.0007616876973770559,
+      "valid_fraction": 0.8942689480314459
+    },
+    {
+      "scan": "0266",
+      "person": "person_44",
+      "region": "general",
+      "view": "view_002.png",
+      "absrel": 0.0003422226873226464,
+      "valid_fraction": 0.9045421303949706
+    },
+    {
+      "scan": "0267",
+      "person": "person_44",
+      "region": "head",
+      "view": "view_030.png",
+      "absrel": 0.0007287667249329388,
+      "valid_fraction": 0.8515667713682314
+    },
+    {
+      "scan": "0267",
+      "person": "person_44",
+      "region": "hand",
+      "view": "view_015.png",
+      "absrel": 0.0005094262305647135,
+      "valid_fraction": 0.8880301986890096
+    },
+    {
+      "scan": "0267",
+      "person": "person_44",
+      "region": "junction",
+      "view": "view_035.png",
+      "absrel": 0.0005399903748184443,
+      "valid_fraction": 0.8577696791681398
+    },
+    {
+      "scan": "0267",
+      "person": "person_44",
+      "region": "general",
+      "view": "view_015.png",
+      "absrel": 0.00040042464388534427,
+      "valid_fraction": 0.9526100749463795
+    },
+    {
+      "scan": "0268",
+      "person": "person_44",
+      "region": "head",
+      "view": "view_018.png",
+      "absrel": 0.0007088113343343139,
+      "valid_fraction": 0.8531072207666927
+    },
+    {
+      "scan": "0268",
+      "person": "person_44",
+      "region": "hand",
+      "view": "view_024.png",
+      "absrel": 0.000823048350866884,
+      "valid_fraction": 0.9148358578275336
+    },
+    {
+      "scan": "0268",
+      "person": "person_44",
+      "region": "junction",
+      "view": "view_010.png",
+      "absrel": 0.0008038094965741038,
+      "valid_fraction": 0.8927455173548281
+    },
+    {
+      "scan": "0268",
+      "person": "person_44",
+      "region": "general",
+      "view": "view_018.png",
+      "absrel": 0.0006222035153768957,
+      "valid_fraction": 0.8471269592044735
+    },
+    {
+      "scan": "0269",
+      "person": "person_44",
+      "region": "head",
+      "view": "view_026.png",
+      "absrel": 0.000526119489222765,
+      "valid_fraction": 0.7996708030055258
+    },
+    {
+      "scan": "0269",
+      "person": "person_44",
+      "region": "hand",
+      "view": "view_013.png",
+      "absrel": 0.0007050075219012797,
+      "valid_fraction": 0.918939271690603
+    },
+    {
+      "scan": "0269",
+      "person": "person_44",
+      "region": "junction",
+      "view": "view_026.png",
+      "absrel": 0.0005747511168010533,
+      "valid_fraction": 0.8300565889488227
+    },
+    {
+      "scan": "0269",
+      "person": "person_44",
+      "region": "general",
+      "view": "view_033.png",
+      "absrel": 0.00040677766082808375,
+      "valid_fraction": 0.8818989354698215
+    },
+    {
+      "scan": "0270",
+      "person": "person_44",
+      "region": "head",
+      "view": "view_025.png",
+      "absrel": 0.1424596905708313,
+      "valid_fraction": 0.8537014393890641
+    },
+    {
+      "scan": "0270",
+      "person": "person_44",
+      "region": "hand",
+      "view": "view_020.png",
+      "absrel": 0.2582041323184967,
+      "valid_fraction": 0.9797621287722964
+    },
+    {
+      "scan": "0270",
+      "person": "person_44",
+      "region": "junction",
+      "view": "view_025.png",
+      "absrel": 0.08162873238325119,
+      "valid_fraction": 0.8992223855474908
+    },
+    {
+      "scan": "0270",
+      "person": "person_44",
+      "region": "general",
+      "view": "view_019.png",
+      "absrel": 0.25317785143852234,
+      "valid_fraction": 0.9038266959220563
+    },
+    {
+      "scan": "0326",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_023.png",
+      "absrel": 0.0002361766091780737,
+      "valid_fraction": 0.9466178850008452
+    },
+    {
+      "scan": "0326",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_033.png",
+      "absrel": 0.0005016830982640386,
+      "valid_fraction": 0.8170165433711754
+    },
+    {
+      "scan": "0326",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_025.png",
+      "absrel": 0.0005184437031857669,
+      "valid_fraction": 0.9709471193004564
+    },
+    {
+      "scan": "0326",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_004.png",
+      "absrel": 0.0005423970869742334,
+      "valid_fraction": 0.735675487847254
+    },
+    {
+      "scan": "0327",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_020.png",
+      "absrel": 0.0005732177523896098,
+      "valid_fraction": 0.9578861968506841
+    },
+    {
+      "scan": "0327",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_018.png",
+      "absrel": 0.0008920179679989815,
+      "valid_fraction": 0.8299197881784908
+    },
+    {
+      "scan": "0327",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_021.png",
+      "absrel": 0.00023452645109500736,
+      "valid_fraction": 0.961954734669605
+    },
+    {
+      "scan": "0327",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_010.png",
+      "absrel": 0.0008453574846498668,
+      "valid_fraction": 0.8199992185770287
+    },
+    {
+      "scan": "0365",
+      "person": "person_62",
+      "region": "head",
+      "view": "view_016.png",
+      "absrel": 0.0005209672381170094,
+      "valid_fraction": 0.9196474011196358
+    },
+    {
+      "scan": "0365",
+      "person": "person_62",
+      "region": "hand",
+      "view": "view_015.png",
+      "absrel": 0.0005787966656498611,
+      "valid_fraction": 0.9363198774751121
+    },
+    {
+      "scan": "0365",
+      "person": "person_62",
+      "region": "junction",
+      "view": "view_026.png",
+      "absrel": 0.0005318408948369324,
+      "valid_fraction": 0.8875695925906655
+    },
+    {
+      "scan": "0365",
+      "person": "person_62",
+      "region": "general",
+      "view": "view_004.png",
+      "absrel": 0.00046160697820596397,
+      "valid_fraction": 0.8563210659998892
+    },
+    {
+      "scan": "0366",
+      "person": "person_62",
+      "region": "head",
+      "view": "view_001.png",
+      "absrel": 0.0006873784004710615,
+      "valid_fraction": 0.8850572034391966
+    },
+    {
+      "scan": "0366",
+      "person": "person_62",
+      "region": "hand",
+      "view": "view_019.png",
+      "absrel": 0.0007774844416417181,
+      "valid_fraction": 0.730124417543354
+    },
+    {
+      "scan": "0366",
+      "person": "person_62",
+      "region": "junction",
+      "view": "view_028.png",
+      "absrel": 0.0004396783479023725,
+      "valid_fraction": 0.8829241883364068
+    },
+    {
+      "scan": "0366",
+      "person": "person_62",
+      "region": "general",
+      "view": "view_012.png",
+      "absrel": 0.0006402115104719996,
+      "valid_fraction": 0.8670532626857403
+    },
+    {
+      "scan": "0367",
+      "person": "person_62",
+      "region": "head",
+      "view": "view_001.png",
+      "absrel": 0.0003017650742549449,
+      "valid_fraction": 0.9048243119606341
+    },
+    {
+      "scan": "0367",
+      "person": "person_62",
+      "region": "hand",
+      "view": "view_034.png",
+      "absrel": 0.0004884861991740763,
+      "valid_fraction": 0.9240136676069768
+    },
+    {
+      "scan": "0367",
+      "person": "person_62",
+      "region": "junction",
+      "view": "view_033.png",
+      "absrel": 0.00034291972406208515,
+      "valid_fraction": 0.9267742524007762
+    },
+    {
+      "scan": "0367",
+      "person": "person_62",
+      "region": "general",
+      "view": "view_000.png",
+      "absrel": 0.00048244159552268684,
+      "valid_fraction": 0.9191367441860465
+    },
+    {
+      "scan": "0368",
+      "person": "person_62",
+      "region": "head",
+      "view": "view_020.png",
+      "absrel": 0.000309748254949227,
+      "valid_fraction": 0.9121180822232228
+    },
+    {
+      "scan": "0368",
+      "person": "person_62",
+      "region": "hand",
+      "view": "view_013.png",
+      "absrel": 0.0031919018365442753,
+      "valid_fraction": 0.6742945590567312
+    },
+    {
+      "scan": "0368",
+      "person": "person_62",
+      "region": "junction",
+      "view": "view_030.png",
+      "absrel": 0.0007090169237926602,
+      "valid_fraction": 0.8566615677118492
+    },
+    {
+      "scan": "0368",
+      "person": "person_62",
+      "region": "general",
+      "view": "view_020.png",
+      "absrel": 0.00041428845725022256,
+      "valid_fraction": 0.7872352565864893
+    },
+    {
+      "scan": "0369",
+      "person": "person_62",
+      "region": "head",
+      "view": "view_002.png",
+      "absrel": 0.0003672511375043541,
+      "valid_fraction": 0.900819025332644
+    },
+    {
+      "scan": "0369",
+      "person": "person_62",
+      "region": "hand",
+      "view": "view_011.png",
+      "absrel": 0.0008660532184876502,
+      "valid_fraction": 0.9136612510621442
+    },
+    {
+      "scan": "0369",
+      "person": "person_62",
+      "region": "junction",
+      "view": "view_002.png",
+      "absrel": 0.0005702289054170251,
+      "valid_fraction": 0.8836306370378971
+    },
+    {
+      "scan": "0369",
+      "person": "person_62",
+      "region": "general",
+      "view": "view_007.png",
+      "absrel": 0.000313608325086534,
+      "valid_fraction": 0.8357527240070441
+    },
+    {
+      "scan": "0393",
+      "person": "person_67",
+      "region": "head",
+      "view": "view_022.png",
+      "absrel": 0.0006734273047186434,
+      "valid_fraction": 0.7438789723275605
+    },
+    {
+      "scan": "0393",
+      "person": "person_67",
+      "region": "hand",
+      "view": "view_008.png",
+      "absrel": 0.013301844708621502,
+      "valid_fraction": 0.4921473017508327
+    },
+    {
+      "scan": "0393",
+      "person": "person_67",
+      "region": "junction",
+      "view": "view_035.png",
+      "absrel": 0.00060356839094311,
+      "valid_fraction": 0.8407575053582937
+    },
+    {
+      "scan": "0393",
+      "person": "person_67",
+      "region": "general",
+      "view": "view_019.png",
+      "absrel": 0.0005135500687174499,
+      "valid_fraction": 0.8454958183990442
+    },
+    {
+      "scan": "0394",
+      "person": "person_67",
+      "region": "head",
+      "view": "view_018.png",
+      "absrel": 0.0003256930795032531,
+      "valid_fraction": 0.9333730428863172
+    },
+    {
+      "scan": "0394",
+      "person": "person_67",
+      "region": "hand",
+      "view": "view_032.png",
+      "absrel": 0.000765093311201781,
+      "valid_fraction": 0.7055627310381686
+    },
+    {
+      "scan": "0394",
+      "person": "person_67",
+      "region": "junction",
+      "view": "view_022.png",
+      "absrel": 0.00044863863149657845,
+      "valid_fraction": 0.7760179335642959
+    },
+    {
+      "scan": "0394",
+      "person": "person_67",
+      "region": "general",
+      "view": "view_009.png",
+      "absrel": 0.00035430246498435736,
+      "valid_fraction": 0.7362467974886681
+    },
+    {
+      "scan": "0395",
+      "person": "person_67",
+      "region": "head",
+      "view": "view_018.png",
+      "absrel": 0.001099485787563026,
+      "valid_fraction": 0.8443681963475423
+    },
+    {
+      "scan": "0395",
+      "person": "person_67",
+      "region": "hand",
+      "view": "view_019.png",
+      "absrel": 0.0008303439826704562,
+      "valid_fraction": 0.7906158207089089
+    },
+    {
+      "scan": "0395",
+      "person": "person_67",
+      "region": "junction",
+      "view": "view_025.png",
+      "absrel": 0.0007482725195586681,
+      "valid_fraction": 0.857956847649919
+    },
+    {
+      "scan": "0395",
+      "person": "person_67",
+      "region": "general",
+      "view": "view_004.png",
+      "absrel": 0.0005952512146905065,
+      "valid_fraction": 0.5911106554225515
+    },
+    {
+      "scan": "0396",
+      "person": "person_67",
+      "region": "head",
+      "view": "view_020.png",
+      "absrel": 0.0006888359203003347,
+      "valid_fraction": 0.9439792789935512
+    },
+    {
+      "scan": "0396",
+      "person": "person_67",
+      "region": "hand",
+      "view": "view_009.png",
+      "absrel": 0.0018679187633097172,
+      "valid_fraction": 0.6805756698044895
+    },
+    {
+      "scan": "0396",
+      "person": "person_67",
+      "region": "junction",
+      "view": "view_032.png",
+      "absrel": 0.0004512945015449077,
+      "valid_fraction": 0.9488848695554257
+    },
+    {
+      "scan": "0396",
+      "person": "person_67",
+      "region": "general",
+      "view": "view_007.png",
+      "absrel": 0.000825958326458931,
+      "valid_fraction": 0.8405271028515191
+    },
+    {
+      "scan": "0409",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_000.png",
+      "absrel": 0.000405835744459182,
+      "valid_fraction": 0.8869515452117512
+    },
+    {
+      "scan": "0409",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_022.png",
+      "absrel": 0.0006664953543804586,
+      "valid_fraction": 0.8629160645619535
+    },
+    {
+      "scan": "0409",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_002.png",
+      "absrel": 0.000832738121971488,
+      "valid_fraction": 0.8323263657186142
+    },
+    {
+      "scan": "0409",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_000.png",
+      "absrel": 0.0005173234385438263,
+      "valid_fraction": 0.8922936115687351
+    },
+    {
+      "scan": "0461",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_020.png",
+      "absrel": 0.0002390824374742806,
+      "valid_fraction": 0.954573577003617
+    },
+    {
+      "scan": "0461",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_017.png",
+      "absrel": 0.0004365626082289964,
+      "valid_fraction": 0.8312559628227618
+    },
+    {
+      "scan": "0461",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_020.png",
+      "absrel": 0.00031481331097893417,
+      "valid_fraction": 0.9380395617324804
+    },
+    {
+      "scan": "0461",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_029.png",
+      "absrel": 0.0009011388756334782,
+      "valid_fraction": 0.828993660917874
+    },
+    {
+      "scan": "0462",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_029.png",
+      "absrel": 0.0008395055774599314,
+      "valid_fraction": 0.7815783960214805
+    },
+    {
+      "scan": "0462",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_035.png",
+      "absrel": 0.0008756166789680719,
+      "valid_fraction": 0.7450430012432551
+    },
+    {
+      "scan": "0462",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_028.png",
+      "absrel": 0.0006474170368164778,
+      "valid_fraction": 0.7881047747608194
+    },
+    {
+      "scan": "0462",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_026.png",
+      "absrel": 0.0006291705067269504,
+      "valid_fraction": 0.8598861148953757
+    },
+    {
+      "scan": "0463",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_032.png",
+      "absrel": 0.000320710038067773,
+      "valid_fraction": 0.8373070215480413
+    },
+    {
+      "scan": "0463",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_006.png",
+      "absrel": 0.002285998547449708,
+      "valid_fraction": 0.7517165246334875
+    },
+    {
+      "scan": "0463",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_025.png",
+      "absrel": 0.00031712089548818767,
+      "valid_fraction": 0.9669176016590576
+    },
+    {
+      "scan": "0463",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_003.png",
+      "absrel": 0.0005507731111720204,
+      "valid_fraction": 0.8110354793836014
+    },
+    {
+      "scan": "0535",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_034.png",
+      "absrel": 0.0004849380347877741,
+      "valid_fraction": 0.8254573264749782
+    },
+    {
+      "scan": "0535",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_027.png",
+      "absrel": 0.0009703688556328416,
+      "valid_fraction": 0.90017492631057
+    },
+    {
+      "scan": "0535",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_022.png",
+      "absrel": 0.00043837036355398595,
+      "valid_fraction": 0.8669361058834418
+    },
+    {
+      "scan": "0535",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_010.png",
+      "absrel": 0.0013465287629514933,
+      "valid_fraction": 0.6207086374017124
+    },
+    {
+      "scan": "0536",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_030.png",
+      "absrel": 0.00032744690543040633,
+      "valid_fraction": 0.9013198034745191
+    },
+    {
+      "scan": "0536",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_024.png",
+      "absrel": 0.0012278858339414,
+      "valid_fraction": 0.8143423971020499
+    },
+    {
+      "scan": "0536",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_030.png",
+      "absrel": 0.00037257623625919223,
+      "valid_fraction": 0.9105896462122727
+    },
+    {
+      "scan": "0536",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_005.png",
+      "absrel": 0.0039626192301511765,
+      "valid_fraction": 0.8794164140394577
+    },
+    {
+      "scan": "0537",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_018.png",
+      "absrel": 0.0006556524313054979,
+      "valid_fraction": 0.8188375977342597
+    },
+    {
+      "scan": "0537",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_010.png",
+      "absrel": 0.00046159615158103406,
+      "valid_fraction": 0.7918074976985465
+    },
+    {
+      "scan": "0537",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_032.png",
+      "absrel": 0.00044518400682136416,
+      "valid_fraction": 0.7656651628110368
+    },
+    {
+      "scan": "0537",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_003.png",
+      "absrel": 0.000641101913060993,
+      "valid_fraction": 0.6802678981263822
+    },
+    {
+      "scan": "0538",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_013.png",
+      "absrel": 0.0003113627608399838,
+      "valid_fraction": 0.8570657639757647
+    },
+    {
+      "scan": "0538",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_015.png",
+      "absrel": 0.000728278944734484,
+      "valid_fraction": 0.8237375991480899
+    },
+    {
+      "scan": "0538",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_035.png",
+      "absrel": 0.0002973524678964168,
+      "valid_fraction": 0.8383139050484049
+    },
+    {
+      "scan": "0538",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_013.png",
+      "absrel": 0.0003520959580782801,
+      "valid_fraction": 0.7783925266813699
+    },
+    {
+      "scan": "0539",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_029.png",
+      "absrel": 0.004766699858009815,
+      "valid_fraction": 0.8088568486096808
+    },
+    {
+      "scan": "0539",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_024.png",
+      "absrel": 0.0006091505638323724,
+      "valid_fraction": 0.6791302723153814
+    },
+    {
+      "scan": "0539",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_017.png",
+      "absrel": 0.0007016242598183453,
+      "valid_fraction": 0.9152070121464541
+    },
+    {
+      "scan": "0539",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_002.png",
+      "absrel": 0.000821549678221345,
+      "valid_fraction": 0.8408470035500772
+    },
+    {
+      "scan": "0540",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_026.png",
+      "absrel": 0.000701074197422713,
+      "valid_fraction": 0.890337108417776
+    },
+    {
+      "scan": "0540",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_024.png",
+      "absrel": 0.0006433629896491766,
+      "valid_fraction": 0.7017263350244043
+    },
+    {
+      "scan": "0540",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_026.png",
+      "absrel": 0.0010148296132683754,
+      "valid_fraction": 0.8933313761799376
+    },
+    {
+      "scan": "0540",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_000.png",
+      "absrel": 0.0004593745688907802,
+      "valid_fraction": 0.8252391894172476
+    },
+    {
+      "scan": "0541",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_003.png",
+      "absrel": 0.0002479598915670067,
+      "valid_fraction": 0.8857864284339368
+    },
+    {
+      "scan": "0541",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_016.png",
+      "absrel": 0.0014804266393184662,
+      "valid_fraction": 0.910862832003893
+    },
+    {
+      "scan": "0541",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_031.png",
+      "absrel": 0.00031119887717068195,
+      "valid_fraction": 0.941121360126203
+    },
+    {
+      "scan": "0541",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_007.png",
+      "absrel": 0.001394461141899228,
+      "valid_fraction": 0.7831300096232584
+    },
+    {
+      "scan": "0542",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_009.png",
+      "absrel": 0.0003399138804525137,
+      "valid_fraction": 0.9029661303244114
+    },
+    {
+      "scan": "0542",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_027.png",
+      "absrel": 0.0006790205952711403,
+      "valid_fraction": 0.8561704256691814
+    },
+    {
+      "scan": "0542",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_020.png",
+      "absrel": 0.0006204243982210755,
+      "valid_fraction": 0.9491706915272006
+    },
+    {
+      "scan": "0542",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_010.png",
+      "absrel": 0.0005535634118132293,
+      "valid_fraction": 0.7934188804440581
+    },
+    {
+      "scan": "0543",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_034.png",
+      "absrel": 0.00034510507248342037,
+      "valid_fraction": 0.7499016467150003
+    },
+    {
+      "scan": "0543",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_018.png",
+      "absrel": 0.0009524477645754814,
+      "valid_fraction": 0.6921945976638546
+    },
+    {
+      "scan": "0543",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_004.png",
+      "absrel": 0.0006910060183145106,
+      "valid_fraction": 0.7102551056039428
+    },
+    {
+      "scan": "0543",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_013.png",
+      "absrel": 0.0006523194024339318,
+      "valid_fraction": 0.7475738129860277
+    },
+    {
+      "scan": "0544",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_015.png",
+      "absrel": 0.0002914955548476428,
+      "valid_fraction": 0.735591635971111
+    },
+    {
+      "scan": "0544",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_022.png",
+      "absrel": 0.00042805506382137537,
+      "valid_fraction": 0.8785290435375258
+    },
+    {
+      "scan": "0544",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_025.png",
+      "absrel": 0.00041080149821937084,
+      "valid_fraction": 0.8709981248973878
+    },
+    {
+      "scan": "0544",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_009.png",
+      "absrel": 0.0007078954367898405,
+      "valid_fraction": 0.7124231700502887
+    },
+    {
+      "scan": "0545",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_008.png",
+      "absrel": 0.0009042674209922552,
+      "valid_fraction": 0.8416903605924679
+    },
+    {
+      "scan": "0545",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_011.png",
+      "absrel": 0.00048723083455115557,
+      "valid_fraction": 0.8467662618670476
+    },
+    {
+      "scan": "0545",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_034.png",
+      "absrel": 0.0003478576836641878,
+      "valid_fraction": 0.8397644387136506
+    },
+    {
+      "scan": "0545",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_002.png",
+      "absrel": 0.0005375613109208643,
+      "valid_fraction": 0.8718341926015128
+    },
+    {
+      "scan": "0546",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_028.png",
+      "absrel": 0.000405967264669016,
+      "valid_fraction": 0.7145167812373635
+    },
+    {
+      "scan": "0546",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_015.png",
+      "absrel": 0.0007022954523563385,
+      "valid_fraction": 0.6885274836106908
+    },
+    {
+      "scan": "0546",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_024.png",
+      "absrel": 0.0007743973983451724,
+      "valid_fraction": 0.7775689372130095
+    },
+    {
+      "scan": "0546",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_005.png",
+      "absrel": 0.000494286185130477,
+      "valid_fraction": 0.7131444976417828
+    },
+    {
+      "scan": "0547",
+      "person": "person_54",
+      "region": "head",
+      "view": "view_031.png",
+      "absrel": 0.0005694935098290443,
+      "valid_fraction": 0.7488604090594496
+    },
+    {
+      "scan": "0547",
+      "person": "person_54",
+      "region": "hand",
+      "view": "view_024.png",
+      "absrel": 0.0009698350913822651,
+      "valid_fraction": 0.8385845318258652
+    },
+    {
+      "scan": "0547",
+      "person": "person_54",
+      "region": "junction",
+      "view": "view_027.png",
+      "absrel": 0.000732220767531544,
+      "valid_fraction": 0.8365348800085138
+    },
+    {
+      "scan": "0547",
+      "person": "person_54",
+      "region": "general",
+      "view": "view_008.png",
+      "absrel": 0.002368980785831809,
+      "valid_fraction": 0.6371042172872992
+    },
+    {
+      "scan": "0679",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_035.png",
+      "absrel": 0.0003555810253601521,
+      "valid_fraction": 0.6945768070769472
+    },
+    {
+      "scan": "0679",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_004.png",
+      "absrel": 0.002653643023222685,
+      "valid_fraction": 0.6759771894709015
+    },
+    {
+      "scan": "0679",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_034.png",
+      "absrel": 0.0007000841433182359,
+      "valid_fraction": 0.7126930011731637
+    },
+    {
+      "scan": "0679",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_015.png",
+      "absrel": 0.0005293683498166502,
+      "valid_fraction": 0.7972645712857549
+    },
+    {
+      "scan": "0680",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_014.png",
+      "absrel": 0.0006046846392564476,
+      "valid_fraction": 0.8572573332489826
+    },
+    {
+      "scan": "0680",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_020.png",
+      "absrel": 0.00032471242593601346,
+      "valid_fraction": 0.9032149752371359
+    },
+    {
+      "scan": "0680",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_026.png",
+      "absrel": 0.00048818564391694963,
+      "valid_fraction": 0.7797467520163449
+    },
+    {
+      "scan": "0680",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_028.png",
+      "absrel": 0.0006021001609042287,
+      "valid_fraction": 0.8790576493183464
+    },
+    {
+      "scan": "0681",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_019.png",
+      "absrel": 0.00030292937299236655,
+      "valid_fraction": 0.9525400451622275
+    },
+    {
+      "scan": "0681",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_012.png",
+      "absrel": 0.0002781662333291024,
+      "valid_fraction": 0.9704447877011396
+    },
+    {
+      "scan": "0681",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_012.png",
+      "absrel": 0.00030672422144562006,
+      "valid_fraction": 0.9676632310585322
+    },
+    {
+      "scan": "0681",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_005.png",
+      "absrel": 0.00036322418600320816,
+      "valid_fraction": 0.8237239366707122
+    },
+    {
+      "scan": "0682",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_018.png",
+      "absrel": 0.0003854365204460919,
+      "valid_fraction": 0.9730172266757633
+    },
+    {
+      "scan": "0682",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_025.png",
+      "absrel": 0.0007195440120995045,
+      "valid_fraction": 0.9297566420680552
+    },
+    {
+      "scan": "0682",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_018.png",
+      "absrel": 0.0004334402910899371,
+      "valid_fraction": 0.979015205208204
+    },
+    {
+      "scan": "0682",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_015.png",
+      "absrel": 0.00044695375254377723,
+      "valid_fraction": 0.9010572764636396
+    },
+    {
+      "scan": "0683",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_015.png",
+      "absrel": 0.000551685516256839,
+      "valid_fraction": 0.9474195271155994
+    },
+    {
+      "scan": "0683",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_018.png",
+      "absrel": 0.0003963637864217162,
+      "valid_fraction": 0.8960598981127561
+    },
+    {
+      "scan": "0683",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_029.png",
+      "absrel": 0.002882715780287981,
+      "valid_fraction": 0.8932042004461613
+    },
+    {
+      "scan": "0683",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_002.png",
+      "absrel": 0.0006194809102453291,
+      "valid_fraction": 0.846667296965113
+    },
+    {
+      "scan": "0684",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_010.png",
+      "absrel": 0.0028330106288194656,
+      "valid_fraction": 0.8902584263167023
+    },
+    {
+      "scan": "0684",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_022.png",
+      "absrel": 0.01305299997329712,
+      "valid_fraction": 0.7833485226400614
+    },
+    {
+      "scan": "0684",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_022.png",
+      "absrel": 0.00643527926877141,
+      "valid_fraction": 0.7903901650182709
+    },
+    {
+      "scan": "0684",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_011.png",
+      "absrel": 0.0012902066810056567,
+      "valid_fraction": 0.8658879904162923
+    },
+    {
+      "scan": "0685",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_014.png",
+      "absrel": 0.0005087569006718695,
+      "valid_fraction": 0.9523116560904623
+    },
+    {
+      "scan": "0685",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_031.png",
+      "absrel": 0.0004673427902162075,
+      "valid_fraction": 0.8621572994629157
+    },
+    {
+      "scan": "0685",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_014.png",
+      "absrel": 0.0005308975232765079,
+      "valid_fraction": 0.9093865367999372
+    },
+    {
+      "scan": "0685",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_015.png",
+      "absrel": 0.00032502246904186904,
+      "valid_fraction": 0.8874452792238523
+    },
+    {
+      "scan": "0686",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_031.png",
+      "absrel": 0.0002984074526466429,
+      "valid_fraction": 0.823823710003866
+    },
+    {
+      "scan": "0686",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_015.png",
+      "absrel": 0.0007835536962375045,
+      "valid_fraction": 0.8668058959577479
+    },
+    {
+      "scan": "0686",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_010.png",
+      "absrel": 0.0003303108096588403,
+      "valid_fraction": 0.7887644655167035
+    },
+    {
+      "scan": "0686",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_005.png",
+      "absrel": 0.0008810744620859623,
+      "valid_fraction": 0.6732568656800045
+    },
+    {
+      "scan": "0687",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_003.png",
+      "absrel": 0.000274590274784714,
+      "valid_fraction": 0.8120199692780338
+    },
+    {
+      "scan": "0687",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_023.png",
+      "absrel": 0.00034610554575920105,
+      "valid_fraction": 0.8526311461930604
+    },
+    {
+      "scan": "0687",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_004.png",
+      "absrel": 0.00034741192939691246,
+      "valid_fraction": 0.8216828507874684
+    },
+    {
+      "scan": "0687",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_004.png",
+      "absrel": 0.000662370293866843,
+      "valid_fraction": 0.8554182950255017
+    },
+    {
+      "scan": "0688",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_015.png",
+      "absrel": 0.0004231182101648301,
+      "valid_fraction": 0.7885375494071146
+    },
+    {
+      "scan": "0688",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_032.png",
+      "absrel": 0.0009584309300407767,
+      "valid_fraction": 0.8341052929321501
+    },
+    {
+      "scan": "0688",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_032.png",
+      "absrel": 0.0008984643500298262,
+      "valid_fraction": 0.8341288431947154
+    },
+    {
+      "scan": "0688",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_003.png",
+      "absrel": 0.00045466519077308476,
+      "valid_fraction": 0.7415177041432927
+    },
+    {
+      "scan": "0689",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_010.png",
+      "absrel": 0.00027283444069325924,
+      "valid_fraction": 0.811088653470867
+    },
+    {
+      "scan": "0689",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_026.png",
+      "absrel": 0.0007630781037732959,
+      "valid_fraction": 0.740759406677739
+    },
+    {
+      "scan": "0689",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_022.png",
+      "absrel": 0.0006483298493549228,
+      "valid_fraction": 0.8099278744166313
+    },
+    {
+      "scan": "0689",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_001.png",
+      "absrel": 0.0008317796164192259,
+      "valid_fraction": 0.7889159319273058
+    },
+    {
+      "scan": "0690",
+      "person": "person_86",
+      "region": "head",
+      "view": "view_010.png",
+      "absrel": 0.0004961608210578561,
+      "valid_fraction": 0.7636692793085045
+    },
+    {
+      "scan": "0690",
+      "person": "person_86",
+      "region": "hand",
+      "view": "view_033.png",
+      "absrel": 0.000981641816906631,
+      "valid_fraction": 0.6750547799842895
+    },
+    {
+      "scan": "0690",
+      "person": "person_86",
+      "region": "junction",
+      "view": "view_017.png",
+      "absrel": 0.0005253679119050503,
+      "valid_fraction": 0.7853254968441552
+    },
+    {
+      "scan": "0690",
+      "person": "person_86",
+      "region": "general",
+      "view": "view_031.png",
+      "absrel": 0.0007192111806944013,
+      "valid_fraction": 0.7506392972751643
+    },
+    {
+      "scan": "0769",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_012.png",
+      "absrel": 0.0006564476061612368,
+      "valid_fraction": 0.8834604604144649
+    },
+    {
+      "scan": "0769",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_003.png",
+      "absrel": 0.0007248608162626624,
+      "valid_fraction": 0.6818450658543255
+    },
+    {
+      "scan": "0769",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_011.png",
+      "absrel": 0.00039683692739345133,
+      "valid_fraction": 0.9062118683291491
+    },
+    {
+      "scan": "0769",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_024.png",
+      "absrel": 0.00035836134338751435,
+      "valid_fraction": 0.847435532802427
+    },
+    {
+      "scan": "0770",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_025.png",
+      "absrel": 0.0005094915977679193,
+      "valid_fraction": 0.7507719584835747
+    },
+    {
+      "scan": "0770",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_034.png",
+      "absrel": 0.0007800419698469341,
+      "valid_fraction": 0.8004552682597426
+    },
+    {
+      "scan": "0770",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_024.png",
+      "absrel": 0.0004849268007092178,
+      "valid_fraction": 0.8672673237824147
+    },
+    {
+      "scan": "0770",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_011.png",
+      "absrel": 0.0007243663421832025,
+      "valid_fraction": 0.9039471872992567
+    },
+    {
+      "scan": "0771",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_031.png",
+      "absrel": 0.000594288925640285,
+      "valid_fraction": 0.9214274249638864
+    },
+    {
+      "scan": "0771",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_010.png",
+      "absrel": 0.003900203388184309,
+      "valid_fraction": 0.7015894396551724
+    },
+    {
+      "scan": "0771",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_007.png",
+      "absrel": 0.0011392635060474277,
+      "valid_fraction": 0.8739754305721398
+    },
+    {
+      "scan": "0771",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_032.png",
+      "absrel": 0.0008506004232913256,
+      "valid_fraction": 0.8417664425127112
+    },
+    {
+      "scan": "0772",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_023.png",
+      "absrel": 0.000371884903870523,
+      "valid_fraction": 0.735541610945376
+    },
+    {
+      "scan": "0772",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_007.png",
+      "absrel": 0.005800988990813494,
+      "valid_fraction": 0.5319710155571059
+    },
+    {
+      "scan": "0772",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_035.png",
+      "absrel": 0.0009245587280020118,
+      "valid_fraction": 0.8270587184905211
+    },
+    {
+      "scan": "0772",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_033.png",
+      "absrel": 0.0007635692600160837,
+      "valid_fraction": 0.8813189072498779
+    },
+    {
+      "scan": "0773",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_030.png",
+      "absrel": 0.0008209752268157899,
+      "valid_fraction": 0.8778133143804786
+    },
+    {
+      "scan": "0773",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_011.png",
+      "absrel": 0.00044549143058247864,
+      "valid_fraction": 0.7091281320309115
+    },
+    {
+      "scan": "0773",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_033.png",
+      "absrel": 0.0005484031280502677,
+      "valid_fraction": 0.6665132336018412
+    },
+    {
+      "scan": "0773",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_023.png",
+      "absrel": 0.0005842196405865252,
+      "valid_fraction": 0.8818915138124436
+    },
+    {
+      "scan": "0774",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_003.png",
+      "absrel": 0.0004868370888289064,
+      "valid_fraction": 0.8262410103490616
+    },
+    {
+      "scan": "0774",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_006.png",
+      "absrel": 0.00047509497380815446,
+      "valid_fraction": 0.7033018585431098
+    },
+    {
+      "scan": "0774",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_017.png",
+      "absrel": 0.0004317409766372293,
+      "valid_fraction": 0.7671950595917083
+    },
+    {
+      "scan": "0774",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_035.png",
+      "absrel": 0.0003081061877310276,
+      "valid_fraction": 0.8386277537314063
+    },
+    {
+      "scan": "0775",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_025.png",
+      "absrel": 0.0005655890563502908,
+      "valid_fraction": 0.5637143878889022
+    },
+    {
+      "scan": "0775",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_018.png",
+      "absrel": 0.0008571137441322207,
+      "valid_fraction": 0.7836462466531179
+    },
+    {
+      "scan": "0775",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_003.png",
+      "absrel": 0.000371952832210809,
+      "valid_fraction": 0.6586846446655192
+    },
+    {
+      "scan": "0775",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_004.png",
+      "absrel": 0.0005788688431493938,
+      "valid_fraction": 0.7515033295217596
+    },
+    {
+      "scan": "0776",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_031.png",
+      "absrel": 0.0006624028901569545,
+      "valid_fraction": 0.7616135415851436
+    },
+    {
+      "scan": "0776",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_007.png",
+      "absrel": 0.0010107550770044327,
+      "valid_fraction": 0.813562078913801
+    },
+    {
+      "scan": "0776",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_010.png",
+      "absrel": 0.0003448418283369392,
+      "valid_fraction": 0.872640964189663
+    },
+    {
+      "scan": "0776",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_011.png",
+      "absrel": 0.0006582108908332884,
+      "valid_fraction": 0.8914452810686694
+    },
+    {
+      "scan": "0777",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_021.png",
+      "absrel": 0.00024425762239843607,
+      "valid_fraction": 0.9206699529464486
+    },
+    {
+      "scan": "0777",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_014.png",
+      "absrel": 0.0010459175100550056,
+      "valid_fraction": 0.8514197910264291
+    },
+    {
+      "scan": "0777",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_021.png",
+      "absrel": 0.00034811985096894205,
+      "valid_fraction": 0.8770867690883315
+    },
+    {
+      "scan": "0777",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_001.png",
+      "absrel": 0.0014188579516485333,
+      "valid_fraction": 0.690058019330238
+    },
+    {
+      "scan": "0778",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_029.png",
+      "absrel": 0.0004239963600412011,
+      "valid_fraction": 0.6914615279610502
+    },
+    {
+      "scan": "0778",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_027.png",
+      "absrel": 0.001075105625204742,
+      "valid_fraction": 0.7384148272736208
+    },
+    {
+      "scan": "0778",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_027.png",
+      "absrel": 0.0009319047094322741,
+      "valid_fraction": 0.8322318251143874
+    },
+    {
+      "scan": "0778",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_005.png",
+      "absrel": 0.0003951966355089098,
+      "valid_fraction": 0.6926639449899807
+    },
+    {
+      "scan": "0779",
+      "person": "person_01",
+      "region": "head",
+      "view": "view_014.png",
+      "absrel": 0.0002961985592264682,
+      "valid_fraction": 0.7467263722097836
+    },
+    {
+      "scan": "0779",
+      "person": "person_01",
+      "region": "hand",
+      "view": "view_005.png",
+      "absrel": 0.0007503499509766698,
+      "valid_fraction": 0.6992473247225964
+    },
+    {
+      "scan": "0779",
+      "person": "person_01",
+      "region": "junction",
+      "view": "view_019.png",
+      "absrel": 0.0009400537237524986,
+      "valid_fraction": 0.8038188577222034
+    },
+    {
+      "scan": "0779",
+      "person": "person_01",
+      "region": "general",
+      "view": "view_002.png",
+      "absrel": 0.0003358327376190573,
+      "valid_fraction": 0.8149480607754152
+    }
+  ]
+}

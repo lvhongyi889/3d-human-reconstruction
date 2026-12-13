@@ -1,0 +1,118 @@
+{
+  "name": "CasDiffMVS third training plan, native 2K",
+  "created": "2026-12-09T19:24:31.731327+08:00",
+  "server_project": "/root/autodl-tmp/casdiffmvs_plan3_2k",
+  "rgb_root": "E:/图像转3D/数据集/texture_3",
+  "archive_root": "/root/autodl-tmp/casdiffmvs_plan3_2k/server_data",
+  "renderer": {
+    "width_height": [
+      1536,
+      2048
+    ],
+    "views": 36,
+    "ring_baselines": [
+      [
+        10,
+        25
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -10,
+        -5
+      ]
+    ],
+    "camera_elevation_jitter_degrees": 3,
+    "views_per_ring_min_max": [
+      9,
+      15
+    ],
+    "worker_processes": 4
+  },
+  "label": {
+    "mask_model": "u2net_human_seg",
+    "sfm": "COLMAP on masked RGB",
+    "dense": "native 2K PatchMatch camera Z",
+    "references": 36,
+    "minimum_camera_support_including_reference": 3,
+    "max_reprojection_px": 2,
+    "max_relative_z": 0.01
+  },
+  "model": {
+    "initial_checkpoint": "demo_5_Cas_plus_best.ckpt",
+    "initial_sha256": "49893746843d0150593cd652ebf0e1b1b1ce4621b5a2bdee29e892056326dcda",
+    "patch_wh": [
+      384,
+      512
+    ],
+    "views_per_patch": 5,
+    "updates": 12000,
+    "passes": 4,
+    "accumulation": 8,
+    "categories_per_update": {
+      "head": 3,
+      "hand": 2,
+      "junction": 2,
+      "general": 1
+    },
+    "initial_learning_rates": {
+      "feature": 2e-06,
+      "remainder": 1e-05
+    },
+    "precision": "FP32 with TF32",
+    "warmup": 300,
+    "validation_every": 600
+  },
+  "split": {
+    "train": {
+      "people": 82,
+      "candidate_scans": 641,
+      "sha256": "18f1e178a54613d147c5e599fa221fa14d8d49ea8e9d4bb5d2df32493848b518"
+    },
+    "validation": {
+      "people": 10,
+      "candidate_scans": 81,
+      "sha256": "a68ca4a18f182025953f36736548298fe7c3669b0f8e416774ec329cf1a1eca4"
+    },
+    "test": {
+      "people": 11,
+      "candidate_scans": 89,
+      "sha256": "13e6f358fefdddd861f16cd6558e2f73912ff88f8656944d8900a70aecbce652"
+    }
+  },
+  "archive_scope": "Native 2K labels derived from resized RGB only",
+  "image_preparation": {
+    "source": "texture_2 4K RGB",
+    "output_wh": [
+      1536,
+      2048
+    ],
+    "views": 36,
+    "resample": "Lanczos 50%"
+  },
+  "programs": {
+    "build_server_monitor.py": "9de2ff5215816bb264fadc408112378af507694f890acef0e54c733aaf653754",
+    "distribute_rgb.py": "7c3d2c51f28aef8b1edf9e8805b892b5f36f5e0c4b8610b722cf0582e9773cef",
+    "model_adapter.py": "c92001f1a706a1439c00ae27f0da46f8e8e0c9ab545089a933933ba1ce8c3131",
+    "patch_geometry.py": "448fc9351376fd7f549f61d6ca27f668251fb520ed389a9373f93092d6692775",
+    "prepare_native.py": "2df5e310f0613ccda46fa45f1187fbc907420ef670b6bc5e3d3fa800814660c5",
+    "server_flow.py": "25b2e56dd5082af2410eab95fb53a3e95afe0c4a46aeba4cabe6782cea9665cc",
+    "train_full.py": "1d04de718f3f201c8e94bf7251a80214fe2421ef1bdfb9e6d5ebd1db8aeff6e6",
+    "worker.py": "78def6532995826131a751ee42d17dbf90a6995e84bb70a7538cc8ed174ca4e7",
+    "worker_bridge.py": "410ac502c2e35d56af167a68e2e1c9a333cbc8399872affb550f51484f22dc69"
+  },
+  "deployment": {
+    "primary_also_prepares": true,
+    "assigned_scans": {
+      "primary": 203,
+      "worker2": 205,
+      "worker3": 204,
+      "worker4": 199
+    }
+  },
+  "publication_notes": {
+    "worker_bridge.py": "Historical endpoint fallback removed; configure endpoint.json for each worker."
+  }
+}
