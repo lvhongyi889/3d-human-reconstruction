@@ -16,3 +16,5 @@
 | 第四次第 11,800 步 | 279.613 | 296.771 | 76.55% |
 
 [最佳权重](step11800.ckpt) SHA-256 为 `e093eec0aa90e92fdfc67a1e8eb013033d9abba5604a446e46e71c9d6dad385b`。[完整排名](blind73_report/ranking.csv) · [逐人物结果](blind73_report/persons.csv) · [图文报告](blind73_report/index.html) · [原始评分](scores.json) · [冻结记录](blind73/frozen.json)
+
+[服务器训练前验收](gate.json) · [逐步训练记录](train/formal_A/history.jsonl) · [训练完成状态](train/formal_A/status.json)
