@@ -25,3 +25,5 @@ results/demo_5_Cas_plus/workflow/upstream/** -whitespace
 results/demo_6_Cas_2K/** -text whitespace=cr-at-eol
 results/demo_6_Cas_2K/workflow/cas_plan3_pilot/upstream/** -whitespace
 results/demo_6_Cas_2K/workflow/casdiffmvs_plan3_2k/*.py whitespace=cr-at-eol,-blank-at-eof
+
+results/demo_7_Cas_4K/** -text
